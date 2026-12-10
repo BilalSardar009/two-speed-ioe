@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article."
+title: "Where Should the LLM Sit? A Two-Speed Approach to Agentic Security for the Distributed Cloud-Enabled Internet of Energy"
+authors:
+  - family-names: Sardar
+    given-names: Bilal
+    affiliation: LUT University
+  - family-names: Kumar
+    given-names: Prabhat
+    affiliation: LUT University
+  - family-names: Agrawal
+    given-names: Ankit
+    affiliation: LUT University
+  - family-names: Islam
+    given-names: A.K.M. Najmul
+    affiliation: LUT University
+license: MIT
+repository-code: "https://github.com/BilalSardar009/two-speed-ioe"
+url: "https://bilalsardar009.github.io/two-speed-ioe/"
+date-released: 2026-12-10

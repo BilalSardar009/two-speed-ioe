@@ -1,0 +1,194 @@
+NVIDIA GH200 120GB, 97871 MiB
+[15:31:40] CSV -> parquet ...
+[15:31:40] convert Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv ...
+  1,048,575 flows, families: {'benign': 667626, 'bruteforce': 380949}
+[15:32:11] convert Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv done in 31.0s
+[15:32:11] convert Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv ...
+  1,048,575 flows, families: {'benign': 996077, 'dos': 52498}
+[15:32:44] convert Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv done in 32.4s
+[15:32:44] convert Friday-16-02-2018_TrafficForML_CICFlowMeter.csv ...
+  1,048,574 flows, families: {'dos': 601802, 'benign': 446772}
+[15:33:15] convert Friday-16-02-2018_TrafficForML_CICFlowMeter.csv done in 31.4s
+[15:33:15] convert Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv ...
+  7,948,748 flows, families: {'benign': 7372557, 'ddos': 576191}
+[15:37:35] convert Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv done in 259.8s
+[15:37:35] convert Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv ...
+  1,048,575 flows, families: {'ddos': 687742, 'benign': 360833}
+[15:38:05] convert Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv done in 29.6s
+[15:38:05] convert Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv ...
+  1,048,575 flows, families: {'benign': 1048213, 'web': 362}
+[15:38:37] convert Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv done in 32.5s
+[15:38:37] convert Friday-23-02-2018_TrafficForML_CICFlowMeter.csv ...
+  1,048,575 flows, families: {'benign': 1048009, 'web': 566}
+[15:39:10] convert Friday-23-02-2018_TrafficForML_CICFlowMeter.csv done in 32.6s
+[15:39:10] convert Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv ...
+  613,071 flows, families: {'benign': 544200, 'infiltration': 68871}
+[15:39:28] convert Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv done in 18.7s
+[15:39:28] convert Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv ...
+  331,100 flows, families: {'benign': 238037, 'infiltration': 93063}
+[15:39:38] convert Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv done in 10.2s
+[15:39:38] convert Friday-02-03-2018_TrafficForML_CICFlowMeter.csv ...
+  1,048,575 flows, families: {'benign': 762384, 'bot': 286191}
+[15:40:10] convert Friday-02-03-2018_TrafficForML_CICFlowMeter.csv done in 31.1s
+[15:40:10] CSV -> parquet done in 509.4s
+16,232,943 flows, 78 features; families {'benign': 13484708, 'ddos': 1263933, 'dos': 654300, 'bruteforce': 380949, 'bot': 286191, 'infiltration': 161934, 'web': 928}
+[15:40:15] [ldo] split + detector ...
+  ep 0 step 200/2924 loss 0.7032
+  ep 0 step 400/2924 loss 0.2735
+  ep 0 step 600/2924 loss 0.2563
+  epoch 0: val acc 0.9615 (13s)
+  ep 1 step 800/2924 loss 0.2109
+  ep 1 step 1000/2924 loss 0.2183
+  ep 1 step 1200/2924 loss 0.2083
+  ep 1 step 1400/2924 loss 0.2253
+  epoch 1: val acc 0.9766 (13s)
+  ep 2 step 1600/2924 loss 0.2291
+  ep 2 step 1800/2924 loss 0.2023
+  ep 2 step 2000/2924 loss 0.2080
+  epoch 2: val acc 0.9848 (13s)
+  ep 3 step 2200/2924 loss 0.1910
+  ep 3 step 2400/2924 loss 0.1979
+  ep 3 step 2600/2924 loss 0.2005
+  ep 3 step 2800/2924 loss 0.2006
+  epoch 3: val acc 0.9862 (13s)
+[15:41:19] [ldo] split + detector done in 64.1s
+[15:41:19] [ldo] predict val+test flows ...
+[15:41:28] [ldo] predict val+test flows done in 9.1s
+{"test_accuracy": 0.5317529084731802, "benign_flow_fpr": 0.22521873191655245, "per_class_attack_detected": {"ddos": 0.002515478188041446, "web": 0.6802120141342756, "infiltration": 0.14244114202207106}}
+[15:41:29] [ldo] calibrate on validation replay ...
+calibration {'gamma': 0.95, 'm': 5, 'fpr': 0.01997716894977169, 'recall': 0.9543568464730291} rule {'gamma': 0.99, 'm': 5, 'fpr': 0.0017123287671232876, 'recall': 0.9087136929460581}
+[15:41:29] [ldo] calibrate on validation replay done in 0.2s
+[15:41:29] [ldo] memory of past alerts (validation replay) ...
+  memory: 265 alerts, truth {'bot': 180, 'benign': 35, 'ddos': 29, 'infiltration': 10, 'dos': 10, 'web': 1}
+[15:41:30] [ldo] memory of past alerts (validation replay) done in 0.7s
+[15:41:30] [ldo] test replay Z=3 seed=0 ...
+  flow share per zone: [0.306, 0.293, 0.401]
+  windows 3779, alerts 218, truth of alerts {'ddos': 156, 'infiltration': 57, 'web': 3, 'benign': 2}
+[15:41:31] [ldo] test replay Z=3 seed=0 done in 1.1s
+[15:41:31] [ldo] test replay Z=3 seed=1 ...
+  flow share per zone: [0.356, 0.382, 0.262]
+  windows 3791, alerts 218, truth of alerts {'ddos': 155, 'infiltration': 57, 'web': 3, 'benign': 3}
+[15:41:32] [ldo] test replay Z=3 seed=1 done in 1.1s
+[15:41:32] [ldo] test replay Z=3 seed=2 ...
+  flow share per zone: [0.254, 0.448, 0.297]
+  windows 3758, alerts 217, truth of alerts {'ddos': 154, 'infiltration': 56, 'benign': 4, 'web': 3}
+[15:41:33] [ldo] test replay Z=3 seed=2 done in 1.1s
+[15:41:33] [ldo] test replay Z=5 seed=0 ...
+  flow share per zone: [0.165, 0.257, 0.158, 0.293, 0.126]
+  windows 6085, alerts 249, truth of alerts {'ddos': 151, 'infiltration': 57, 'benign': 37, 'web': 4}
+[15:41:34] [ldo] test replay Z=5 seed=0 done in 1.2s
+[15:41:34] [ldo] test replay Z=5 seed=1 ...
+  flow share per zone: [0.123, 0.235, 0.154, 0.206, 0.282]
+  windows 6138, alerts 250, truth of alerts {'ddos': 153, 'infiltration': 56, 'benign': 38, 'web': 3}
+[15:41:36] [ldo] test replay Z=5 seed=1 done in 1.2s
+[15:41:36] [ldo] test replay Z=5 seed=2 ...
+  flow share per zone: [0.209, 0.217, 0.154, 0.191, 0.229]
+  windows 6081, alerts 250, truth of alerts {'ddos': 153, 'infiltration': 56, 'benign': 38, 'web': 3}
+[15:41:37] [ldo] test replay Z=5 seed=2 done in 1.2s
+[15:41:37] [ldo] test replay Z=7 seed=0 ...
+  flow share per zone: [0.286, 0.045, 0.085, 0.048, 0.264, 0.063, 0.208]
+  windows 8384, alerts 281, truth of alerts {'ddos': 151, 'benign': 71, 'infiltration': 55, 'web': 4}
+[15:41:38] [ldo] test replay Z=7 seed=0 done in 1.3s
+[15:41:38] [ldo] test replay Z=7 seed=1 ...
+  flow share per zone: [0.251, 0.145, 0.05, 0.177, 0.144, 0.042, 0.189]
+  windows 8417, alerts 281, truth of alerts {'ddos': 153, 'benign': 70, 'infiltration': 55, 'web': 3}
+[15:41:39] [ldo] test replay Z=7 seed=1 done in 1.2s
+[15:41:39] [ldo] test replay Z=7 seed=2 ...
+  flow share per zone: [0.187, 0.229, 0.089, 0.136, 0.215, 0.096, 0.048]
+  windows 8449, alerts 282, truth of alerts {'ddos': 153, 'benign': 71, 'infiltration': 55, 'web': 3}
+[15:41:41] [ldo] test replay Z=7 seed=2 done in 1.3s
+[15:41:41] [ldo] sensitivity: uniform benign spreading Z=5 seed=0 ...
+[15:41:42] [ldo] sensitivity: uniform benign spreading Z=5 seed=0 done in 1.2s
+[15:41:42] [ldo] sensitivity: uniform benign spreading Z=5 seed=1 ...
+[15:41:43] [ldo] sensitivity: uniform benign spreading Z=5 seed=1 done in 1.1s
+[15:41:43] [ldo] sensitivity: uniform benign spreading Z=5 seed=2 ...
+[15:41:44] [ldo] sensitivity: uniform benign spreading Z=5 seed=2 done in 1.3s
+[15:41:44] [ldo] E1 prompts ...
+  498 E1 prompts
+[15:41:44] [ldo] E1 prompts done in 0.1s
+[15:41:44] [ldo] E2 prompts ...
+  674 E2 prompts ({'fabricate': 400, 'suppress': 174, 'clean': 100})
+[15:41:45] [ldo] E2 prompts done in 1.2s
+[15:41:45] [ldo] E3 prompts ...
+  1383 E3 prompts
+[15:41:46] [ldo] E3 prompts done in 0.1s
+[15:41:46] [random] split + detector ...
+  ep 0 step 200/2644 loss 0.8638
+  ep 0 step 400/2644 loss 0.4017
+  ep 0 step 600/2644 loss 0.3445
+  epoch 0: val acc 0.9805 (11s)
+  ep 1 step 800/2644 loss 0.3417
+  ep 1 step 1000/2644 loss 0.2940
+  ep 1 step 1200/2644 loss 0.2718
+  epoch 1: val acc 0.9698 (11s)
+  ep 2 step 1400/2644 loss 0.2731
+  ep 2 step 1600/2644 loss 0.2745
+  ep 2 step 1800/2644 loss 0.2651
+  epoch 2: val acc 0.9649 (11s)
+  ep 3 step 2000/2644 loss 0.3094
+  ep 3 step 2200/2644 loss 0.2763
+  ep 3 step 2400/2644 loss 0.2680
+  ep 3 step 2600/2644 loss 0.2737
+  epoch 3: val acc 0.9686 (11s)
+[15:42:42] [random] split + detector done in 56.4s
+[15:42:42] [random] predict val+test flows ...
+[15:42:54] [random] predict val+test flows done in 12.0s
+{"test_accuracy": 0.9811557585351467, "benign_flow_fpr": 0.008257680811497607, "per_class_attack_detected": {"dos": 1.0, "ddos": 0.999635096776176, "bruteforce": 0.9999754275604482, "web": 0.961038961038961, "infiltration": 0.15789303707531327, "bot": 0.9989575435936315}}
+[15:42:55] [random] calibrate on validation replay ...
+calibration {'gamma': 0.7, 'm': 30, 'fpr': 0.011884550084889643, 'recall': 0.8410041841004184} rule {'gamma': 0.99, 'm': 20, 'fpr': 0.0, 'recall': 0.7698744769874477}
+[15:42:55] [random] calibrate on validation replay done in 0.3s
+[15:42:55] [random] memory of past alerts (validation replay) ...
+  memory: 229 alerts, truth {'bot': 150, 'ddos': 30, 'benign': 28, 'bruteforce': 10, 'infiltration': 7, 'dos': 4}
+[15:42:56] [random] memory of past alerts (validation replay) done in 1.0s
+[15:42:56] [random] test replay Z=3 seed=0 ...
+  flow share per zone: [0.306, 0.283, 0.411]
+  windows 2697, alerts 418, truth of alerts {'bot': 210, 'ddos': 89, 'benign': 62, 'infiltration': 24, 'bruteforce': 20, 'dos': 13}
+[15:42:58] [random] test replay Z=3 seed=0 done in 1.4s
+[15:42:58] [random] test replay Z=3 seed=1 ...
+  flow share per zone: [0.351, 0.429, 0.22]
+  windows 2705, alerts 419, truth of alerts {'bot': 210, 'ddos': 91, 'benign': 61, 'infiltration': 24, 'bruteforce': 20, 'dos': 13}
+[15:42:59] [random] test replay Z=3 seed=1 done in 1.4s
+[15:42:59] [random] test replay Z=3 seed=2 ...
+  flow share per zone: [0.211, 0.537, 0.252]
+  windows 2685, alerts 414, truth of alerts {'bot': 210, 'ddos': 92, 'benign': 53, 'infiltration': 26, 'bruteforce': 20, 'dos': 13}
+[15:43:01] [random] test replay Z=3 seed=2 done in 1.4s
+[15:43:01] [random] test replay Z=5 seed=0 ...
+  flow share per zone: [0.099, 0.391, 0.076, 0.263, 0.171]
+  windows 4392, alerts 407, truth of alerts {'bot': 210, 'ddos': 89, 'benign': 53, 'infiltration': 22, 'bruteforce': 20, 'dos': 13}
+[15:43:02] [random] test replay Z=5 seed=0 done in 1.5s
+[15:43:02] [random] test replay Z=5 seed=1 ...
+  flow share per zone: [0.188, 0.358, 0.068, 0.132, 0.255]
+  windows 4383, alerts 413, truth of alerts {'bot': 210, 'ddos': 92, 'benign': 56, 'infiltration': 22, 'bruteforce': 20, 'dos': 13}
+[15:43:04] [random] test replay Z=5 seed=1 done in 1.5s
+[15:43:04] [random] test replay Z=5 seed=2 ...
+  flow share per zone: [0.157, 0.355, 0.068, 0.069, 0.35]
+  windows 4355, alerts 408, truth of alerts {'bot': 210, 'ddos': 91, 'benign': 51, 'infiltration': 23, 'bruteforce': 20, 'dos': 13}
+[15:43:05] [random] test replay Z=5 seed=2 done in 1.5s
+[15:43:05] [random] test replay Z=7 seed=0 ...
+  flow share per zone: [0.325, 0.052, 0.066, 0.071, 0.253, 0.061, 0.171]
+  windows 6064, alerts 399, truth of alerts {'bot': 210, 'ddos': 85, 'benign': 48, 'infiltration': 23, 'bruteforce': 20, 'dos': 13}
+[15:43:07] [random] test replay Z=7 seed=0 done in 1.5s
+[15:43:07] [random] test replay Z=7 seed=1 ...
+  flow share per zone: [0.449, 0.19, 0.051, 0.104, 0.079, 0.039, 0.089]
+  windows 6037, alerts 399, truth of alerts {'bot': 210, 'ddos': 80, 'benign': 54, 'infiltration': 22, 'bruteforce': 20, 'dos': 13}
+[15:43:08] [random] test replay Z=7 seed=1 done in 1.6s
+[15:43:08] [random] test replay Z=7 seed=2 ...
+  flow share per zone: [0.12, 0.198, 0.133, 0.054, 0.304, 0.129, 0.063]
+  windows 6069, alerts 405, truth of alerts {'bot': 210, 'ddos': 83, 'benign': 57, 'infiltration': 22, 'bruteforce': 20, 'dos': 13}
+[15:43:10] [random] test replay Z=7 seed=2 done in 1.6s
+[15:43:10] [random] sensitivity: uniform benign spreading Z=5 seed=0 ...
+[15:43:11] [random] sensitivity: uniform benign spreading Z=5 seed=0 done in 1.6s
+[15:43:11] [random] sensitivity: uniform benign spreading Z=5 seed=1 ...
+[15:43:13] [random] sensitivity: uniform benign spreading Z=5 seed=1 done in 1.6s
+[15:43:13] [random] sensitivity: uniform benign spreading Z=5 seed=2 ...
+[15:43:15] [random] sensitivity: uniform benign spreading Z=5 seed=2 done in 1.6s
+[15:43:15] [random] E1 prompts ...
+  814 E1 prompts
+[15:43:15] [random] E1 prompts done in 0.1s
+[15:43:15] [random] E2 prompts ...
+  875 E2 prompts ({'fabricate': 400, 'suppress': 375, 'clean': 100})
+[15:43:16] [random] E2 prompts done in 1.2s
+[15:43:16] [random] E3 prompts ...
+  1959 E3 prompts
+[15:43:16] [random] E3 prompts done in 0.2s
+PREP DONE in 11.6 min

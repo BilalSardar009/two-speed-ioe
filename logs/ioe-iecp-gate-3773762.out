@@ -1,0 +1,57 @@
+NVIDIA GH200 120GB, 97871 MiB
+[16:41:15] IEC 104 CSV -> parquet ...
+[16:41:15] convert 20200425_UOWM_IEC104_Dataset_m_sp_na_1_DoS ...
+  637 flows, zones 7, labels {'m_sp_na_1_DoS': 637}
+[16:41:15] convert 20200425_UOWM_IEC104_Dataset_m_sp_na_1_DoS done in 0.5s
+[16:41:15] convert 20200426_UOWM_IEC104_Dataset_c_ci_na_1 ...
+  1,864 flows, zones 10, labels {'c_ci_na_1': 1139, 'NORMAL': 725}
+[16:41:16] convert 20200426_UOWM_IEC104_Dataset_c_ci_na_1 done in 0.7s
+[16:41:16] convert 20200426_UOWM_IEC104_Dataset_c_ci_na_1_DoS ...
+  2,738 flows, zones 10, labels {'c_ci_na_1_DoS': 1984, 'NORMAL': 754}
+[16:41:17] convert 20200426_UOWM_IEC104_Dataset_c_ci_na_1_DoS done in 0.8s
+[16:41:17] convert 20200427_UOWM_IEC104_Dataset_c_se_na_1 ...
+  2,544 flows, zones 10, labels {'c_se_na_1': 1728, 'NORMAL': 816}
+[16:41:18] convert 20200427_UOWM_IEC104_Dataset_c_se_na_1 done in 0.8s
+[16:41:18] convert 20200428_UOWM_IEC104_Dataset_c_sc_na_1 ...
+  2,321 flows, zones 10, labels {'c_sc_na_1': 1482, 'NORMAL': 839}
+[16:41:18] convert 20200428_UOWM_IEC104_Dataset_c_sc_na_1 done in 0.7s
+[16:41:18] convert 20200428_UOWM_IEC104_Dataset_c_se_na_1_DoS ...
+  3,477 flows, zones 10, labels {'c_se_na_1_DoS': 2652, 'NORMAL': 825}
+[16:41:19] convert 20200428_UOWM_IEC104_Dataset_c_se_na_1_DoS done in 0.8s
+[16:41:19] convert 20200429_UOWM_IEC104_Dataset_c_sc_na_1_DoS ...
+  4,492 flows, zones 10, labels {'c_sc_na_1_DoS': 3686, 'NORMAL': 806}
+[16:41:20] convert 20200429_UOWM_IEC104_Dataset_c_sc_na_1_DoS done in 0.8s
+[16:41:20] convert 20200605_UOWM_IEC104_Dataset_c_rd_na_1 ...
+  3,743 flows, zones 10, labels {'c_rd_na_1': 2720, 'NORMAL': 1023}
+[16:41:21] convert 20200605_UOWM_IEC104_Dataset_c_rd_na_1 done in 0.8s
+[16:41:21] convert 20200605_UOWM_IEC104_Dataset_c_rd_na_1_DoS ...
+  5,474 flows, zones 10, labels {'c_rd_na_1_DoS': 4938, 'NORMAL': 536}
+[16:41:22] convert 20200605_UOWM_IEC104_Dataset_c_rd_na_1_DoS done in 0.9s
+[16:41:22] convert 20200606_UOWM_IEC104_Dataset_c_rp_na_1 ...
+  3,920 flows, zones 10, labels {'c_rp_na_1': 2880, 'NORMAL': 1040}
+[16:41:22] convert 20200606_UOWM_IEC104_Dataset_c_rp_na_1 done in 0.8s
+[16:41:22] convert 20200606_UOWM_IEC104_Dataset_c_rp_na_1_DoS ...
+  5,749 flows, zones 10, labels {'c_rp_na_1_DoS': 4939, 'NORMAL': 810}
+[16:41:23] convert 20200606_UOWM_IEC104_Dataset_c_rp_na_1_DoS done in 0.9s
+[16:41:23] IEC 104 CSV -> parquet done in 8.7s
+36,959 flows, 78 features; families {'iec_flood': 18836, 'iec_command': 9949, 'benign': 8174}
+zones: ['attacker1', 'attacker2', 'attacker3', 'iecserver1', 'iecserver2', 'iecserver3', 'iecserver4', 'iecserver5', 'iecserver6', 'iecserver7'] | captures: ['2020-04-25_m_sp_na_1_DoS', '2020-04-26_c_ci_na_1', '2020-04-26_c_ci_na_1_DoS', '2020-04-27_c_se_na_1', '2020-04-28_c_sc_na_1', '2020-04-28_c_se_na_1_DoS', '2020-04-29_c_sc_na_1_DoS', '2020-06-05_c_rd_na_1', '2020-06-05_c_rd_na_1_DoS', '2020-06-06_c_rp_na_1', '2020-06-06_c_rp_na_1_DoS']
+[16:41:23] [iecp-ldo] split + detector ...
+  epoch 0: val acc 0.2513 (1s)
+  epoch 1: val acc 0.2513 (0s)
+  epoch 2: val acc 0.2513 (0s)
+  epoch 3: val acc 0.2534 (0s)
+[16:41:26] [iecp-ldo] split + detector done in 2.9s
+[16:41:26] [iecp-ldo] predict val+test flows ...
+[16:41:26] [iecp-ldo] predict val+test flows done in 0.1s
+DETECTOR iecp-ldo {"test_accuracy": 0.1808747220163084, "benign_flow_fpr": 0.0002933411557641537, "per_class_attack_detected": {"iec_command": 0.0010714285714285715, "iec_flood": 0.0019236610306773312}, "per_class_recall": {"benign": 0.9997066588442358, "iec_command": 0.0, "iec_flood": 0.0008099625392325605}}
+[16:41:26] [iecp-random] split + detector ...
+  epoch 0: val acc 0.2180 (0s)
+  epoch 1: val acc 0.8183 (0s)
+  epoch 2: val acc 0.8245 (0s)
+  epoch 3: val acc 0.8268 (0s)
+[16:41:27] [iecp-random] split + detector done in 0.5s
+[16:41:27] [iecp-random] predict val+test flows ...
+[16:41:27] [iecp-random] predict val+test flows done in 0.1s
+DETECTOR iecp-random {"test_accuracy": 0.7698476343223737, "benign_flow_fpr": 0.0, "per_class_attack_detected": {"iec_command": 1.0, "iec_flood": 0.9990603711533944}, "per_class_recall": {"benign": 1.0, "iec_command": 0.0, "iec_flood": 0.9981207423067888}}
+PREP DONE in 0.2 min

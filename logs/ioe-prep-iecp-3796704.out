@@ -1,0 +1,155 @@
+NVIDIA GH200 120GB, 97871 MiB
+[11:17:23] IEC 104 CSV -> parquet ...
+[11:17:23] IEC 104 CSV -> parquet done in 0.2s
+22,918 flows, 78 features; families {'iec_flood': 9759, 'benign': 8174, 'iec_command': 4985}
+zones: ['iecserver1', 'iecserver2', 'iecserver3', 'iecserver4', 'iecserver5', 'iecserver6', 'iecserver7'] | captures: ['2020-04-25_m_sp_na_1_DoS', '2020-04-26_c_ci_na_1', '2020-04-26_c_ci_na_1_DoS', '2020-04-27_c_se_na_1', '2020-04-28_c_sc_na_1', '2020-04-28_c_se_na_1_DoS', '2020-04-29_c_sc_na_1_DoS', '2020-06-05_c_rd_na_1', '2020-06-05_c_rd_na_1_DoS', '2020-06-06_c_rp_na_1', '2020-06-06_c_rp_na_1_DoS']
+[11:17:24] [iecp-ldo] split + detector ...
+  epoch 0: val acc 0.3872 (1s)
+  epoch 1: val acc 0.3872 (0s)
+  epoch 2: val acc 0.8240 (0s)
+  epoch 3: val acc 0.8256 (0s)
+  epoch 4: val acc 0.8126 (0s)
+  ep 5 step 200/1560 loss 0.4852
+  epoch 5: val acc 0.7748 (0s)
+  epoch 6: val acc 0.8142 (0s)
+  epoch 7: val acc 0.8328 (0s)
+  epoch 8: val acc 0.7660 (0s)
+  epoch 9: val acc 0.8219 (0s)
+  ep 10 step 400/1560 loss 0.3505
+  epoch 10: val acc 0.7723 (0s)
+  epoch 11: val acc 0.8370 (0s)
+  epoch 12: val acc 0.8152 (0s)
+  epoch 13: val acc 0.8095 (0s)
+  epoch 14: val acc 0.7717 (0s)
+  ep 15 step 600/1560 loss 0.3697
+  epoch 15: val acc 0.7821 (0s)
+  epoch 16: val acc 0.8230 (0s)
+  epoch 17: val acc 0.8245 (0s)
+  epoch 18: val acc 0.7655 (0s)
+  epoch 19: val acc 0.8214 (0s)
+  ep 20 step 800/1560 loss 0.4030
+  epoch 20: val acc 0.7878 (0s)
+  epoch 21: val acc 0.7893 (0s)
+  epoch 22: val acc 0.8339 (0s)
+  epoch 23: val acc 0.8147 (0s)
+  epoch 24: val acc 0.7702 (0s)
+  ep 25 step 1000/1560 loss 0.3573
+  epoch 25: val acc 0.8080 (0s)
+  epoch 26: val acc 0.8375 (0s)
+  epoch 27: val acc 0.8023 (0s)
+  epoch 28: val acc 0.8049 (0s)
+  epoch 29: val acc 0.8018 (0s)
+  ep 30 step 1200/1560 loss 0.3509
+  epoch 30: val acc 0.7950 (0s)
+  epoch 31: val acc 0.8059 (0s)
+  epoch 32: val acc 0.8080 (0s)
+  epoch 33: val acc 0.7976 (0s)
+  epoch 34: val acc 0.7987 (0s)
+  ep 35 step 1400/1560 loss 0.3327
+  epoch 35: val acc 0.7981 (0s)
+  epoch 36: val acc 0.8002 (0s)
+  epoch 37: val acc 0.8012 (0s)
+  epoch 38: val acc 0.8023 (0s)
+  epoch 39: val acc 0.7992 (0s)
+[11:17:39] [iecp-ldo] split + detector done in 15.6s
+[11:17:39] [iecp-ldo] predict val+test flows ...
+[11:17:39] [iecp-ldo] predict val+test flows done in 0.1s
+DETECTOR iecp-ldo {"test_accuracy": 0.736139722346619, "benign_flow_fpr": 0.0, "per_class_attack_detected": {"iec_command": 1.0, "iec_flood": 1.0}, "per_class_recall": {"benign": 1.0, "iec_command": 0.23523131672597863, "iec_flood": 0.838859684593611}}
+[11:17:39] [iecp-ldo] calibrate on validation replay ...
+calibration {'gamma': 0.5, 'm': 1, 'fpr': 0.0, 'recall': 0.0} rule {'gamma': 0.5, 'm': 1, 'fpr': 0.0, 'recall': 0.0}
+[11:17:39] [iecp-ldo] calibrate on validation replay done in 0.0s
+[11:17:39] [iecp-ldo] memory of past alerts (validation replay) ...
+  memory: 1058 alerts, truth {'trace': 1058}
+[11:17:40] [iecp-ldo] memory of past alerts (validation replay) done in 1.1s
+[11:17:40] [iecp-ldo] test replay Z=7 seed=0 ...
+  flow share per zone: [0.153, 0.139, 0.15, 0.138, 0.136, 0.147, 0.137]
+  windows 7629, alerts 6878, truth of alerts {'trace': 6878}
+[11:17:46] [iecp-ldo] test replay Z=7 seed=0 done in 6.0s
+[11:17:46] [iecp-ldo] E1 prompts ...
+  13756 E1 prompts
+[11:17:47] [iecp-ldo] E1 prompts done in 0.4s
+[11:17:47] [iecp-ldo] E2 prompts ...
+  8 E2 prompts ({'fabricate': 8})
+[11:17:48] [iecp-ldo] E2 prompts done in 0.6s
+[11:17:48] [iecp-ldo] E3 prompts ...
+  0 E3 prompts
+[11:17:48] [iecp-ldo] E3 prompts done in 0.0s
+iecp-ldo: 6878 prompts; earlier cases available: full 5 for 0%, none for 100%
+[11:17:48] [iecp-random] split + detector ...
+  epoch 0: val acc 0.3541 (1s)
+  epoch 1: val acc 0.8472 (1s)
+  epoch 2: val acc 0.8594 (1s)
+  ep 3 step 200/2520 loss 0.6220
+  epoch 3: val acc 0.8573 (1s)
+  epoch 4: val acc 0.7229 (1s)
+  epoch 5: val acc 0.7659 (1s)
+  ep 6 step 400/2520 loss 0.4303
+  epoch 6: val acc 0.8522 (1s)
+  epoch 7: val acc 0.6371 (1s)
+  epoch 8: val acc 0.8046 (1s)
+  ep 9 step 600/2520 loss 0.4095
+  epoch 9: val acc 0.7528 (1s)
+  epoch 10: val acc 0.7440 (1s)
+  epoch 11: val acc 0.6754 (1s)
+  ep 12 step 800/2520 loss 0.4513
+  epoch 12: val acc 0.7406 (1s)
+  epoch 13: val acc 0.7764 (1s)
+  epoch 14: val acc 0.7663 (1s)
+  ep 15 step 1000/2520 loss 0.3830
+  epoch 15: val acc 0.7655 (1s)
+  epoch 16: val acc 0.6931 (1s)
+  epoch 17: val acc 0.7499 (1s)
+  epoch 18: val acc 0.7318 (1s)
+  ep 19 step 1200/2520 loss 0.3641
+  epoch 19: val acc 0.7166 (1s)
+  epoch 20: val acc 0.7419 (1s)
+  epoch 21: val acc 0.7069 (1s)
+  ep 22 step 1400/2520 loss 0.3952
+  epoch 22: val acc 0.7537 (1s)
+  epoch 23: val acc 0.7006 (1s)
+  epoch 24: val acc 0.7301 (1s)
+  ep 25 step 1600/2520 loss 0.3780
+  epoch 25: val acc 0.7171 (1s)
+  epoch 26: val acc 0.7448 (1s)
+  epoch 27: val acc 0.7352 (1s)
+  ep 28 step 1800/2520 loss 0.3966
+  epoch 28: val acc 0.7491 (1s)
+  epoch 29: val acc 0.7419 (1s)
+  epoch 30: val acc 0.7048 (1s)
+  ep 31 step 2000/2520 loss 0.4158
+  epoch 31: val acc 0.7406 (1s)
+  epoch 32: val acc 0.7465 (1s)
+  epoch 33: val acc 0.7196 (1s)
+  ep 34 step 2200/2520 loss 0.3516
+  epoch 34: val acc 0.7528 (1s)
+  epoch 35: val acc 0.7339 (1s)
+  epoch 36: val acc 0.7364 (1s)
+  epoch 37: val acc 0.7385 (1s)
+  ep 38 step 2400/2520 loss 0.3954
+  epoch 38: val acc 0.7360 (1s)
+  epoch 39: val acc 0.7347 (1s)
+[11:18:09] [iecp-random] split + detector done in 21.4s
+[11:18:09] [iecp-random] predict val+test flows ...
+[11:18:09] [iecp-random] predict val+test flows done in 0.1s
+DETECTOR iecp-random {"test_accuracy": 0.7891868323523, "benign_flow_fpr": 0.0, "per_class_attack_detected": {"iec_command": 1.0, "iec_flood": 1.0}, "per_class_recall": {"benign": 1.0, "iec_command": 0.4405594405594406, "iec_flood": 0.7804328223624887}}
+[11:18:09] [iecp-random] calibrate on validation replay ...
+calibration {'gamma': 0.5, 'm': 2, 'fpr': 0.0, 'recall': 0.0} rule {'gamma': 0.5, 'm': 2, 'fpr': 0.0, 'recall': 0.0}
+[11:18:09] [iecp-random] calibrate on validation replay done in 0.0s
+[11:18:09] [iecp-random] memory of past alerts (validation replay) ...
+  memory: 176 alerts, truth {'trace': 176}
+[11:18:10] [iecp-random] memory of past alerts (validation replay) done in 0.7s
+[11:18:10] [iecp-random] test replay Z=7 seed=0 ...
+  flow share per zone: [0.151, 0.138, 0.147, 0.141, 0.141, 0.146, 0.137]
+  windows 3236, alerts 321, truth of alerts {'trace': 321}
+[11:18:11] [iecp-random] test replay Z=7 seed=0 done in 1.3s
+[11:18:11] [iecp-random] E1 prompts ...
+  642 E1 prompts
+[11:18:11] [iecp-random] E1 prompts done in 0.0s
+[11:18:11] [iecp-random] E2 prompts ...
+  0 E2 prompts ({})
+[11:18:12] [iecp-random] E2 prompts done in 0.3s
+[11:18:12] [iecp-random] E3 prompts ...
+  0 E3 prompts
+[11:18:12] [iecp-random] E3 prompts done in 0.0s
+iecp-random: 321 prompts; earlier cases available: full 5 for 0%, none for 100%
+PREP DONE in 0.8 min

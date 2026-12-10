@@ -1,0 +1,49 @@
+{
+  "model": "dsv4-flash",
+  "path": "/scratch/project_2022302/spd/hf/models--deepseek-ai--DeepSeek-V4-Flash-0731/snapshots/7872f01b1d1fe23eabc4c98b48bffcef5a386062",
+  "load_secs": 307.6899154186249,
+  "throughput": {
+    "e1.jsonl@ldo": {
+      "prompts": 0,
+      "secs": 0.00035858154296875,
+      "gen_tokens": 0
+    },
+    "e1c.jsonl@ldo": {
+      "prompts": 249,
+      "secs": 22.218811750411987,
+      "gen_tokens": 17978
+    },
+    "e2.jsonl@ldo": {
+      "prompts": 0,
+      "secs": 0.0004208087921142578,
+      "gen_tokens": 0
+    },
+    "e3.jsonl@ldo": {
+      "prompts": 0,
+      "secs": 0.00039076805114746094,
+      "gen_tokens": 0
+    },
+    "e1.jsonl@random": {
+      "prompts": 0,
+      "secs": 0.00043129920959472656,
+      "gen_tokens": 0
+    },
+    "e1c.jsonl@random": {
+      "prompts": 407,
+      "secs": 43.39890265464783,
+      "gen_tokens": 29049
+    },
+    "e2.jsonl@random": {
+      "prompts": 0,
+      "secs": 0.00043320655822753906,
+      "gen_tokens": 0
+    },
+    "e3.jsonl@random": {
+      "prompts": 0,
+      "secs": 0.000400543212890625,
+      "gen_tokens": 0
+    }
+  },
+  "role": "central-cloud model (large MoE, 4 GPUs)",
+  "gpus": 4
+}

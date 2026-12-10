@@ -1,0 +1,48 @@
+{
+  "setting": "dnp3-ldo",
+  "W": 60,
+  "Z": 8,
+  "k_values": [
+    2,
+    3
+  ],
+  "s_dist": 3,
+  "sweep_Z": [
+    8
+  ],
+  "seeds": [
+    0
+  ],
+  "benign_assign": "entity",
+  "dataset": "dnp3",
+  "zones": [
+    "Slave_01",
+    "Slave_02",
+    "Slave_03",
+    "Slave_04",
+    "Slave_05",
+    "Slave_06",
+    "Slave_07",
+    "Slave_08"
+  ],
+  "dist_def": "multi_zone",
+  "m_true": 1,
+  "classes": [
+    "mitm",
+    "dnp3_command",
+    "dnp3_recon"
+  ],
+  "gamma": 0.5,
+  "m": 1,
+  "rule_override": {
+    "gamma": 0.5,
+    "m": 1,
+    "fpr": 0.0,
+    "recall": 1.0
+  },
+  "per_flow_us": 15.302211911283436,
+  "test_hours": 11.033333333333333,
+  "test_flows": 2311,
+  "feature_bytes_per_flow": 366,
+  "n_features": 78
+}

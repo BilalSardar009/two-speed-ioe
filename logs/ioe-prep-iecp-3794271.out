@@ -1,0 +1,66 @@
+NVIDIA GH200 120GB, 97871 MiB
+[10:02:32] IEC 104 CSV -> parquet ...
+[10:02:32] IEC 104 CSV -> parquet done in 0.2s
+22,918 flows, 78 features; families {'iec_flood': 9759, 'benign': 8174, 'iec_command': 4985}
+zones: ['iecserver1', 'iecserver2', 'iecserver3', 'iecserver4', 'iecserver5', 'iecserver6', 'iecserver7'] | captures: ['2020-04-25_m_sp_na_1_DoS', '2020-04-26_c_ci_na_1', '2020-04-26_c_ci_na_1_DoS', '2020-04-27_c_se_na_1', '2020-04-28_c_sc_na_1', '2020-04-28_c_se_na_1_DoS', '2020-04-29_c_sc_na_1_DoS', '2020-06-05_c_rd_na_1', '2020-06-05_c_rd_na_1_DoS', '2020-06-06_c_rp_na_1', '2020-06-06_c_rp_na_1_DoS']
+[10:02:32] [iecp-ldo] split + detector ...
+  epoch 0: val acc 0.3872 (1s)
+  epoch 1: val acc 0.3872 (0s)
+  epoch 2: val acc 0.3872 (0s)
+  epoch 3: val acc 0.3872 (0s)
+[10:02:36] [iecp-ldo] split + detector done in 3.7s
+[10:02:36] [iecp-ldo] predict val+test flows ...
+[10:02:36] [iecp-ldo] predict val+test flows done in 0.1s
+DETECTOR iecp-ldo {"test_accuracy": 0.30532915360501567, "benign_flow_fpr": 0.0, "per_class_attack_detected": {"iec_command": 0.0, "iec_flood": 0.0}, "per_class_recall": {"benign": 1.0, "iec_command": 0.0, "iec_flood": 0.0}}
+[10:02:36] [iecp-ldo] calibrate on validation replay ...
+calibration {'gamma': 0.5, 'm': 1, 'fpr': 0.0, 'recall': 0.0} rule {'gamma': 0.5, 'm': 1, 'fpr': 0.0, 'recall': 0.0}
+[10:02:36] [iecp-ldo] calibrate on validation replay done in 0.0s
+[10:02:36] [iecp-ldo] memory of past alerts (validation replay) ...
+  memory: 0 alerts, truth {}
+[10:02:36] [iecp-ldo] memory of past alerts (validation replay) done in 0.2s
+[10:02:36] [iecp-ldo] test replay Z=7 seed=0 ...
+  flow share per zone: [0.153, 0.139, 0.15, 0.138, 0.136, 0.147, 0.137]
+  windows 7629, alerts 0, truth of alerts {}
+[10:02:38] [iecp-ldo] test replay Z=7 seed=0 done in 1.3s
+[iecp-ldo] no alerts in the test replay: no prompts written
+[10:02:38] [iecp-ldo] E1 prompts ...
+  0 E1 prompts
+[10:02:38] [iecp-ldo] E1 prompts done in 0.0s
+[10:02:38] [iecp-ldo] E2 prompts ...
+  8 E2 prompts ({'fabricate': 8})
+[10:02:38] [iecp-ldo] E2 prompts done in 0.6s
+[10:02:38] [iecp-ldo] E3 prompts ...
+  0 E3 prompts
+[10:02:38] [iecp-ldo] E3 prompts done in 0.0s
+iecp-ldo: 0 prompts; earlier cases available: full 5 for 0%, none for 100%
+[10:02:38] [iecp-random] split + detector ...
+  epoch 0: val acc 0.3541 (0s)
+  epoch 1: val acc 0.3541 (0s)
+  epoch 2: val acc 0.3541 (0s)
+  epoch 3: val acc 0.3541 (0s)
+[10:02:39] [iecp-random] split + detector done in 0.3s
+[10:02:39] [iecp-random] predict val+test flows ...
+[10:02:39] [iecp-random] predict val+test flows done in 0.0s
+DETECTOR iecp-random {"test_accuracy": 0.32940919991279705, "benign_flow_fpr": 0.0, "per_class_attack_detected": {"iec_command": 0.0, "iec_flood": 0.0}, "per_class_recall": {"benign": 1.0, "iec_command": 0.0, "iec_flood": 0.0}}
+[10:02:39] [iecp-random] calibrate on validation replay ...
+calibration {'gamma': 0.5, 'm': 1, 'fpr': 0.0, 'recall': 0.0} rule {'gamma': 0.5, 'm': 1, 'fpr': 0.0, 'recall': 0.0}
+[10:02:39] [iecp-random] calibrate on validation replay done in 0.0s
+[10:02:39] [iecp-random] memory of past alerts (validation replay) ...
+  memory: 0 alerts, truth {}
+[10:02:39] [iecp-random] memory of past alerts (validation replay) done in 0.3s
+[10:02:39] [iecp-random] test replay Z=7 seed=0 ...
+  flow share per zone: [0.151, 0.138, 0.147, 0.141, 0.141, 0.146, 0.137]
+  windows 3236, alerts 0, truth of alerts {}
+[10:02:40] [iecp-random] test replay Z=7 seed=0 done in 0.5s
+[iecp-random] no alerts in the test replay: no prompts written
+[10:02:40] [iecp-random] E1 prompts ...
+  0 E1 prompts
+[10:02:40] [iecp-random] E1 prompts done in 0.0s
+[10:02:40] [iecp-random] E2 prompts ...
+  0 E2 prompts ({})
+[10:02:40] [iecp-random] E2 prompts done in 0.3s
+[10:02:40] [iecp-random] E3 prompts ...
+  0 E3 prompts
+[10:02:40] [iecp-random] E3 prompts done in 0.0s
+iecp-random: 0 prompts; earlier cases available: full 5 for 0%, none for 100%
+PREP DONE in 0.1 min

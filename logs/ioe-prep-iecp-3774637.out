@@ -1,0 +1,78 @@
+NVIDIA GH200 120GB, 97871 MiB
+[17:08:50] IEC 104 CSV -> parquet ...
+[17:08:50] convert 20200425_UOWM_IEC104_Dataset_m_sp_na_1_DoS ...
+  637 flows, zones 7, labels {'m_sp_na_1_DoS': 637}
+[17:08:51] convert 20200425_UOWM_IEC104_Dataset_m_sp_na_1_DoS done in 0.8s
+[17:08:51] convert 20200426_UOWM_IEC104_Dataset_c_ci_na_1 ...
+  1,295 flows, zones 7, labels {'NORMAL': 725, 'c_ci_na_1': 570}
+[17:08:52] convert 20200426_UOWM_IEC104_Dataset_c_ci_na_1 done in 0.8s
+[17:08:52] convert 20200426_UOWM_IEC104_Dataset_c_ci_na_1_DoS ...
+  1,746 flows, zones 7, labels {'c_ci_na_1_DoS': 992, 'NORMAL': 754}
+[17:08:53] convert 20200426_UOWM_IEC104_Dataset_c_ci_na_1_DoS done in 0.8s
+[17:08:53] convert 20200427_UOWM_IEC104_Dataset_c_se_na_1 ...
+  1,680 flows, zones 7, labels {'c_se_na_1': 864, 'NORMAL': 816}
+[17:08:53] convert 20200427_UOWM_IEC104_Dataset_c_se_na_1 done in 0.8s
+[17:08:53] convert 20200428_UOWM_IEC104_Dataset_c_sc_na_1 ...
+  1,580 flows, zones 7, labels {'NORMAL': 839, 'c_sc_na_1': 741}
+[17:08:54] convert 20200428_UOWM_IEC104_Dataset_c_sc_na_1 done in 0.9s
+[17:08:54] convert 20200428_UOWM_IEC104_Dataset_c_se_na_1_DoS ...
+  2,166 flows, zones 7, labels {'c_se_na_1_DoS': 1341, 'NORMAL': 825}
+[17:08:55] convert 20200428_UOWM_IEC104_Dataset_c_se_na_1_DoS done in 0.9s
+[17:08:55] convert 20200429_UOWM_IEC104_Dataset_c_sc_na_1_DoS ...
+  2,649 flows, zones 7, labels {'c_sc_na_1_DoS': 1843, 'NORMAL': 806}
+[17:08:56] convert 20200429_UOWM_IEC104_Dataset_c_sc_na_1_DoS done in 0.9s
+[17:08:56] convert 20200605_UOWM_IEC104_Dataset_c_rd_na_1 ...
+  2,383 flows, zones 7, labels {'c_rd_na_1': 1360, 'NORMAL': 1023}
+[17:08:57] convert 20200605_UOWM_IEC104_Dataset_c_rd_na_1 done in 0.9s
+[17:08:57] convert 20200605_UOWM_IEC104_Dataset_c_rd_na_1_DoS ...
+  3,004 flows, zones 7, labels {'c_rd_na_1_DoS': 2468, 'NORMAL': 536}
+[17:08:58] convert 20200605_UOWM_IEC104_Dataset_c_rd_na_1_DoS done in 0.9s
+[17:08:58] convert 20200606_UOWM_IEC104_Dataset_c_rp_na_1 ...
+  2,490 flows, zones 7, labels {'c_rp_na_1': 1450, 'NORMAL': 1040}
+[17:08:59] convert 20200606_UOWM_IEC104_Dataset_c_rp_na_1 done in 0.9s
+[17:08:59] convert 20200606_UOWM_IEC104_Dataset_c_rp_na_1_DoS ...
+  3,288 flows, zones 7, labels {'c_rp_na_1_DoS': 2478, 'NORMAL': 810}
+[17:09:00] convert 20200606_UOWM_IEC104_Dataset_c_rp_na_1_DoS done in 0.9s
+[17:09:00] IEC 104 CSV -> parquet done in 9.8s
+22,918 flows, 78 features; families {'iec_flood': 9759, 'benign': 8174, 'iec_command': 4985}
+zones: ['iecserver1', 'iecserver2', 'iecserver3', 'iecserver4', 'iecserver5', 'iecserver6', 'iecserver7'] | captures: ['2020-04-25_m_sp_na_1_DoS', '2020-04-26_c_ci_na_1', '2020-04-26_c_ci_na_1_DoS', '2020-04-27_c_se_na_1', '2020-04-28_c_sc_na_1', '2020-04-28_c_se_na_1_DoS', '2020-04-29_c_sc_na_1_DoS', '2020-06-05_c_rd_na_1', '2020-06-05_c_rd_na_1_DoS', '2020-06-06_c_rp_na_1', '2020-06-06_c_rp_na_1_DoS']
+[17:09:00] [iecp-ldo] split + detector ...
+  epoch 0: val acc 0.3872 (1s)
+  epoch 1: val acc 0.3872 (0s)
+  epoch 2: val acc 0.3872 (0s)
+  epoch 3: val acc 0.3872 (0s)
+[17:09:04] [iecp-ldo] split + detector done in 4.2s
+[17:09:04] [iecp-ldo] predict val+test flows ...
+[17:09:04] [iecp-ldo] predict val+test flows done in 0.1s
+DETECTOR iecp-ldo {"test_accuracy": 0.30532915360501567, "benign_flow_fpr": 0.0, "per_class_attack_detected": {"iec_command": 0.0, "iec_flood": 0.0}, "per_class_recall": {"benign": 1.0, "iec_command": 0.0, "iec_flood": 0.0}}
+[17:09:04] [iecp-ldo] calibrate on validation replay ...
+calibration {'gamma': 0.5, 'm': 1, 'fpr': 0.0, 'recall': 0.0} rule {'gamma': 0.5, 'm': 1, 'fpr': 0.0, 'recall': 0.0}
+[17:09:04] [iecp-ldo] calibrate on validation replay done in 0.0s
+[17:09:04] [iecp-ldo] memory of past alerts (validation replay) ...
+  memory: 0 alerts, truth {}
+[17:09:05] [iecp-ldo] memory of past alerts (validation replay) done in 0.5s
+[17:09:05] [iecp-ldo] test replay Z=7 seed=0 ...
+  flow share per zone: [0.153, 0.139, 0.15, 0.138, 0.136, 0.147, 0.137]
+  windows 7629, alerts 0, truth of alerts {}
+[17:09:07] [iecp-ldo] test replay Z=7 seed=0 done in 2.1s
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/scratch/project_2022146/Magazine/ioe-net/ioe/prep.py", line 234, in <module>
+    main()
+  File "/scratch/project_2022146/Magazine/ioe-net/ioe/prep.py", line 229, in main
+    run_setting(args, df, feat_cols, s.strip(), zone_names)
+  File "/scratch/project_2022146/Magazine/ioe-net/ioe/prep.py", line 144, in run_setting
+    mem = agents.CaseMemory(mem_alerts)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/project_2022146/Magazine/ioe-net/ioe/agents.py", line 99, in __init__
+    a = alerts_val[alerts_val["truth"] != "trace"].reset_index(drop=True)
+                   ~~~~~~~~~~^^^^^^^^^
+  File "/usr/local/lib64/python3.12/site-packages/pandas/core/frame.py", line 4378, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib64/python3.12/site-packages/pandas/core/indexes/range.py", line 525, in get_loc
+    raise KeyError(key)
+KeyError: 'truth'
+srun: error: rg1134: task 0: Exited with exit code 1
+srun: Terminating StepId=3774637.0

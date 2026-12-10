@@ -1,0 +1,398 @@
+\begin{tabular}{llrrrllrrrrrrrrrrrrrrrrrr}
+\toprule
+setting & benign_assign & Z & k & seed & policy & model & attack_windows & recall & false_confirmations & false_conf_per_zone_day & precision & recall_dnp3_command & recall_mitm & recall_distributed & recall_localised & recall_dnp3_recon & recall_iec_command & recall_iec_flood & recall_ddos & recall_infiltration & recall_web & recall_bot & recall_bruteforce & recall_dos \\
+\midrule
+dnp3-ldo & entity & 8 & 2 & 0 & local-only & - & 1416 & 0.143 & 1 & 0.272 & 0.995 & 0.005 & 0.553 & 0.139 & 0.181 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-ldo & entity & 8 & 2 & 0 & quorum & - & 1416 & 0.062 & 0 & 0.000 & 1.000 & 0.002 & 0.240 & 0.070 & 0.000 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-ldo & entity & 8 & 2 & 0 & quorum+rule & - & 1416 & 0.143 & 1 & 0.272 & 0.995 & 0.005 & 0.553 & 0.139 & 0.181 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-ldo & entity & 8 & 2 & 0 & quorum+kNN & - & 1416 & 0.143 & 1 & 0.272 & 0.995 & 0.005 & 0.553 & 0.139 & 0.181 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-ldo & entity & 8 & 2 & 0 & kNN (all alerts) & - & 1416 & 0.143 & 1 & 0.272 & 0.995 & 0.005 & 0.553 & 0.139 & 0.181 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-ldo & entity & 8 & 2 & 0 & rule (all alerts) & - & 1416 & 0.143 & 1 & 0.272 & 0.995 & 0.005 & 0.553 & 0.139 & 0.181 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-ldo & entity & 8 & 2 & 0 & kNN causal (all alerts) & - & 1416 & 0.143 & 1 & 0.272 & 0.995 & 0.005 & 0.553 & 0.139 & 0.181 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-ldo & entity & 8 & 3 & 0 & local-only & - & 1416 & 0.143 & 1 & 0.272 & 0.995 & 0.005 & 0.553 & 0.139 & 0.181 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-ldo & entity & 8 & 3 & 0 & quorum & - & 1416 & 0.017 & 0 & 0.000 & 1.000 & 0.000 & 0.067 & 0.019 & 0.000 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-ldo & entity & 8 & 3 & 0 & quorum+rule & - & 1416 & 0.143 & 1 & 0.272 & 0.995 & 0.005 & 0.553 & 0.139 & 0.181 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-ldo & entity & 8 & 3 & 0 & quorum+kNN & - & 1416 & 0.143 & 1 & 0.272 & 0.995 & 0.005 & 0.553 & 0.139 & 0.181 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-ldo & entity & 8 & 3 & 0 & kNN (all alerts) & - & 1416 & 0.143 & 1 & 0.272 & 0.995 & 0.005 & 0.553 & 0.139 & 0.181 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-ldo & entity & 8 & 3 & 0 & rule (all alerts) & - & 1416 & 0.143 & 1 & 0.272 & 0.995 & 0.005 & 0.553 & 0.139 & 0.181 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-ldo & entity & 8 & 3 & 0 & kNN causal (all alerts) & - & 1416 & 0.143 & 1 & 0.272 & 0.995 & 0.005 & 0.553 & 0.139 & 0.181 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-random & entity & 8 & 2 & 0 & local-only & - & 1140 & 0.871 & 0 & 0.000 & 1.000 & 0.826 & 1.000 & 0.874 & 0.789 & 1.000 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-random & entity & 8 & 2 & 0 & quorum & - & 1140 & 0.824 & 0 & 0.000 & 1.000 & 0.774 & 0.855 & 0.852 & 0.000 & 1.000 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-random & entity & 8 & 2 & 0 & quorum+rule & - & 1140 & 0.871 & 0 & 0.000 & 1.000 & 0.826 & 1.000 & 0.874 & 0.789 & 1.000 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-random & entity & 8 & 2 & 0 & quorum+kNN & - & 1140 & 0.871 & 0 & 0.000 & 1.000 & 0.826 & 1.000 & 0.874 & 0.789 & 1.000 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-random & entity & 8 & 2 & 0 & kNN (all alerts) & - & 1140 & 0.871 & 0 & 0.000 & 1.000 & 0.826 & 1.000 & 0.874 & 0.789 & 1.000 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-random & entity & 8 & 2 & 0 & rule (all alerts) & - & 1140 & 0.871 & 0 & 0.000 & 1.000 & 0.826 & 1.000 & 0.874 & 0.789 & 1.000 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-random & entity & 8 & 2 & 0 & kNN causal (all alerts) & - & 1140 & 0.871 & 0 & 0.000 & 1.000 & 0.826 & 1.000 & 0.874 & 0.789 & 1.000 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-random & entity & 8 & 3 & 0 & local-only & - & 1140 & 0.871 & 0 & 0.000 & 1.000 & 0.826 & 1.000 & 0.874 & 0.789 & 1.000 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-random & entity & 8 & 3 & 0 & quorum & - & 1140 & 0.796 & 0 & 0.000 & 1.000 & 0.760 & 0.565 & 0.823 & 0.000 & 1.000 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-random & entity & 8 & 3 & 0 & quorum+rule & - & 1140 & 0.871 & 0 & 0.000 & 1.000 & 0.826 & 1.000 & 0.874 & 0.789 & 1.000 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-random & entity & 8 & 3 & 0 & quorum+kNN & - & 1140 & 0.871 & 0 & 0.000 & 1.000 & 0.826 & 1.000 & 0.874 & 0.789 & 1.000 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-random & entity & 8 & 3 & 0 & kNN (all alerts) & - & 1140 & 0.871 & 0 & 0.000 & 1.000 & 0.826 & 1.000 & 0.874 & 0.789 & 1.000 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-random & entity & 8 & 3 & 0 & rule (all alerts) & - & 1140 & 0.871 & 0 & 0.000 & 1.000 & 0.826 & 1.000 & 0.874 & 0.789 & 1.000 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-random & entity & 8 & 3 & 0 & kNN causal (all alerts) & - & 1140 & 0.871 & 0 & 0.000 & 1.000 & 0.826 & 1.000 & 0.874 & 0.789 & 1.000 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-ldo & entity & 7 & 2 & 0 & local-only & - & 6973 & 0.986 & 0 & 0.000 & 1.000 & NaN & NaN & 0.986 & 1.000 & NaN & 0.987 & 0.986 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-ldo & entity & 7 & 2 & 0 & quorum & - & 6973 & 0.919 & 0 & 0.000 & 1.000 & NaN & NaN & 0.920 & 0.000 & NaN & 0.902 & 0.930 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-ldo & entity & 7 & 2 & 0 & quorum+rule & - & 6973 & 0.986 & 0 & 0.000 & 1.000 & NaN & NaN & 0.986 & 1.000 & NaN & 0.987 & 0.986 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-ldo & entity & 7 & 2 & 0 & quorum+kNN & - & 6973 & 0.986 & 0 & 0.000 & 1.000 & NaN & NaN & 0.986 & 1.000 & NaN & 0.987 & 0.986 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-ldo & entity & 7 & 2 & 0 & kNN (all alerts) & - & 6973 & 0.986 & 0 & 0.000 & 1.000 & NaN & NaN & 0.986 & 1.000 & NaN & 0.987 & 0.986 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-ldo & entity & 7 & 2 & 0 & rule (all alerts) & - & 6973 & 0.986 & 0 & 0.000 & 1.000 & NaN & NaN & 0.986 & 1.000 & NaN & 0.987 & 0.986 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-ldo & entity & 7 & 2 & 0 & kNN causal (all alerts) & - & 6973 & 0.986 & 0 & 0.000 & 1.000 & NaN & NaN & 0.986 & 1.000 & NaN & 0.987 & 0.986 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-ldo & entity & 7 & 3 & 0 & local-only & - & 6973 & 0.986 & 0 & 0.000 & 1.000 & NaN & NaN & 0.986 & 1.000 & NaN & 0.987 & 0.986 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-ldo & entity & 7 & 3 & 0 & quorum & - & 6973 & 0.815 & 0 & 0.000 & 1.000 & NaN & NaN & 0.816 & 0.000 & NaN & 0.733 & 0.871 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-ldo & entity & 7 & 3 & 0 & quorum+rule & - & 6973 & 0.986 & 0 & 0.000 & 1.000 & NaN & NaN & 0.986 & 1.000 & NaN & 0.987 & 0.986 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-ldo & entity & 7 & 3 & 0 & quorum+kNN & - & 6973 & 0.986 & 0 & 0.000 & 1.000 & NaN & NaN & 0.986 & 1.000 & NaN & 0.987 & 0.986 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-ldo & entity & 7 & 3 & 0 & kNN (all alerts) & - & 6973 & 0.986 & 0 & 0.000 & 1.000 & NaN & NaN & 0.986 & 1.000 & NaN & 0.987 & 0.986 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-ldo & entity & 7 & 3 & 0 & rule (all alerts) & - & 6973 & 0.986 & 0 & 0.000 & 1.000 & NaN & NaN & 0.986 & 1.000 & NaN & 0.987 & 0.986 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-ldo & entity & 7 & 3 & 0 & kNN causal (all alerts) & - & 6973 & 0.986 & 0 & 0.000 & 1.000 & NaN & NaN & 0.986 & 1.000 & NaN & 0.987 & 0.986 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-random & entity & 7 & 2 & 0 & local-only & - & 2743 & 0.988 & 0 & 0.000 & 1.000 & NaN & NaN & 0.987 & 1.000 & NaN & 0.988 & 0.987 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-random & entity & 7 & 2 & 0 & quorum & - & 2743 & 0.922 & 0 & 0.000 & 1.000 & NaN & NaN & 0.934 & 0.000 & NaN & 0.896 & 0.934 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-random & entity & 7 & 2 & 0 & quorum+rule & - & 2743 & 0.927 & 0 & 0.000 & 1.000 & NaN & NaN & 0.939 & 0.000 & NaN & 0.896 & 0.942 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-random & entity & 7 & 2 & 0 & quorum+kNN & - & 2743 & 0.988 & 0 & 0.000 & 1.000 & NaN & NaN & 0.987 & 1.000 & NaN & 0.988 & 0.987 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-random & entity & 7 & 2 & 0 & kNN (all alerts) & - & 2743 & 0.988 & 0 & 0.000 & 1.000 & NaN & NaN & 0.987 & 1.000 & NaN & 0.988 & 0.987 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-random & entity & 7 & 2 & 0 & rule (all alerts) & - & 2743 & 0.117 & 0 & 0.000 & 1.000 & NaN & NaN & 0.119 & 0.000 & NaN & 0.000 & 0.170 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-random & entity & 7 & 2 & 0 & kNN causal (all alerts) & - & 2743 & 0.988 & 0 & 0.000 & 1.000 & NaN & NaN & 0.987 & 1.000 & NaN & 0.988 & 0.987 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-random & entity & 7 & 3 & 0 & local-only & - & 2743 & 0.988 & 0 & 0.000 & 1.000 & NaN & NaN & 0.987 & 1.000 & NaN & 0.988 & 0.987 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-random & entity & 7 & 3 & 0 & quorum & - & 2743 & 0.803 & 0 & 0.000 & 1.000 & NaN & NaN & 0.814 & 0.000 & NaN & 0.693 & 0.853 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-random & entity & 7 & 3 & 0 & quorum+rule & - & 2743 & 0.817 & 0 & 0.000 & 1.000 & NaN & NaN & 0.828 & 0.000 & NaN & 0.693 & 0.874 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-random & entity & 7 & 3 & 0 & quorum+kNN & - & 2743 & 0.988 & 0 & 0.000 & 1.000 & NaN & NaN & 0.987 & 1.000 & NaN & 0.988 & 0.987 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-random & entity & 7 & 3 & 0 & kNN (all alerts) & - & 2743 & 0.988 & 0 & 0.000 & 1.000 & NaN & NaN & 0.987 & 1.000 & NaN & 0.988 & 0.987 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-random & entity & 7 & 3 & 0 & rule (all alerts) & - & 2743 & 0.117 & 0 & 0.000 & 1.000 & NaN & NaN & 0.119 & 0.000 & NaN & 0.000 & 0.170 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-random & entity & 7 & 3 & 0 & kNN causal (all alerts) & - & 2743 & 0.988 & 0 & 0.000 & 1.000 & NaN & NaN & 0.987 & 1.000 & NaN & 0.988 & 0.987 & NaN & NaN & NaN & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 2 & 0 & local-only & - & 387 & 0.558 & 2 & 0.741 & 0.991 & NaN & NaN & 0.897 & 0.282 & NaN & NaN & NaN & 0.897 & 0.368 & 0.052 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 2 & 0 & quorum & - & 387 & 0.403 & 2 & 0.741 & 0.987 & NaN & NaN & 0.897 & 0.000 & NaN & NaN & NaN & 0.897 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 2 & 0 & quorum+rule & - & 387 & 0.403 & 2 & 0.741 & 0.987 & NaN & NaN & 0.897 & 0.000 & NaN & NaN & NaN & 0.897 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 2 & 0 & quorum+kNN & - & 387 & 0.550 & 2 & 0.741 & 0.991 & NaN & NaN & 0.897 & 0.268 & NaN & NaN & NaN & 0.897 & 0.368 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 2 & 0 & kNN (all alerts) & - & 387 & 0.419 & 2 & 0.741 & 0.988 & NaN & NaN & 0.603 & 0.268 & NaN & NaN & NaN & 0.603 & 0.368 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 2 & 0 & rule (all alerts) & - & 387 & 0.403 & 0 & 0.000 & 1.000 & NaN & NaN & 0.897 & 0.000 & NaN & NaN & NaN & 0.897 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 2 & 0 & kNN causal (all alerts) & - & 387 & 0.419 & 2 & 0.741 & 0.988 & NaN & NaN & 0.603 & 0.268 & NaN & NaN & NaN & 0.603 & 0.368 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 3 & 0 & local-only & - & 387 & 0.558 & 2 & 0.741 & 0.991 & NaN & NaN & 0.897 & 0.282 & NaN & NaN & NaN & 0.897 & 0.368 & 0.052 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 3 & 0 & quorum & - & 387 & 0.388 & 0 & 0.000 & 1.000 & NaN & NaN & 0.862 & 0.000 & NaN & NaN & NaN & 0.862 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 3 & 0 & quorum+rule & - & 387 & 0.403 & 0 & 0.000 & 1.000 & NaN & NaN & 0.897 & 0.000 & NaN & NaN & NaN & 0.897 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 3 & 0 & quorum+kNN & - & 387 & 0.550 & 2 & 0.741 & 0.991 & NaN & NaN & 0.897 & 0.268 & NaN & NaN & NaN & 0.897 & 0.368 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 3 & 0 & kNN (all alerts) & - & 387 & 0.419 & 2 & 0.741 & 0.988 & NaN & NaN & 0.603 & 0.268 & NaN & NaN & NaN & 0.603 & 0.368 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 3 & 0 & rule (all alerts) & - & 387 & 0.403 & 0 & 0.000 & 1.000 & NaN & NaN & 0.897 & 0.000 & NaN & NaN & NaN & 0.897 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 3 & 0 & kNN causal (all alerts) & - & 387 & 0.419 & 2 & 0.741 & 0.988 & NaN & NaN & 0.603 & 0.268 & NaN & NaN & NaN & 0.603 & 0.368 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 2 & 1 & local-only & - & 386 & 0.557 & 3 & 1.111 & 0.986 & NaN & NaN & 0.896 & 0.282 & NaN & NaN & NaN & 0.896 & 0.368 & 0.052 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 2 & 1 & quorum & - & 386 & 0.399 & 0 & 0.000 & 1.000 & NaN & NaN & 0.890 & 0.000 & NaN & NaN & NaN & 0.890 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 2 & 1 & quorum+rule & - & 386 & 0.402 & 1 & 0.370 & 0.994 & NaN & NaN & 0.896 & 0.000 & NaN & NaN & NaN & 0.896 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 2 & 1 & quorum+kNN & - & 386 & 0.549 & 3 & 1.111 & 0.986 & NaN & NaN & 0.896 & 0.268 & NaN & NaN & NaN & 0.896 & 0.368 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 2 & 1 & kNN (all alerts) & - & 386 & 0.417 & 3 & 1.111 & 0.982 & NaN & NaN & 0.601 & 0.268 & NaN & NaN & NaN & 0.601 & 0.368 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 2 & 1 & rule (all alerts) & - & 386 & 0.402 & 1 & 0.370 & 0.994 & NaN & NaN & 0.896 & 0.000 & NaN & NaN & NaN & 0.896 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 2 & 1 & kNN causal (all alerts) & - & 386 & 0.417 & 3 & 1.111 & 0.982 & NaN & NaN & 0.601 & 0.268 & NaN & NaN & NaN & 0.601 & 0.368 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 3 & 1 & local-only & - & 386 & 0.557 & 3 & 1.111 & 0.986 & NaN & NaN & 0.896 & 0.282 & NaN & NaN & NaN & 0.896 & 0.368 & 0.052 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 3 & 1 & quorum & - & 386 & 0.389 & 0 & 0.000 & 1.000 & NaN & NaN & 0.867 & 0.000 & NaN & NaN & NaN & 0.867 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 3 & 1 & quorum+rule & - & 386 & 0.402 & 1 & 0.370 & 0.994 & NaN & NaN & 0.896 & 0.000 & NaN & NaN & NaN & 0.896 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 3 & 1 & quorum+kNN & - & 386 & 0.549 & 3 & 1.111 & 0.986 & NaN & NaN & 0.896 & 0.268 & NaN & NaN & NaN & 0.896 & 0.368 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 3 & 1 & kNN (all alerts) & - & 386 & 0.417 & 3 & 1.111 & 0.982 & NaN & NaN & 0.601 & 0.268 & NaN & NaN & NaN & 0.601 & 0.368 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 3 & 1 & rule (all alerts) & - & 386 & 0.402 & 1 & 0.370 & 0.994 & NaN & NaN & 0.896 & 0.000 & NaN & NaN & NaN & 0.896 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 3 & 1 & kNN causal (all alerts) & - & 386 & 0.417 & 3 & 1.111 & 0.982 & NaN & NaN & 0.601 & 0.268 & NaN & NaN & NaN & 0.601 & 0.368 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 2 & 2 & local-only & - & 385 & 0.553 & 4 & 1.481 & 0.982 & NaN & NaN & 0.895 & 0.277 & NaN & NaN & NaN & 0.895 & 0.361 & 0.052 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 2 & 2 & quorum & - & 385 & 0.405 & 2 & 0.741 & 0.987 & NaN & NaN & 0.895 & 0.009 & NaN & NaN & NaN & 0.895 & 0.013 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 2 & 2 & quorum+rule & - & 385 & 0.405 & 2 & 0.741 & 0.987 & NaN & NaN & 0.895 & 0.009 & NaN & NaN & NaN & 0.895 & 0.013 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 2 & 2 & quorum+kNN & - & 385 & 0.545 & 4 & 1.481 & 0.981 & NaN & NaN & 0.895 & 0.263 & NaN & NaN & NaN & 0.895 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 2 & 2 & kNN (all alerts) & - & 385 & 0.413 & 4 & 1.481 & 0.975 & NaN & NaN & 0.599 & 0.263 & NaN & NaN & NaN & 0.599 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 2 & 2 & rule (all alerts) & - & 385 & 0.400 & 0 & 0.000 & 1.000 & NaN & NaN & 0.895 & 0.000 & NaN & NaN & NaN & 0.895 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 2 & 2 & kNN causal (all alerts) & - & 385 & 0.413 & 4 & 1.481 & 0.975 & NaN & NaN & 0.599 & 0.263 & NaN & NaN & NaN & 0.599 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 3 & 2 & local-only & - & 385 & 0.553 & 4 & 1.481 & 0.982 & NaN & NaN & 0.895 & 0.277 & NaN & NaN & NaN & 0.895 & 0.361 & 0.052 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 3 & 2 & quorum & - & 385 & 0.374 & 0 & 0.000 & 1.000 & NaN & NaN & 0.837 & 0.000 & NaN & NaN & NaN & 0.837 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 3 & 2 & quorum+rule & - & 385 & 0.400 & 0 & 0.000 & 1.000 & NaN & NaN & 0.895 & 0.000 & NaN & NaN & NaN & 0.895 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 3 & 2 & quorum+kNN & - & 385 & 0.545 & 4 & 1.481 & 0.981 & NaN & NaN & 0.895 & 0.263 & NaN & NaN & NaN & 0.895 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 3 & 2 & kNN (all alerts) & - & 385 & 0.413 & 4 & 1.481 & 0.975 & NaN & NaN & 0.599 & 0.263 & NaN & NaN & NaN & 0.599 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 3 & 2 & rule (all alerts) & - & 385 & 0.400 & 0 & 0.000 & 1.000 & NaN & NaN & 0.895 & 0.000 & NaN & NaN & NaN & 0.895 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 3 & 3 & 2 & kNN causal (all alerts) & - & 385 & 0.413 & 4 & 1.481 & 0.975 & NaN & NaN & 0.599 & 0.263 & NaN & NaN & NaN & 0.599 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 2 & 0 & local-only & - & 382 & 0.555 & 37 & 8.222 & 0.851 & NaN & NaN & 0.893 & 0.286 & NaN & NaN & NaN & 0.893 & 0.368 & 0.069 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 2 & 0 & quorum & - & 382 & 0.395 & 35 & 7.778 & 0.812 & NaN & NaN & 0.888 & 0.005 & NaN & NaN & NaN & 0.888 & 0.006 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 2 & 0 & quorum+rule & - & 382 & 0.398 & 35 & 7.778 & 0.813 & NaN & NaN & 0.893 & 0.005 & NaN & NaN & NaN & 0.893 & 0.006 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 2 & 0 & quorum+kNN & - & 382 & 0.542 & 37 & 8.222 & 0.848 & NaN & NaN & 0.893 & 0.263 & NaN & NaN & NaN & 0.893 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 2 & 0 & kNN (all alerts) & - & 382 & 0.408 & 2 & 0.444 & 0.987 & NaN & NaN & 0.592 & 0.263 & NaN & NaN & NaN & 0.592 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 2 & 0 & rule (all alerts) & - & 382 & 0.395 & 34 & 7.556 & 0.816 & NaN & NaN & 0.893 & 0.000 & NaN & NaN & NaN & 0.893 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 2 & 0 & kNN causal (all alerts) & - & 382 & 0.408 & 2 & 0.444 & 0.987 & NaN & NaN & 0.592 & 0.263 & NaN & NaN & NaN & 0.592 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 3 & 0 & local-only & - & 382 & 0.555 & 37 & 8.222 & 0.851 & NaN & NaN & 0.893 & 0.286 & NaN & NaN & NaN & 0.893 & 0.368 & 0.069 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 3 & 0 & quorum & - & 382 & 0.361 & 34 & 7.556 & 0.802 & NaN & NaN & 0.817 & 0.000 & NaN & NaN & NaN & 0.817 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 3 & 0 & quorum+rule & - & 382 & 0.395 & 34 & 7.556 & 0.816 & NaN & NaN & 0.893 & 0.000 & NaN & NaN & NaN & 0.893 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 3 & 0 & quorum+kNN & - & 382 & 0.542 & 36 & 8.000 & 0.852 & NaN & NaN & 0.893 & 0.263 & NaN & NaN & NaN & 0.893 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 3 & 0 & kNN (all alerts) & - & 382 & 0.408 & 2 & 0.444 & 0.987 & NaN & NaN & 0.592 & 0.263 & NaN & NaN & NaN & 0.592 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 3 & 0 & rule (all alerts) & - & 382 & 0.395 & 34 & 7.556 & 0.816 & NaN & NaN & 0.893 & 0.000 & NaN & NaN & NaN & 0.893 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 3 & 0 & kNN causal (all alerts) & - & 382 & 0.408 & 2 & 0.444 & 0.987 & NaN & NaN & 0.592 & 0.263 & NaN & NaN & NaN & 0.592 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 2 & 1 & local-only & - & 384 & 0.552 & 38 & 8.444 & 0.848 & NaN & NaN & 0.895 & 0.277 & NaN & NaN & NaN & 0.895 & 0.361 & 0.052 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 2 & 1 & quorum & - & 384 & 0.398 & 35 & 7.778 & 0.814 & NaN & NaN & 0.889 & 0.005 & NaN & NaN & NaN & 0.889 & 0.006 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 2 & 1 & quorum+rule & - & 384 & 0.401 & 36 & 8.000 & 0.811 & NaN & NaN & 0.895 & 0.005 & NaN & NaN & NaN & 0.895 & 0.006 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 2 & 1 & quorum+kNN & - & 384 & 0.544 & 38 & 8.444 & 0.846 & NaN & NaN & 0.895 & 0.263 & NaN & NaN & NaN & 0.895 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 2 & 1 & kNN (all alerts) & - & 384 & 0.411 & 3 & 0.667 & 0.981 & NaN & NaN & 0.596 & 0.263 & NaN & NaN & NaN & 0.596 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 2 & 1 & rule (all alerts) & - & 384 & 0.398 & 35 & 7.778 & 0.814 & NaN & NaN & 0.895 & 0.000 & NaN & NaN & NaN & 0.895 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 2 & 1 & kNN causal (all alerts) & - & 384 & 0.411 & 3 & 0.667 & 0.981 & NaN & NaN & 0.596 & 0.263 & NaN & NaN & NaN & 0.596 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 3 & 1 & local-only & - & 384 & 0.552 & 38 & 8.444 & 0.848 & NaN & NaN & 0.895 & 0.277 & NaN & NaN & NaN & 0.895 & 0.361 & 0.052 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 3 & 1 & quorum & - & 384 & 0.375 & 34 & 7.556 & 0.809 & NaN & NaN & 0.842 & 0.000 & NaN & NaN & NaN & 0.842 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 3 & 1 & quorum+rule & - & 384 & 0.398 & 35 & 7.778 & 0.814 & NaN & NaN & 0.895 & 0.000 & NaN & NaN & NaN & 0.895 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 3 & 1 & quorum+kNN & - & 384 & 0.544 & 37 & 8.222 & 0.850 & NaN & NaN & 0.895 & 0.263 & NaN & NaN & NaN & 0.895 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 3 & 1 & kNN (all alerts) & - & 384 & 0.411 & 3 & 0.667 & 0.981 & NaN & NaN & 0.596 & 0.263 & NaN & NaN & NaN & 0.596 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 3 & 1 & rule (all alerts) & - & 384 & 0.398 & 35 & 7.778 & 0.814 & NaN & NaN & 0.895 & 0.000 & NaN & NaN & NaN & 0.895 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 3 & 1 & kNN causal (all alerts) & - & 384 & 0.411 & 3 & 0.667 & 0.981 & NaN & NaN & 0.596 & 0.263 & NaN & NaN & NaN & 0.596 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 2 & 2 & local-only & - & 384 & 0.552 & 38 & 8.444 & 0.848 & NaN & NaN & 0.895 & 0.277 & NaN & NaN & NaN & 0.895 & 0.361 & 0.052 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 2 & 2 & quorum & - & 384 & 0.401 & 36 & 8.000 & 0.811 & NaN & NaN & 0.889 & 0.009 & NaN & NaN & NaN & 0.889 & 0.013 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 2 & 2 & quorum+rule & - & 384 & 0.404 & 36 & 8.000 & 0.812 & NaN & NaN & 0.895 & 0.009 & NaN & NaN & NaN & 0.895 & 0.013 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 2 & 2 & quorum+kNN & - & 384 & 0.544 & 38 & 8.444 & 0.846 & NaN & NaN & 0.895 & 0.263 & NaN & NaN & NaN & 0.895 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 2 & 2 & kNN (all alerts) & - & 384 & 0.411 & 4 & 0.889 & 0.975 & NaN & NaN & 0.596 & 0.263 & NaN & NaN & NaN & 0.596 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 2 & 2 & rule (all alerts) & - & 384 & 0.398 & 34 & 7.556 & 0.818 & NaN & NaN & 0.895 & 0.000 & NaN & NaN & NaN & 0.895 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 2 & 2 & kNN causal (all alerts) & - & 384 & 0.411 & 4 & 0.889 & 0.975 & NaN & NaN & 0.596 & 0.263 & NaN & NaN & NaN & 0.596 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 3 & 2 & local-only & - & 384 & 0.552 & 38 & 8.444 & 0.848 & NaN & NaN & 0.895 & 0.277 & NaN & NaN & NaN & 0.895 & 0.361 & 0.052 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 3 & 2 & quorum & - & 384 & 0.375 & 34 & 7.556 & 0.809 & NaN & NaN & 0.842 & 0.000 & NaN & NaN & NaN & 0.842 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 3 & 2 & quorum+rule & - & 384 & 0.398 & 34 & 7.556 & 0.818 & NaN & NaN & 0.895 & 0.000 & NaN & NaN & NaN & 0.895 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 3 & 2 & quorum+kNN & - & 384 & 0.544 & 38 & 8.444 & 0.846 & NaN & NaN & 0.895 & 0.263 & NaN & NaN & NaN & 0.895 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 3 & 2 & kNN (all alerts) & - & 384 & 0.411 & 4 & 0.889 & 0.975 & NaN & NaN & 0.596 & 0.263 & NaN & NaN & NaN & 0.596 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 3 & 2 & rule (all alerts) & - & 384 & 0.398 & 34 & 7.556 & 0.818 & NaN & NaN & 0.895 & 0.000 & NaN & NaN & NaN & 0.895 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 5 & 3 & 2 & kNN causal (all alerts) & - & 384 & 0.411 & 4 & 0.889 & 0.975 & NaN & NaN & 0.596 & 0.263 & NaN & NaN & NaN & 0.596 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 2 & 0 & local-only & - & 382 & 0.552 & 35 & 7.778 & 0.858 & NaN & NaN & 0.893 & 0.282 & NaN & NaN & NaN & 0.893 & 0.368 & 0.052 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 2 & 0 & quorum & - & 382 & 0.393 & 34 & 7.556 & 0.815 & NaN & NaN & 0.888 & 0.000 & NaN & NaN & NaN & 0.888 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 2 & 0 & quorum+rule & - & 382 & 0.395 & 34 & 7.556 & 0.816 & NaN & NaN & 0.893 & 0.000 & NaN & NaN & NaN & 0.893 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 2 & 0 & quorum+kNN & - & 382 & 0.545 & 35 & 7.778 & 0.856 & NaN & NaN & 0.893 & 0.268 & NaN & NaN & NaN & 0.893 & 0.368 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 2 & 0 & kNN (all alerts) & - & 382 & 0.411 & 1 & 0.222 & 0.994 & NaN & NaN & 0.592 & 0.268 & NaN & NaN & NaN & 0.592 & 0.368 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 2 & 0 & rule (all alerts) & - & 382 & 0.395 & 34 & 7.556 & 0.816 & NaN & NaN & 0.893 & 0.000 & NaN & NaN & NaN & 0.893 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 2 & 0 & kNN causal (all alerts) & - & 382 & 0.411 & 1 & 0.222 & 0.994 & NaN & NaN & 0.592 & 0.268 & NaN & NaN & NaN & 0.592 & 0.368 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 3 & 0 & local-only & - & 382 & 0.552 & 35 & 7.778 & 0.858 & NaN & NaN & 0.893 & 0.282 & NaN & NaN & NaN & 0.893 & 0.368 & 0.052 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 3 & 0 & quorum & - & 382 & 0.361 & 34 & 7.556 & 0.802 & NaN & NaN & 0.817 & 0.000 & NaN & NaN & NaN & 0.817 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 3 & 0 & quorum+rule & - & 382 & 0.395 & 34 & 7.556 & 0.816 & NaN & NaN & 0.893 & 0.000 & NaN & NaN & NaN & 0.893 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 3 & 0 & quorum+kNN & - & 382 & 0.545 & 35 & 7.778 & 0.856 & NaN & NaN & 0.893 & 0.268 & NaN & NaN & NaN & 0.893 & 0.368 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 3 & 0 & kNN (all alerts) & - & 382 & 0.411 & 1 & 0.222 & 0.994 & NaN & NaN & 0.592 & 0.268 & NaN & NaN & NaN & 0.592 & 0.368 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 3 & 0 & rule (all alerts) & - & 382 & 0.395 & 34 & 7.556 & 0.816 & NaN & NaN & 0.893 & 0.000 & NaN & NaN & NaN & 0.893 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 3 & 0 & kNN causal (all alerts) & - & 382 & 0.411 & 1 & 0.222 & 0.994 & NaN & NaN & 0.592 & 0.268 & NaN & NaN & NaN & 0.592 & 0.368 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 2 & 1 & local-only & - & 384 & 0.552 & 36 & 8.000 & 0.855 & NaN & NaN & 0.895 & 0.277 & NaN & NaN & NaN & 0.895 & 0.361 & 0.052 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 2 & 1 & quorum & - & 384 & 0.396 & 36 & 8.000 & 0.809 & NaN & NaN & 0.889 & 0.000 & NaN & NaN & NaN & 0.889 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 2 & 1 & quorum+rule & - & 384 & 0.398 & 36 & 8.000 & 0.810 & NaN & NaN & 0.895 & 0.000 & NaN & NaN & NaN & 0.895 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 2 & 1 & quorum+kNN & - & 384 & 0.542 & 36 & 8.000 & 0.852 & NaN & NaN & 0.895 & 0.258 & NaN & NaN & NaN & 0.895 & 0.355 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 2 & 1 & kNN (all alerts) & - & 384 & 0.409 & 2 & 0.444 & 0.987 & NaN & NaN & 0.596 & 0.258 & NaN & NaN & NaN & 0.596 & 0.355 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 2 & 1 & rule (all alerts) & - & 384 & 0.398 & 34 & 7.556 & 0.818 & NaN & NaN & 0.895 & 0.000 & NaN & NaN & NaN & 0.895 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 2 & 1 & kNN causal (all alerts) & - & 384 & 0.409 & 2 & 0.444 & 0.987 & NaN & NaN & 0.596 & 0.258 & NaN & NaN & NaN & 0.596 & 0.355 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 3 & 1 & local-only & - & 384 & 0.552 & 36 & 8.000 & 0.855 & NaN & NaN & 0.895 & 0.277 & NaN & NaN & NaN & 0.895 & 0.361 & 0.052 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 3 & 1 & quorum & - & 384 & 0.375 & 34 & 7.556 & 0.809 & NaN & NaN & 0.842 & 0.000 & NaN & NaN & NaN & 0.842 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 3 & 1 & quorum+rule & - & 384 & 0.398 & 34 & 7.556 & 0.818 & NaN & NaN & 0.895 & 0.000 & NaN & NaN & NaN & 0.895 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 3 & 1 & quorum+kNN & - & 384 & 0.542 & 36 & 8.000 & 0.852 & NaN & NaN & 0.895 & 0.258 & NaN & NaN & NaN & 0.895 & 0.355 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 3 & 1 & kNN (all alerts) & - & 384 & 0.409 & 2 & 0.444 & 0.987 & NaN & NaN & 0.596 & 0.258 & NaN & NaN & NaN & 0.596 & 0.355 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 3 & 1 & rule (all alerts) & - & 384 & 0.398 & 34 & 7.556 & 0.818 & NaN & NaN & 0.895 & 0.000 & NaN & NaN & NaN & 0.895 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 3 & 1 & kNN causal (all alerts) & - & 384 & 0.409 & 2 & 0.444 & 0.987 & NaN & NaN & 0.596 & 0.258 & NaN & NaN & NaN & 0.596 & 0.355 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 2 & 2 & local-only & - & 384 & 0.552 & 36 & 8.000 & 0.855 & NaN & NaN & 0.895 & 0.277 & NaN & NaN & NaN & 0.895 & 0.361 & 0.052 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 2 & 2 & quorum & - & 384 & 0.396 & 36 & 8.000 & 0.809 & NaN & NaN & 0.889 & 0.000 & NaN & NaN & NaN & 0.889 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 2 & 2 & quorum+rule & - & 384 & 0.398 & 36 & 8.000 & 0.810 & NaN & NaN & 0.895 & 0.000 & NaN & NaN & NaN & 0.895 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 2 & 2 & quorum+kNN & - & 384 & 0.544 & 36 & 8.000 & 0.853 & NaN & NaN & 0.895 & 0.263 & NaN & NaN & NaN & 0.895 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 2 & 2 & kNN (all alerts) & - & 384 & 0.411 & 2 & 0.444 & 0.988 & NaN & NaN & 0.596 & 0.263 & NaN & NaN & NaN & 0.596 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 2 & 2 & rule (all alerts) & - & 384 & 0.398 & 34 & 7.556 & 0.818 & NaN & NaN & 0.895 & 0.000 & NaN & NaN & NaN & 0.895 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 2 & 2 & kNN causal (all alerts) & - & 384 & 0.411 & 2 & 0.444 & 0.988 & NaN & NaN & 0.596 & 0.263 & NaN & NaN & NaN & 0.596 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 3 & 2 & local-only & - & 384 & 0.552 & 36 & 8.000 & 0.855 & NaN & NaN & 0.895 & 0.277 & NaN & NaN & NaN & 0.895 & 0.361 & 0.052 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 3 & 2 & quorum & - & 384 & 0.375 & 34 & 7.556 & 0.809 & NaN & NaN & 0.842 & 0.000 & NaN & NaN & NaN & 0.842 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 3 & 2 & quorum+rule & - & 384 & 0.398 & 34 & 7.556 & 0.818 & NaN & NaN & 0.895 & 0.000 & NaN & NaN & NaN & 0.895 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 3 & 2 & quorum+kNN & - & 384 & 0.544 & 36 & 8.000 & 0.853 & NaN & NaN & 0.895 & 0.263 & NaN & NaN & NaN & 0.895 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 3 & 2 & kNN (all alerts) & - & 384 & 0.411 & 2 & 0.444 & 0.988 & NaN & NaN & 0.596 & 0.263 & NaN & NaN & NaN & 0.596 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 3 & 2 & rule (all alerts) & - & 384 & 0.398 & 34 & 7.556 & 0.818 & NaN & NaN & 0.895 & 0.000 & NaN & NaN & NaN & 0.895 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & uniform & 5 & 3 & 2 & kNN causal (all alerts) & - & 384 & 0.411 & 2 & 0.444 & 0.988 & NaN & NaN & 0.596 & 0.263 & NaN & NaN & NaN & 0.596 & 0.361 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 2 & 0 & local-only & - & 382 & 0.550 & 71 & 11.270 & 0.747 & NaN & NaN & 0.893 & 0.277 & NaN & NaN & NaN & 0.893 & 0.355 & 0.069 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 2 & 0 & quorum & - & 382 & 0.395 & 71 & 11.270 & 0.680 & NaN & NaN & 0.888 & 0.005 & NaN & NaN & NaN & 0.888 & 0.006 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 2 & 0 & quorum+rule & - & 382 & 0.398 & 71 & 11.270 & 0.682 & NaN & NaN & 0.893 & 0.005 & NaN & NaN & NaN & 0.893 & 0.006 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 2 & 0 & quorum+kNN & - & 382 & 0.539 & 71 & 11.270 & 0.744 & NaN & NaN & 0.893 & 0.258 & NaN & NaN & NaN & 0.893 & 0.355 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 2 & 0 & kNN (all alerts) & - & 382 & 0.406 & 2 & 0.317 & 0.987 & NaN & NaN & 0.592 & 0.258 & NaN & NaN & NaN & 0.592 & 0.355 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 2 & 0 & rule (all alerts) & - & 382 & 0.395 & 68 & 10.794 & 0.689 & NaN & NaN & 0.893 & 0.000 & NaN & NaN & NaN & 0.893 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 2 & 0 & kNN causal (all alerts) & - & 382 & 0.406 & 2 & 0.317 & 0.987 & NaN & NaN & 0.592 & 0.258 & NaN & NaN & NaN & 0.592 & 0.355 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 3 & 0 & local-only & - & 382 & 0.550 & 71 & 11.270 & 0.747 & NaN & NaN & 0.893 & 0.277 & NaN & NaN & NaN & 0.893 & 0.355 & 0.069 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 3 & 0 & quorum & - & 382 & 0.361 & 68 & 10.794 & 0.670 & NaN & NaN & 0.817 & 0.000 & NaN & NaN & NaN & 0.817 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 3 & 0 & quorum+rule & - & 382 & 0.395 & 68 & 10.794 & 0.689 & NaN & NaN & 0.893 & 0.000 & NaN & NaN & NaN & 0.893 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 3 & 0 & quorum+kNN & - & 382 & 0.539 & 70 & 11.111 & 0.746 & NaN & NaN & 0.893 & 0.258 & NaN & NaN & NaN & 0.893 & 0.355 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 3 & 0 & kNN (all alerts) & - & 382 & 0.406 & 2 & 0.317 & 0.987 & NaN & NaN & 0.592 & 0.258 & NaN & NaN & NaN & 0.592 & 0.355 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 3 & 0 & rule (all alerts) & - & 382 & 0.395 & 68 & 10.794 & 0.689 & NaN & NaN & 0.893 & 0.000 & NaN & NaN & NaN & 0.893 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 3 & 0 & kNN causal (all alerts) & - & 382 & 0.406 & 2 & 0.317 & 0.987 & NaN & NaN & 0.592 & 0.258 & NaN & NaN & NaN & 0.592 & 0.355 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 2 & 1 & local-only & - & 384 & 0.549 & 70 & 11.111 & 0.751 & NaN & NaN & 0.895 & 0.272 & NaN & NaN & NaN & 0.895 & 0.355 & 0.052 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 2 & 1 & quorum & - & 384 & 0.398 & 69 & 10.952 & 0.689 & NaN & NaN & 0.889 & 0.005 & NaN & NaN & NaN & 0.889 & 0.006 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 2 & 1 & quorum+rule & - & 384 & 0.401 & 69 & 10.952 & 0.691 & NaN & NaN & 0.895 & 0.005 & NaN & NaN & NaN & 0.895 & 0.006 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 2 & 1 & quorum+kNN & - & 384 & 0.542 & 70 & 11.111 & 0.748 & NaN & NaN & 0.895 & 0.258 & NaN & NaN & NaN & 0.895 & 0.355 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 2 & 1 & kNN (all alerts) & - & 384 & 0.409 & 2 & 0.317 & 0.987 & NaN & NaN & 0.596 & 0.258 & NaN & NaN & NaN & 0.596 & 0.355 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 2 & 1 & rule (all alerts) & - & 384 & 0.398 & 68 & 10.794 & 0.692 & NaN & NaN & 0.895 & 0.000 & NaN & NaN & NaN & 0.895 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 2 & 1 & kNN causal (all alerts) & - & 384 & 0.409 & 2 & 0.317 & 0.987 & NaN & NaN & 0.596 & 0.258 & NaN & NaN & NaN & 0.596 & 0.355 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 3 & 1 & local-only & - & 384 & 0.549 & 70 & 11.111 & 0.751 & NaN & NaN & 0.895 & 0.272 & NaN & NaN & NaN & 0.895 & 0.355 & 0.052 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 3 & 1 & quorum & - & 384 & 0.375 & 68 & 10.794 & 0.679 & NaN & NaN & 0.842 & 0.000 & NaN & NaN & NaN & 0.842 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 3 & 1 & quorum+rule & - & 384 & 0.398 & 68 & 10.794 & 0.692 & NaN & NaN & 0.895 & 0.000 & NaN & NaN & NaN & 0.895 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 3 & 1 & quorum+kNN & - & 384 & 0.542 & 70 & 11.111 & 0.748 & NaN & NaN & 0.895 & 0.258 & NaN & NaN & NaN & 0.895 & 0.355 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 3 & 1 & kNN (all alerts) & - & 384 & 0.409 & 2 & 0.317 & 0.987 & NaN & NaN & 0.596 & 0.258 & NaN & NaN & NaN & 0.596 & 0.355 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 3 & 1 & rule (all alerts) & - & 384 & 0.398 & 68 & 10.794 & 0.692 & NaN & NaN & 0.895 & 0.000 & NaN & NaN & NaN & 0.895 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 3 & 1 & kNN causal (all alerts) & - & 384 & 0.409 & 2 & 0.317 & 0.987 & NaN & NaN & 0.596 & 0.258 & NaN & NaN & NaN & 0.596 & 0.355 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 2 & 2 & local-only & - & 384 & 0.549 & 71 & 11.270 & 0.748 & NaN & NaN & 0.895 & 0.272 & NaN & NaN & NaN & 0.895 & 0.355 & 0.052 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 2 & 2 & quorum & - & 384 & 0.398 & 69 & 10.952 & 0.689 & NaN & NaN & 0.889 & 0.005 & NaN & NaN & NaN & 0.889 & 0.006 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 2 & 2 & quorum+rule & - & 384 & 0.401 & 70 & 11.111 & 0.688 & NaN & NaN & 0.895 & 0.005 & NaN & NaN & NaN & 0.895 & 0.006 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 2 & 2 & quorum+kNN & - & 384 & 0.542 & 71 & 11.270 & 0.746 & NaN & NaN & 0.895 & 0.258 & NaN & NaN & NaN & 0.895 & 0.355 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 2 & 2 & kNN (all alerts) & - & 384 & 0.409 & 3 & 0.476 & 0.981 & NaN & NaN & 0.596 & 0.258 & NaN & NaN & NaN & 0.596 & 0.355 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 2 & 2 & rule (all alerts) & - & 384 & 0.398 & 69 & 10.952 & 0.689 & NaN & NaN & 0.895 & 0.000 & NaN & NaN & NaN & 0.895 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 2 & 2 & kNN causal (all alerts) & - & 384 & 0.409 & 3 & 0.476 & 0.981 & NaN & NaN & 0.596 & 0.258 & NaN & NaN & NaN & 0.596 & 0.355 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 3 & 2 & local-only & - & 384 & 0.549 & 71 & 11.270 & 0.748 & NaN & NaN & 0.895 & 0.272 & NaN & NaN & NaN & 0.895 & 0.355 & 0.052 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 3 & 2 & quorum & - & 384 & 0.375 & 68 & 10.794 & 0.679 & NaN & NaN & 0.842 & 0.000 & NaN & NaN & NaN & 0.842 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 3 & 2 & quorum+rule & - & 384 & 0.398 & 69 & 10.952 & 0.689 & NaN & NaN & 0.895 & 0.000 & NaN & NaN & NaN & 0.895 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 3 & 2 & quorum+kNN & - & 384 & 0.542 & 71 & 11.270 & 0.746 & NaN & NaN & 0.895 & 0.258 & NaN & NaN & NaN & 0.895 & 0.355 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 3 & 2 & kNN (all alerts) & - & 384 & 0.409 & 3 & 0.476 & 0.981 & NaN & NaN & 0.596 & 0.258 & NaN & NaN & NaN & 0.596 & 0.355 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 3 & 2 & rule (all alerts) & - & 384 & 0.398 & 69 & 10.952 & 0.689 & NaN & NaN & 0.895 & 0.000 & NaN & NaN & NaN & 0.895 & 0.000 & 0.000 & NaN & NaN & NaN \\
+ldo & fingerprint & 7 & 3 & 2 & kNN causal (all alerts) & - & 384 & 0.409 & 3 & 0.476 & 0.981 & NaN & NaN & 0.596 & 0.258 & NaN & NaN & NaN & 0.596 & 0.355 & 0.000 & NaN & NaN & NaN \\
+random & fingerprint & 3 & 2 & 0 & local-only & - & 476 & 0.748 & 62 & 31.897 & 0.852 & NaN & NaN & 0.804 & 0.548 & NaN & NaN & NaN & 0.549 & 0.400 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 3 & 2 & 0 & quorum & - & 476 & 0.630 & 22 & 11.318 & 0.932 & NaN & NaN & 0.769 & 0.135 & NaN & NaN & NaN & 0.469 & 0.233 & 0.000 & 1.000 & 0.000 & 0.000 \\
+random & fingerprint & 3 & 2 & 0 & quorum+rule & - & 476 & 0.693 & 22 & 11.318 & 0.938 & NaN & NaN & 0.788 & 0.356 & NaN & NaN & NaN & 0.512 & 0.233 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 3 & 2 & 0 & quorum+kNN & - & 476 & 0.700 & 26 & 13.376 & 0.928 & NaN & NaN & 0.769 & 0.452 & NaN & NaN & NaN & 0.469 & 0.233 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 3 & 2 & 0 & kNN (all alerts) & - & 476 & 0.662 & 4 & 2.058 & 0.987 & NaN & NaN & 0.758 & 0.317 & NaN & NaN & NaN & 0.444 & 0.000 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 3 & 2 & 0 & rule (all alerts) & - & 476 & 0.655 & 0 & 0.000 & 1.000 & NaN & NaN & 0.777 & 0.221 & NaN & NaN & NaN & 0.488 & 0.000 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 3 & 2 & 0 & kNN causal (all alerts) & - & 476 & 0.702 & 37 & 19.035 & 0.900 & NaN & NaN & 0.804 & 0.337 & NaN & NaN & NaN & 0.549 & 0.033 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 3 & 3 & 0 & local-only & - & 476 & 0.748 & 62 & 31.897 & 0.852 & NaN & NaN & 0.804 & 0.548 & NaN & NaN & NaN & 0.549 & 0.400 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 3 & 3 & 0 & quorum & - & 476 & 0.609 & 16 & 8.232 & 0.948 & NaN & NaN & 0.758 & 0.077 & NaN & NaN & NaN & 0.444 & 0.133 & 0.000 & 1.000 & 0.000 & 0.000 \\
+random & fingerprint & 3 & 3 & 0 & quorum+rule & - & 476 & 0.672 & 16 & 8.232 & 0.952 & NaN & NaN & 0.777 & 0.298 & NaN & NaN & NaN & 0.488 & 0.133 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 3 & 3 & 0 & quorum+kNN & - & 476 & 0.679 & 20 & 10.289 & 0.942 & NaN & NaN & 0.758 & 0.394 & NaN & NaN & NaN & 0.444 & 0.133 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 3 & 3 & 0 & kNN (all alerts) & - & 476 & 0.662 & 4 & 2.058 & 0.987 & NaN & NaN & 0.758 & 0.317 & NaN & NaN & NaN & 0.444 & 0.000 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 3 & 3 & 0 & rule (all alerts) & - & 476 & 0.655 & 0 & 0.000 & 1.000 & NaN & NaN & 0.777 & 0.221 & NaN & NaN & NaN & 0.488 & 0.000 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 3 & 3 & 0 & kNN causal (all alerts) & - & 476 & 0.702 & 37 & 19.035 & 0.900 & NaN & NaN & 0.804 & 0.337 & NaN & NaN & NaN & 0.549 & 0.033 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 3 & 2 & 1 & local-only & - & 480 & 0.746 & 61 & 31.383 & 0.854 & NaN & NaN & 0.801 & 0.548 & NaN & NaN & NaN & 0.548 & 0.400 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 3 & 2 & 1 & quorum & - & 480 & 0.629 & 27 & 13.891 & 0.918 & NaN & NaN & 0.766 & 0.135 & NaN & NaN & NaN & 0.470 & 0.233 & 0.000 & 1.000 & 0.000 & 0.000 \\
+random & fingerprint & 3 & 2 & 1 & quorum+rule & - & 480 & 0.692 & 27 & 13.891 & 0.925 & NaN & NaN & 0.785 & 0.356 & NaN & NaN & NaN & 0.512 & 0.233 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 3 & 2 & 1 & quorum+kNN & - & 480 & 0.698 & 32 & 16.463 & 0.913 & NaN & NaN & 0.766 & 0.452 & NaN & NaN & NaN & 0.470 & 0.233 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 3 & 2 & 1 & kNN (all alerts) & - & 480 & 0.656 & 5 & 2.572 & 0.984 & NaN & NaN & 0.750 & 0.317 & NaN & NaN & NaN & 0.434 & 0.000 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 3 & 2 & 1 & rule (all alerts) & - & 480 & 0.654 & 0 & 0.000 & 1.000 & NaN & NaN & 0.774 & 0.221 & NaN & NaN & NaN & 0.488 & 0.000 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 3 & 2 & 1 & kNN causal (all alerts) & - & 480 & 0.700 & 28 & 14.405 & 0.923 & NaN & NaN & 0.801 & 0.337 & NaN & NaN & NaN & 0.548 & 0.033 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 3 & 3 & 1 & local-only & - & 480 & 0.746 & 61 & 31.383 & 0.854 & NaN & NaN & 0.801 & 0.548 & NaN & NaN & NaN & 0.548 & 0.400 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 3 & 3 & 1 & quorum & - & 480 & 0.615 & 26 & 13.376 & 0.919 & NaN & NaN & 0.750 & 0.125 & NaN & NaN & NaN & 0.434 & 0.217 & 0.000 & 1.000 & 0.000 & 0.000 \\
+random & fingerprint & 3 & 3 & 1 & quorum+rule & - & 480 & 0.681 & 26 & 13.376 & 0.926 & NaN & NaN & 0.774 & 0.346 & NaN & NaN & NaN & 0.488 & 0.217 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 3 & 3 & 1 & quorum+kNN & - & 480 & 0.683 & 31 & 15.949 & 0.914 & NaN & NaN & 0.750 & 0.442 & NaN & NaN & NaN & 0.434 & 0.217 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 3 & 3 & 1 & kNN (all alerts) & - & 480 & 0.656 & 5 & 2.572 & 0.984 & NaN & NaN & 0.750 & 0.317 & NaN & NaN & NaN & 0.434 & 0.000 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 3 & 3 & 1 & rule (all alerts) & - & 480 & 0.654 & 0 & 0.000 & 1.000 & NaN & NaN & 0.774 & 0.221 & NaN & NaN & NaN & 0.488 & 0.000 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 3 & 3 & 1 & kNN causal (all alerts) & - & 480 & 0.700 & 28 & 14.405 & 0.923 & NaN & NaN & 0.801 & 0.337 & NaN & NaN & NaN & 0.548 & 0.033 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 3 & 2 & 2 & local-only & - & 477 & 0.757 & 53 & 27.267 & 0.872 & NaN & NaN & 0.807 & 0.573 & NaN & NaN & NaN & 0.561 & 0.433 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 3 & 2 & 2 & quorum & - & 477 & 0.631 & 23 & 11.833 & 0.929 & NaN & NaN & 0.770 & 0.126 & NaN & NaN & NaN & 0.476 & 0.217 & 0.000 & 1.000 & 0.000 & 0.000 \\
+random & fingerprint & 3 & 2 & 2 & quorum+rule & - & 477 & 0.698 & 23 & 11.833 & 0.935 & NaN & NaN & 0.794 & 0.350 & NaN & NaN & NaN & 0.530 & 0.217 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 3 & 2 & 2 & quorum+kNN & - & 477 & 0.700 & 30 & 15.434 & 0.918 & NaN & NaN & 0.770 & 0.447 & NaN & NaN & NaN & 0.476 & 0.217 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 3 & 2 & 2 & kNN (all alerts) & - & 477 & 0.660 & 8 & 4.116 & 0.975 & NaN & NaN & 0.754 & 0.320 & NaN & NaN & NaN & 0.439 & 0.000 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 3 & 2 & 2 & rule (all alerts) & - & 477 & 0.658 & 0 & 0.000 & 1.000 & NaN & NaN & 0.778 & 0.223 & NaN & NaN & NaN & 0.494 & 0.000 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 3 & 2 & 2 & kNN causal (all alerts) & - & 477 & 0.706 & 30 & 15.434 & 0.918 & NaN & NaN & 0.807 & 0.340 & NaN & NaN & NaN & 0.561 & 0.033 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 3 & 3 & 2 & local-only & - & 477 & 0.757 & 53 & 27.267 & 0.872 & NaN & NaN & 0.807 & 0.573 & NaN & NaN & NaN & 0.561 & 0.433 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 3 & 3 & 2 & quorum & - & 477 & 0.612 & 20 & 10.289 & 0.936 & NaN & NaN & 0.754 & 0.097 & NaN & NaN & NaN & 0.439 & 0.167 & 0.000 & 1.000 & 0.000 & 0.000 \\
+random & fingerprint & 3 & 3 & 2 & quorum+rule & - & 477 & 0.679 & 20 & 10.289 & 0.942 & NaN & NaN & 0.778 & 0.320 & NaN & NaN & NaN & 0.494 & 0.167 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 3 & 3 & 2 & quorum+kNN & - & 477 & 0.681 & 28 & 14.405 & 0.921 & NaN & NaN & 0.754 & 0.417 & NaN & NaN & NaN & 0.439 & 0.167 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 3 & 3 & 2 & kNN (all alerts) & - & 477 & 0.660 & 8 & 4.116 & 0.975 & NaN & NaN & 0.754 & 0.320 & NaN & NaN & NaN & 0.439 & 0.000 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 3 & 3 & 2 & rule (all alerts) & - & 477 & 0.658 & 0 & 0.000 & 1.000 & NaN & NaN & 0.778 & 0.223 & NaN & NaN & NaN & 0.494 & 0.000 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 3 & 3 & 2 & kNN causal (all alerts) & - & 477 & 0.706 & 30 & 15.434 & 0.918 & NaN & NaN & 0.807 & 0.340 & NaN & NaN & NaN & 0.561 & 0.033 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 5 & 2 & 0 & local-only & - & 477 & 0.742 & 53 & 16.360 & 0.870 & NaN & NaN & 0.802 & 0.529 & NaN & NaN & NaN & 0.546 & 0.367 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 5 & 2 & 0 & quorum & - & 477 & 0.618 & 24 & 7.408 & 0.925 & NaN & NaN & 0.764 & 0.096 & NaN & NaN & NaN & 0.460 & 0.167 & 0.000 & 1.000 & 0.000 & 0.000 \\
+random & fingerprint & 5 & 2 & 0 & quorum+rule & - & 477 & 0.681 & 24 & 7.408 & 0.931 & NaN & NaN & 0.783 & 0.317 & NaN & NaN & NaN & 0.503 & 0.167 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 5 & 2 & 0 & quorum+kNN & - & 477 & 0.688 & 31 & 9.569 & 0.914 & NaN & NaN & 0.764 & 0.413 & NaN & NaN & NaN & 0.460 & 0.167 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 5 & 2 & 0 & kNN (all alerts) & - & 477 & 0.660 & 7 & 2.161 & 0.978 & NaN & NaN & 0.756 & 0.317 & NaN & NaN & NaN & 0.442 & 0.000 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 5 & 2 & 0 & rule (all alerts) & - & 477 & 0.654 & 0 & 0.000 & 1.000 & NaN & NaN & 0.775 & 0.221 & NaN & NaN & NaN & 0.485 & 0.000 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 5 & 2 & 0 & kNN causal (all alerts) & - & 477 & 0.704 & 34 & 10.495 & 0.908 & NaN & NaN & 0.802 & 0.356 & NaN & NaN & NaN & 0.546 & 0.067 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 5 & 3 & 0 & local-only & - & 477 & 0.742 & 53 & 16.360 & 0.870 & NaN & NaN & 0.802 & 0.529 & NaN & NaN & NaN & 0.546 & 0.367 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 5 & 3 & 0 & quorum & - & 477 & 0.608 & 19 & 5.865 & 0.939 & NaN & NaN & 0.764 & 0.048 & NaN & NaN & NaN & 0.460 & 0.083 & 0.000 & 1.000 & 0.000 & 0.000 \\
+random & fingerprint & 5 & 3 & 0 & quorum+rule & - & 477 & 0.671 & 19 & 5.865 & 0.944 & NaN & NaN & 0.783 & 0.269 & NaN & NaN & NaN & 0.503 & 0.083 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 5 & 3 & 0 & quorum+kNN & - & 477 & 0.677 & 26 & 8.026 & 0.926 & NaN & NaN & 0.764 & 0.365 & NaN & NaN & NaN & 0.460 & 0.083 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 5 & 3 & 0 & kNN (all alerts) & - & 477 & 0.660 & 7 & 2.161 & 0.978 & NaN & NaN & 0.756 & 0.317 & NaN & NaN & NaN & 0.442 & 0.000 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 5 & 3 & 0 & rule (all alerts) & - & 477 & 0.654 & 0 & 0.000 & 1.000 & NaN & NaN & 0.775 & 0.221 & NaN & NaN & NaN & 0.485 & 0.000 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 5 & 3 & 0 & kNN causal (all alerts) & - & 477 & 0.704 & 34 & 10.495 & 0.908 & NaN & NaN & 0.802 & 0.356 & NaN & NaN & NaN & 0.546 & 0.067 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 5 & 2 & 1 & local-only & - & 477 & 0.748 & 56 & 17.286 & 0.864 & NaN & NaN & 0.807 & 0.534 & NaN & NaN & NaN & 0.561 & 0.367 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 5 & 2 & 1 & quorum & - & 477 & 0.635 & 28 & 8.643 & 0.915 & NaN & NaN & 0.781 & 0.107 & NaN & NaN & NaN & 0.500 & 0.183 & 0.000 & 1.000 & 0.000 & 0.000 \\
+random & fingerprint & 5 & 2 & 1 & quorum+rule & - & 477 & 0.698 & 28 & 8.643 & 0.922 & NaN & NaN & 0.799 & 0.330 & NaN & NaN & NaN & 0.543 & 0.183 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 5 & 2 & 1 & quorum+kNN & - & 477 & 0.704 & 32 & 9.878 & 0.913 & NaN & NaN & 0.781 & 0.427 & NaN & NaN & NaN & 0.500 & 0.183 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 5 & 2 & 1 & kNN (all alerts) & - & 477 & 0.660 & 4 & 1.235 & 0.987 & NaN & NaN & 0.754 & 0.320 & NaN & NaN & NaN & 0.439 & 0.000 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 5 & 2 & 1 & rule (all alerts) & - & 477 & 0.656 & 0 & 0.000 & 1.000 & NaN & NaN & 0.775 & 0.223 & NaN & NaN & NaN & 0.488 & 0.000 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 5 & 2 & 1 & kNN causal (all alerts) & - & 477 & 0.711 & 37 & 11.421 & 0.902 & NaN & NaN & 0.807 & 0.359 & NaN & NaN & NaN & 0.561 & 0.067 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 5 & 3 & 1 & local-only & - & 477 & 0.748 & 56 & 17.286 & 0.864 & NaN & NaN & 0.807 & 0.534 & NaN & NaN & NaN & 0.561 & 0.367 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 5 & 3 & 1 & quorum & - & 477 & 0.606 & 22 & 6.791 & 0.929 & NaN & NaN & 0.754 & 0.068 & NaN & NaN & NaN & 0.439 & 0.117 & 0.000 & 1.000 & 0.000 & 0.000 \\
+random & fingerprint & 5 & 3 & 1 & quorum+rule & - & 477 & 0.671 & 22 & 6.791 & 0.936 & NaN & NaN & 0.775 & 0.291 & NaN & NaN & NaN & 0.488 & 0.117 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 5 & 3 & 1 & quorum+kNN & - & 477 & 0.675 & 26 & 8.026 & 0.925 & NaN & NaN & 0.754 & 0.388 & NaN & NaN & NaN & 0.439 & 0.117 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 5 & 3 & 1 & kNN (all alerts) & - & 477 & 0.660 & 4 & 1.235 & 0.987 & NaN & NaN & 0.754 & 0.320 & NaN & NaN & NaN & 0.439 & 0.000 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 5 & 3 & 1 & rule (all alerts) & - & 477 & 0.656 & 0 & 0.000 & 1.000 & NaN & NaN & 0.775 & 0.223 & NaN & NaN & NaN & 0.488 & 0.000 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 5 & 3 & 1 & kNN causal (all alerts) & - & 477 & 0.711 & 37 & 11.421 & 0.902 & NaN & NaN & 0.807 & 0.359 & NaN & NaN & NaN & 0.561 & 0.067 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 5 & 2 & 2 & local-only & - & 475 & 0.752 & 51 & 15.743 & 0.875 & NaN & NaN & 0.809 & 0.544 & NaN & NaN & NaN & 0.562 & 0.383 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 5 & 2 & 2 & quorum & - & 475 & 0.627 & 24 & 7.408 & 0.925 & NaN & NaN & 0.769 & 0.117 & NaN & NaN & NaN & 0.469 & 0.200 & 0.000 & 1.000 & 0.000 & 0.000 \\
+random & fingerprint & 5 & 2 & 2 & quorum+rule & - & 475 & 0.695 & 24 & 7.408 & 0.932 & NaN & NaN & 0.793 & 0.340 & NaN & NaN & NaN & 0.525 & 0.200 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 5 & 2 & 2 & quorum+kNN & - & 475 & 0.697 & 30 & 9.260 & 0.917 & NaN & NaN & 0.769 & 0.437 & NaN & NaN & NaN & 0.469 & 0.200 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 5 & 2 & 2 & kNN (all alerts) & - & 475 & 0.663 & 6 & 1.852 & 0.981 & NaN & NaN & 0.758 & 0.320 & NaN & NaN & NaN & 0.444 & 0.000 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 5 & 2 & 2 & rule (all alerts) & - & 475 & 0.661 & 0 & 0.000 & 1.000 & NaN & NaN & 0.782 & 0.223 & NaN & NaN & NaN & 0.500 & 0.000 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 5 & 2 & 2 & kNN causal (all alerts) & - & 475 & 0.712 & 32 & 9.878 & 0.914 & NaN & NaN & 0.809 & 0.359 & NaN & NaN & NaN & 0.562 & 0.067 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 5 & 3 & 2 & local-only & - & 475 & 0.752 & 51 & 15.743 & 0.875 & NaN & NaN & 0.809 & 0.544 & NaN & NaN & NaN & 0.562 & 0.383 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 5 & 3 & 2 & quorum & - & 475 & 0.602 & 16 & 4.939 & 0.947 & NaN & NaN & 0.758 & 0.039 & NaN & NaN & NaN & 0.444 & 0.067 & 0.000 & 1.000 & 0.000 & 0.000 \\
+random & fingerprint & 5 & 3 & 2 & quorum+rule & - & 475 & 0.669 & 16 & 4.939 & 0.952 & NaN & NaN & 0.782 & 0.262 & NaN & NaN & NaN & 0.500 & 0.067 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 5 & 3 & 2 & quorum+kNN & - & 475 & 0.672 & 22 & 6.791 & 0.935 & NaN & NaN & 0.758 & 0.359 & NaN & NaN & NaN & 0.444 & 0.067 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 5 & 3 & 2 & kNN (all alerts) & - & 475 & 0.663 & 6 & 1.852 & 0.981 & NaN & NaN & 0.758 & 0.320 & NaN & NaN & NaN & 0.444 & 0.000 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 5 & 3 & 2 & rule (all alerts) & - & 475 & 0.661 & 0 & 0.000 & 1.000 & NaN & NaN & 0.782 & 0.223 & NaN & NaN & NaN & 0.500 & 0.000 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 5 & 3 & 2 & kNN causal (all alerts) & - & 475 & 0.712 & 32 & 9.878 & 0.914 & NaN & NaN & 0.809 & 0.359 & NaN & NaN & NaN & 0.562 & 0.067 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & uniform & 5 & 2 & 0 & local-only & - & 477 & 0.744 & 24 & 7.408 & 0.937 & NaN & NaN & 0.802 & 0.538 & NaN & NaN & NaN & 0.546 & 0.383 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & uniform & 5 & 2 & 0 & quorum & - & 477 & 0.621 & 23 & 7.100 & 0.928 & NaN & NaN & 0.777 & 0.058 & NaN & NaN & NaN & 0.491 & 0.100 & 0.000 & 1.000 & 0.000 & 0.000 \\
+random & uniform & 5 & 2 & 0 & quorum+rule & - & 477 & 0.686 & 23 & 7.100 & 0.934 & NaN & NaN & 0.799 & 0.279 & NaN & NaN & NaN & 0.540 & 0.100 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & uniform & 5 & 2 & 0 & quorum+kNN & - & 477 & 0.690 & 23 & 7.100 & 0.935 & NaN & NaN & 0.777 & 0.375 & NaN & NaN & NaN & 0.491 & 0.100 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & uniform & 5 & 2 & 0 & kNN (all alerts) & - & 477 & 0.660 & 0 & 0.000 & 1.000 & NaN & NaN & 0.756 & 0.317 & NaN & NaN & NaN & 0.442 & 0.000 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & uniform & 5 & 2 & 0 & rule (all alerts) & - & 477 & 0.660 & 0 & 0.000 & 1.000 & NaN & NaN & 0.783 & 0.221 & NaN & NaN & NaN & 0.503 & 0.000 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & uniform & 5 & 2 & 0 & kNN causal (all alerts) & - & 477 & 0.704 & 21 & 6.482 & 0.941 & NaN & NaN & 0.802 & 0.356 & NaN & NaN & NaN & 0.546 & 0.067 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & uniform & 5 & 3 & 0 & local-only & - & 477 & 0.744 & 24 & 7.408 & 0.937 & NaN & NaN & 0.802 & 0.538 & NaN & NaN & NaN & 0.546 & 0.383 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & uniform & 5 & 3 & 0 & quorum & - & 477 & 0.602 & 22 & 6.791 & 0.929 & NaN & NaN & 0.756 & 0.048 & NaN & NaN & NaN & 0.442 & 0.083 & 0.000 & 1.000 & 0.000 & 0.000 \\
+random & uniform & 5 & 3 & 0 & quorum+rule & - & 477 & 0.671 & 22 & 6.791 & 0.936 & NaN & NaN & 0.783 & 0.269 & NaN & NaN & NaN & 0.503 & 0.083 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & uniform & 5 & 3 & 0 & quorum+kNN & - & 477 & 0.671 & 22 & 6.791 & 0.936 & NaN & NaN & 0.756 & 0.365 & NaN & NaN & NaN & 0.442 & 0.083 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & uniform & 5 & 3 & 0 & kNN (all alerts) & - & 477 & 0.660 & 0 & 0.000 & 1.000 & NaN & NaN & 0.756 & 0.317 & NaN & NaN & NaN & 0.442 & 0.000 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & uniform & 5 & 3 & 0 & rule (all alerts) & - & 477 & 0.660 & 0 & 0.000 & 1.000 & NaN & NaN & 0.783 & 0.221 & NaN & NaN & NaN & 0.503 & 0.000 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & uniform & 5 & 3 & 0 & kNN causal (all alerts) & - & 477 & 0.704 & 21 & 6.482 & 0.941 & NaN & NaN & 0.802 & 0.356 & NaN & NaN & NaN & 0.546 & 0.067 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & uniform & 5 & 2 & 1 & local-only & - & 477 & 0.736 & 25 & 7.717 & 0.934 & NaN & NaN & 0.789 & 0.544 & NaN & NaN & NaN & 0.518 & 0.383 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & uniform & 5 & 2 & 1 & quorum & - & 477 & 0.616 & 24 & 7.408 & 0.925 & NaN & NaN & 0.765 & 0.078 & NaN & NaN & NaN & 0.463 & 0.133 & 0.000 & 1.000 & 0.000 & 0.000 \\
+random & uniform & 5 & 2 & 1 & quorum+rule & - & 477 & 0.679 & 24 & 7.408 & 0.931 & NaN & NaN & 0.783 & 0.301 & NaN & NaN & NaN & 0.506 & 0.133 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & uniform & 5 & 2 & 1 & quorum+kNN & - & 477 & 0.686 & 24 & 7.408 & 0.932 & NaN & NaN & 0.765 & 0.398 & NaN & NaN & NaN & 0.463 & 0.133 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & uniform & 5 & 2 & 1 & kNN (all alerts) & - & 477 & 0.660 & 0 & 0.000 & 1.000 & NaN & NaN & 0.754 & 0.320 & NaN & NaN & NaN & 0.439 & 0.000 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & uniform & 5 & 2 & 1 & rule (all alerts) & - & 477 & 0.654 & 0 & 0.000 & 1.000 & NaN & NaN & 0.773 & 0.223 & NaN & NaN & NaN & 0.482 & 0.000 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & uniform & 5 & 2 & 1 & kNN causal (all alerts) & - & 477 & 0.696 & 19 & 5.865 & 0.946 & NaN & NaN & 0.789 & 0.359 & NaN & NaN & NaN & 0.518 & 0.067 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & uniform & 5 & 3 & 1 & local-only & - & 477 & 0.736 & 25 & 7.717 & 0.934 & NaN & NaN & 0.789 & 0.544 & NaN & NaN & NaN & 0.518 & 0.383 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & uniform & 5 & 3 & 1 & quorum & - & 477 & 0.604 & 20 & 6.174 & 0.935 & NaN & NaN & 0.754 & 0.058 & NaN & NaN & NaN & 0.439 & 0.100 & 0.000 & 1.000 & 0.000 & 0.000 \\
+random & uniform & 5 & 3 & 1 & quorum+rule & - & 477 & 0.667 & 20 & 6.174 & 0.941 & NaN & NaN & 0.773 & 0.282 & NaN & NaN & NaN & 0.482 & 0.100 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & uniform & 5 & 3 & 1 & quorum+kNN & - & 477 & 0.673 & 20 & 6.174 & 0.941 & NaN & NaN & 0.754 & 0.379 & NaN & NaN & NaN & 0.439 & 0.100 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & uniform & 5 & 3 & 1 & kNN (all alerts) & - & 477 & 0.660 & 0 & 0.000 & 1.000 & NaN & NaN & 0.754 & 0.320 & NaN & NaN & NaN & 0.439 & 0.000 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & uniform & 5 & 3 & 1 & rule (all alerts) & - & 477 & 0.654 & 0 & 0.000 & 1.000 & NaN & NaN & 0.773 & 0.223 & NaN & NaN & NaN & 0.482 & 0.000 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & uniform & 5 & 3 & 1 & kNN causal (all alerts) & - & 477 & 0.696 & 19 & 5.865 & 0.946 & NaN & NaN & 0.789 & 0.359 & NaN & NaN & NaN & 0.518 & 0.067 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & uniform & 5 & 2 & 2 & local-only & - & 475 & 0.749 & 26 & 8.026 & 0.932 & NaN & NaN & 0.806 & 0.544 & NaN & NaN & NaN & 0.556 & 0.383 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & uniform & 5 & 2 & 2 & quorum & - & 475 & 0.621 & 24 & 7.408 & 0.925 & NaN & NaN & 0.772 & 0.078 & NaN & NaN & NaN & 0.475 & 0.133 & 0.000 & 1.000 & 0.000 & 0.000 \\
+random & uniform & 5 & 2 & 2 & quorum+rule & - & 475 & 0.688 & 24 & 7.408 & 0.932 & NaN & NaN & 0.796 & 0.301 & NaN & NaN & NaN & 0.531 & 0.133 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & uniform & 5 & 2 & 2 & quorum+kNN & - & 475 & 0.691 & 24 & 7.408 & 0.932 & NaN & NaN & 0.772 & 0.398 & NaN & NaN & NaN & 0.475 & 0.133 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & uniform & 5 & 2 & 2 & kNN (all alerts) & - & 475 & 0.663 & 0 & 0.000 & 1.000 & NaN & NaN & 0.758 & 0.320 & NaN & NaN & NaN & 0.444 & 0.000 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & uniform & 5 & 2 & 2 & rule (all alerts) & - & 475 & 0.661 & 0 & 0.000 & 1.000 & NaN & NaN & 0.782 & 0.223 & NaN & NaN & NaN & 0.500 & 0.000 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & uniform & 5 & 2 & 2 & kNN causal (all alerts) & - & 475 & 0.709 & 20 & 6.174 & 0.944 & NaN & NaN & 0.806 & 0.359 & NaN & NaN & NaN & 0.556 & 0.067 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & uniform & 5 & 3 & 2 & local-only & - & 475 & 0.749 & 26 & 8.026 & 0.932 & NaN & NaN & 0.806 & 0.544 & NaN & NaN & NaN & 0.556 & 0.383 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & uniform & 5 & 3 & 2 & quorum & - & 475 & 0.611 & 21 & 6.482 & 0.932 & NaN & NaN & 0.766 & 0.049 & NaN & NaN & NaN & 0.463 & 0.083 & 0.000 & 1.000 & 0.000 & 0.000 \\
+random & uniform & 5 & 3 & 2 & quorum+rule & - & 475 & 0.678 & 21 & 6.482 & 0.939 & NaN & NaN & 0.790 & 0.272 & NaN & NaN & NaN & 0.519 & 0.083 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & uniform & 5 & 3 & 2 & quorum+kNN & - & 475 & 0.680 & 21 & 6.482 & 0.939 & NaN & NaN & 0.766 & 0.369 & NaN & NaN & NaN & 0.463 & 0.083 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & uniform & 5 & 3 & 2 & kNN (all alerts) & - & 475 & 0.663 & 0 & 0.000 & 1.000 & NaN & NaN & 0.758 & 0.320 & NaN & NaN & NaN & 0.444 & 0.000 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & uniform & 5 & 3 & 2 & rule (all alerts) & - & 475 & 0.661 & 0 & 0.000 & 1.000 & NaN & NaN & 0.782 & 0.223 & NaN & NaN & NaN & 0.500 & 0.000 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & uniform & 5 & 3 & 2 & kNN causal (all alerts) & - & 475 & 0.709 & 20 & 6.174 & 0.944 & NaN & NaN & 0.806 & 0.359 & NaN & NaN & NaN & 0.556 & 0.067 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 7 & 2 & 0 & local-only & - & 476 & 0.737 & 48 & 10.583 & 0.880 & NaN & NaN & 0.791 & 0.544 & NaN & NaN & NaN & 0.521 & 0.383 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 7 & 2 & 0 & quorum & - & 476 & 0.605 & 24 & 5.292 & 0.923 & NaN & NaN & 0.761 & 0.039 & NaN & NaN & NaN & 0.454 & 0.067 & 0.000 & 1.000 & 0.000 & 0.000 \\
+random & fingerprint & 7 & 2 & 0 & quorum+rule & - & 476 & 0.668 & 24 & 5.292 & 0.930 & NaN & NaN & 0.780 & 0.262 & NaN & NaN & NaN & 0.497 & 0.067 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 7 & 2 & 0 & quorum+kNN & - & 476 & 0.674 & 28 & 6.174 & 0.920 & NaN & NaN & 0.761 & 0.359 & NaN & NaN & NaN & 0.454 & 0.067 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 7 & 2 & 0 & kNN (all alerts) & - & 476 & 0.662 & 4 & 0.882 & 0.987 & NaN & NaN & 0.756 & 0.320 & NaN & NaN & NaN & 0.442 & 0.000 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 7 & 2 & 0 & rule (all alerts) & - & 476 & 0.655 & 0 & 0.000 & 1.000 & NaN & NaN & 0.775 & 0.223 & NaN & NaN & NaN & 0.485 & 0.000 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 7 & 2 & 0 & kNN causal (all alerts) & - & 476 & 0.697 & 40 & 8.819 & 0.892 & NaN & NaN & 0.791 & 0.359 & NaN & NaN & NaN & 0.521 & 0.067 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 7 & 3 & 0 & local-only & - & 476 & 0.737 & 48 & 10.583 & 0.880 & NaN & NaN & 0.791 & 0.544 & NaN & NaN & NaN & 0.521 & 0.383 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 7 & 3 & 0 & quorum & - & 476 & 0.601 & 24 & 5.292 & 0.923 & NaN & NaN & 0.756 & 0.039 & NaN & NaN & NaN & 0.442 & 0.067 & 0.000 & 1.000 & 0.000 & 0.000 \\
+random & fingerprint & 7 & 3 & 0 & quorum+rule & - & 476 & 0.664 & 24 & 5.292 & 0.929 & NaN & NaN & 0.775 & 0.262 & NaN & NaN & NaN & 0.485 & 0.067 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 7 & 3 & 0 & quorum+kNN & - & 476 & 0.670 & 28 & 6.174 & 0.919 & NaN & NaN & 0.756 & 0.359 & NaN & NaN & NaN & 0.442 & 0.067 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 7 & 3 & 0 & kNN (all alerts) & - & 476 & 0.662 & 4 & 0.882 & 0.987 & NaN & NaN & 0.756 & 0.320 & NaN & NaN & NaN & 0.442 & 0.000 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 7 & 3 & 0 & rule (all alerts) & - & 476 & 0.655 & 0 & 0.000 & 1.000 & NaN & NaN & 0.775 & 0.223 & NaN & NaN & NaN & 0.485 & 0.000 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 7 & 3 & 0 & kNN causal (all alerts) & - & 476 & 0.697 & 40 & 8.819 & 0.892 & NaN & NaN & 0.791 & 0.359 & NaN & NaN & NaN & 0.521 & 0.067 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 7 & 2 & 1 & local-only & - & 477 & 0.723 & 54 & 11.906 & 0.865 & NaN & NaN & 0.775 & 0.534 & NaN & NaN & NaN & 0.488 & 0.367 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 7 & 2 & 1 & quorum & - & 477 & 0.602 & 25 & 5.512 & 0.920 & NaN & NaN & 0.754 & 0.049 & NaN & NaN & NaN & 0.439 & 0.083 & 0.000 & 1.000 & 0.000 & 0.000 \\
+random & fingerprint & 7 & 2 & 1 & quorum+rule & - & 477 & 0.665 & 25 & 5.512 & 0.927 & NaN & NaN & 0.773 & 0.272 & NaN & NaN & NaN & 0.482 & 0.083 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 7 & 2 & 1 & quorum+kNN & - & 477 & 0.671 & 30 & 6.615 & 0.914 & NaN & NaN & 0.754 & 0.369 & NaN & NaN & NaN & 0.439 & 0.083 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 7 & 2 & 1 & kNN (all alerts) & - & 477 & 0.660 & 5 & 1.102 & 0.984 & NaN & NaN & 0.754 & 0.320 & NaN & NaN & NaN & 0.439 & 0.000 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 7 & 2 & 1 & rule (all alerts) & - & 477 & 0.654 & 0 & 0.000 & 1.000 & NaN & NaN & 0.773 & 0.223 & NaN & NaN & NaN & 0.482 & 0.000 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 7 & 2 & 1 & kNN causal (all alerts) & - & 477 & 0.686 & 45 & 9.922 & 0.879 & NaN & NaN & 0.775 & 0.359 & NaN & NaN & NaN & 0.488 & 0.067 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 7 & 3 & 1 & local-only & - & 477 & 0.723 & 54 & 11.906 & 0.865 & NaN & NaN & 0.775 & 0.534 & NaN & NaN & NaN & 0.488 & 0.367 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 7 & 3 & 1 & quorum & - & 477 & 0.600 & 24 & 5.292 & 0.923 & NaN & NaN & 0.754 & 0.039 & NaN & NaN & NaN & 0.439 & 0.067 & 0.000 & 1.000 & 0.000 & 0.000 \\
+random & fingerprint & 7 & 3 & 1 & quorum+rule & - & 477 & 0.662 & 24 & 5.292 & 0.929 & NaN & NaN & 0.773 & 0.262 & NaN & NaN & NaN & 0.482 & 0.067 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 7 & 3 & 1 & quorum+kNN & - & 477 & 0.669 & 29 & 6.394 & 0.917 & NaN & NaN & 0.754 & 0.359 & NaN & NaN & NaN & 0.439 & 0.067 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 7 & 3 & 1 & kNN (all alerts) & - & 477 & 0.660 & 5 & 1.102 & 0.984 & NaN & NaN & 0.754 & 0.320 & NaN & NaN & NaN & 0.439 & 0.000 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 7 & 3 & 1 & rule (all alerts) & - & 477 & 0.654 & 0 & 0.000 & 1.000 & NaN & NaN & 0.773 & 0.223 & NaN & NaN & NaN & 0.482 & 0.000 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 7 & 3 & 1 & kNN causal (all alerts) & - & 477 & 0.686 & 45 & 9.922 & 0.879 & NaN & NaN & 0.775 & 0.359 & NaN & NaN & NaN & 0.488 & 0.067 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 7 & 2 & 2 & local-only & - & 475 & 0.733 & 57 & 12.568 & 0.859 & NaN & NaN & 0.788 & 0.534 & NaN & NaN & NaN & 0.512 & 0.367 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 7 & 2 & 2 & quorum & - & 475 & 0.604 & 25 & 5.512 & 0.920 & NaN & NaN & 0.758 & 0.049 & NaN & NaN & NaN & 0.444 & 0.083 & 0.000 & 1.000 & 0.000 & 0.000 \\
+random & fingerprint & 7 & 2 & 2 & quorum+rule & - & 475 & 0.672 & 25 & 5.512 & 0.927 & NaN & NaN & 0.782 & 0.272 & NaN & NaN & NaN & 0.500 & 0.083 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 7 & 2 & 2 & quorum+kNN & - & 475 & 0.674 & 33 & 7.276 & 0.907 & NaN & NaN & 0.758 & 0.369 & NaN & NaN & NaN & 0.444 & 0.083 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 7 & 2 & 2 & kNN (all alerts) & - & 475 & 0.663 & 8 & 1.764 & 0.975 & NaN & NaN & 0.758 & 0.320 & NaN & NaN & NaN & 0.444 & 0.000 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 7 & 2 & 2 & rule (all alerts) & - & 475 & 0.661 & 0 & 0.000 & 1.000 & NaN & NaN & 0.782 & 0.223 & NaN & NaN & NaN & 0.500 & 0.000 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 7 & 2 & 2 & kNN causal (all alerts) & - & 475 & 0.695 & 46 & 10.142 & 0.878 & NaN & NaN & 0.788 & 0.359 & NaN & NaN & NaN & 0.512 & 0.067 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 7 & 3 & 2 & local-only & - & 475 & 0.733 & 57 & 12.568 & 0.859 & NaN & NaN & 0.788 & 0.534 & NaN & NaN & NaN & 0.512 & 0.367 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 7 & 3 & 2 & quorum & - & 475 & 0.602 & 24 & 5.292 & 0.923 & NaN & NaN & 0.758 & 0.039 & NaN & NaN & NaN & 0.444 & 0.067 & 0.000 & 1.000 & 0.000 & 0.000 \\
+random & fingerprint & 7 & 3 & 2 & quorum+rule & - & 475 & 0.669 & 24 & 5.292 & 0.930 & NaN & NaN & 0.782 & 0.262 & NaN & NaN & NaN & 0.500 & 0.067 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 7 & 3 & 2 & quorum+kNN & - & 475 & 0.672 & 32 & 7.056 & 0.909 & NaN & NaN & 0.758 & 0.359 & NaN & NaN & NaN & 0.444 & 0.067 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 7 & 3 & 2 & kNN (all alerts) & - & 475 & 0.663 & 8 & 1.764 & 0.975 & NaN & NaN & 0.758 & 0.320 & NaN & NaN & NaN & 0.444 & 0.000 & 0.000 & 1.000 & 1.000 & 1.000 \\
+random & fingerprint & 7 & 3 & 2 & rule (all alerts) & - & 475 & 0.661 & 0 & 0.000 & 1.000 & NaN & NaN & 0.782 & 0.223 & NaN & NaN & NaN & 0.500 & 0.000 & 0.000 & 1.000 & 0.500 & 1.000 \\
+random & fingerprint & 7 & 3 & 2 & kNN causal (all alerts) & - & 475 & 0.695 & 46 & 10.142 & 0.878 & NaN & NaN & 0.788 & 0.359 & NaN & NaN & NaN & 0.512 & 0.067 & 0.000 & 1.000 & 1.000 & 1.000 \\
+\bottomrule
+\end{tabular}

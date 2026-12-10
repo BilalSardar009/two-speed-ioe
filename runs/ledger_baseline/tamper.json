@@ -1,0 +1,10 @@
+{
+  "system": "signed central log",
+  "test": "coordinator deletes 10% of one zone's records",
+  "records_deleted": 13,
+  "chain_still_verifies": true,
+  "zones_that_can_notice": [
+    "Z3"
+  ],
+  "other_zones_that_can_notice": 0
+}

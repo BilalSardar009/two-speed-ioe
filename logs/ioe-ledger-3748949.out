@@ -1,0 +1,3 @@
+besu: besu/v26.11.3/linux-x86_64/openjdk-java-25
+network of 4 validators did not become ready; see /scratch/project_2022146/Magazine/ioe-net/runs/ledger/net4/node*/besu.log
+LEDGER DONE

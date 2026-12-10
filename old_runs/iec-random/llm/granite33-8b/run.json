@@ -1,0 +1,69 @@
+{
+  "model": "granite33-8b",
+  "path": "/scratch/project_2022746/oracle/hf/hub/models--ibm-granite--granite-3.3-8b-instruct/snapshots/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b",
+  "load_secs": 40.16007995605469,
+  "throughput": {
+    "e1.jsonl@iec-ldo": {
+      "prompts": 24956,
+      "secs": 756.1449041366577,
+      "gen_tokens": 1597961
+    },
+    "e2.jsonl@iec-ldo": {
+      "prompts": 600,
+      "secs": 23.59628415107727,
+      "gen_tokens": 68035
+    },
+    "e3.jsonl@iec-ldo": {
+      "prompts": 2700,
+      "secs": 52.848167181015015,
+      "gen_tokens": 179237
+    },
+    "e1.jsonl@iec-random": {
+      "prompts": 5916,
+      "secs": 179.96324229240417,
+      "gen_tokens": 379699
+    },
+    "e2.jsonl@iec-random": {
+      "prompts": 600,
+      "secs": 20.495609521865845,
+      "gen_tokens": 65241
+    },
+    "e3.jsonl@iec-random": {
+      "prompts": 1845,
+      "secs": 31.527942895889282,
+      "gen_tokens": 120141
+    },
+    "e1.jsonl@ldo": {
+      "prompts": 0,
+      "secs": 0.0007748603820800781,
+      "gen_tokens": 0
+    },
+    "e2.jsonl@ldo": {
+      "prompts": 0,
+      "secs": 0.0005230903625488281,
+      "gen_tokens": 0
+    },
+    "e3.jsonl@ldo": {
+      "prompts": 0,
+      "secs": 0.0004932880401611328,
+      "gen_tokens": 0
+    },
+    "e1.jsonl@random": {
+      "prompts": 0,
+      "secs": 0.0004982948303222656,
+      "gen_tokens": 0
+    },
+    "e2.jsonl@random": {
+      "prompts": 0,
+      "secs": 0.0004961490631103516,
+      "gen_tokens": 0
+    },
+    "e3.jsonl@random": {
+      "prompts": 0,
+      "secs": 0.0005702972412109375,
+      "gen_tokens": 0
+    }
+  },
+  "role": "edge-size model (8B dense)",
+  "gpus": 1
+}

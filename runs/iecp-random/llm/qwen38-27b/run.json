@@ -1,0 +1,29 @@
+{
+  "model": "qwen38-27b",
+  "path": "/scratch/project_2022302/spd/hf/models--Qwen--Qwen3.8-27B-FP8/snapshots/017b9c7af6b5689d5dd426a76e0bc077eb5ca20a",
+  "load_secs": 89.26356363296509,
+  "throughput": {
+    "e1c.jsonl@iecp-random": {
+      "prompts": 2709,
+      "secs": 373.2699496746063,
+      "gen_tokens": 201788
+    },
+    "e1.jsonl@iecp-random": {
+      "prompts": 2709,
+      "secs": 202.59207439422607,
+      "gen_tokens": 212776
+    },
+    "e2.jsonl@iecp-random": {
+      "prompts": 600,
+      "secs": 91.47696685791016,
+      "gen_tokens": 60644
+    },
+    "e3.jsonl@iecp-random": {
+      "prompts": 1800,
+      "secs": 166.54568552970886,
+      "gen_tokens": 130505
+    }
+  },
+  "role": "zone/regional model (27B dense)",
+  "gpus": 1
+}

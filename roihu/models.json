@@ -1,0 +1,124 @@
+{
+  "_comment": "Weights are read in place from earlier projects' folders (reading costs no billing units). Billing comes only from --account=project_2022146 on every job. env_script: models that ran in the TSE study's vLLM environment are loaded there; all others use the python-vllm module + this project's venv.",
+  "roots": [
+    "/scratch/project_2022302/spd/hf",
+    "/scratch/project_2022302/spd/hf/hub",
+    "/scratch/project_2022746/oracle/hf",
+    "/scratch/project_2022746/oracle/hf/hub",
+    "${BASE}/hf",
+    "${BASE}/hf/hub"
+  ],
+  "default": [
+    "granite33-8b",
+    "qwen38-27b",
+    "gptoss-120b",
+    "dsv4-flash",
+    "glm53-flash"
+  ],
+  "models": {
+    "granite33-8b": {
+      "repo": "ibm-granite/granite-3.3-8b-instruct",
+      "family": "IBM Granite 3.3 8B",
+      "role": "edge-size model (8B dense)",
+      "gpus": 1,
+      "max_model_len": 16384,
+      "max_tokens": 512,
+      "hours": 3,
+      "engine": {}
+    },
+    "qwen38-27b": {
+      "repo": "Qwen/Qwen3.8-27B-FP8",
+      "family": "Qwen3.8 27B (FP8)",
+      "role": "zone/regional model (27B dense)",
+      "gpus": 1,
+      "max_model_len": 16384,
+      "max_tokens": 768,
+      "hours": 3,
+      "engine": {
+        "enforce_eager": true,
+        "attention_backend": "TRITON_ATTN"
+      },
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    "gptoss-120b": {
+      "repo": "openai/gpt-oss-120b",
+      "family": "OpenAI gpt-oss-120b",
+      "role": "regional model (120B MoE, 1 GPU)",
+      "gpus": 1,
+      "max_model_len": 16384,
+      "max_tokens": 2048,
+      "hours": 4,
+      "engine": {},
+      "chat_template_kwargs": {
+        "reasoning_effort": "low"
+      }
+    },
+    "dsv4-flash": {
+      "repo": "deepseek-ai/DeepSeek-V4-Flash-0731",
+      "family": "DeepSeek-V4-Flash",
+      "role": "central-cloud model (large MoE, 4 GPUs)",
+      "gpus": 4,
+      "max_model_len": 16384,
+      "max_tokens": 3072,
+      "hours": 4,
+      "engine": {
+        "kv_cache_dtype": "fp8",
+        "max_num_seqs": 64
+      },
+      "chat_template_kwargs": {
+        "thinking": false,
+        "enable_thinking": false
+      },
+      "env_script": "/projappl/project_2022302/spd/spd-tse/slurm/env.sh"
+    },
+    "glm53-flash": {
+      "repo": "zai-org/GLM-5.3-Flash",
+      "family": "GLM-5.3-Flash",
+      "role": "central-cloud model (large MoE, 4 GPUs)",
+      "gpus": 4,
+      "max_model_len": 16384,
+      "max_tokens": 3072,
+      "hours": 8,
+      "engine": {
+        "max_num_seqs": 64
+      },
+      "chat_template_kwargs": {
+        "thinking": false,
+        "enable_thinking": false
+      },
+      "env_script": "/projappl/project_2022302/spd/spd-tse/slurm/env.sh"
+    },
+    "qwen38-flash-next": {
+      "repo": "Qwen/Qwen3.8-Flash-Next",
+      "family": "Qwen3.8-Flash-Next",
+      "role": "optional central model (4 GPUs)",
+      "gpus": 4,
+      "max_model_len": 16384,
+      "max_tokens": 1024,
+      "hours": 4,
+      "engine": {
+        "max_num_seqs": 32
+      },
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "env_script": "/projappl/project_2022302/spd/spd-tse/slurm/env.sh"
+    },
+    "nemotron35-30b": {
+      "repo": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+      "family": "NVIDIA Nemotron-3.5 30B-A3B",
+      "role": "optional zone model (30B MoE)",
+      "gpus": 1,
+      "max_model_len": 16384,
+      "max_tokens": 768,
+      "hours": 3,
+      "trust_remote_code": true,
+      "engine": {
+        "enforce_eager": true,
+        "attention_backend": "TRITON_ATTN"
+      }
+    }
+  }
+}

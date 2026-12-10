@@ -1,0 +1,29 @@
+{
+  "model": "granite33-8b",
+  "path": "/scratch/project_2022746/oracle/hf/hub/models--ibm-granite--granite-3.3-8b-instruct/snapshots/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b",
+  "load_secs": 43.81469941139221,
+  "throughput": {
+    "e1c.jsonl@iecp-random": {
+      "prompts": 2709,
+      "secs": 124.10201048851013,
+      "gen_tokens": 167552
+    },
+    "e1.jsonl@iecp-random": {
+      "prompts": 2709,
+      "secs": 44.91205668449402,
+      "gen_tokens": 168265
+    },
+    "e2.jsonl@iecp-random": {
+      "prompts": 600,
+      "secs": 12.689806699752808,
+      "gen_tokens": 56378
+    },
+    "e3.jsonl@iecp-random": {
+      "prompts": 1800,
+      "secs": 26.41030478477478,
+      "gen_tokens": 112465
+    }
+  },
+  "role": "edge-size model (8B dense)",
+  "gpus": 1
+}

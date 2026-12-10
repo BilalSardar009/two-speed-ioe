@@ -1,0 +1,59 @@
+[
+  {
+    "sent": 300,
+    "committed": 300,
+    "lat_p50_s": 0.012103080749511719,
+    "lat_p95_s": 0.015557289123535156,
+    "lat_max_s": 0.021475553512573242,
+    "delivery_attempt_failures": 0,
+    "throughput_tx_s": 5.0,
+    "system": "signed central log",
+    "rate_tx_s": 5,
+    "payload_bytes": 160,
+    "faulty": 0,
+    "chain_verifies": true
+  },
+  {
+    "sent": 1200,
+    "committed": 1200,
+    "lat_p50_s": 0.012138128280639648,
+    "lat_p95_s": 0.015418052673339844,
+    "lat_max_s": 0.02066636085510254,
+    "delivery_attempt_failures": 0,
+    "throughput_tx_s": 20.0,
+    "system": "signed central log",
+    "rate_tx_s": 20,
+    "payload_bytes": 160,
+    "faulty": 0,
+    "chain_verifies": true
+  },
+  {
+    "sent": 3000,
+    "committed": 3000,
+    "lat_p50_s": 0.012236595153808594,
+    "lat_p95_s": 0.01436471939086914,
+    "lat_max_s": 0.023636817932128906,
+    "delivery_attempt_failures": 0,
+    "throughput_tx_s": 50.0,
+    "system": "signed central log",
+    "rate_tx_s": 50,
+    "payload_bytes": 160,
+    "faulty": 0,
+    "chain_verifies": true
+  },
+  {
+    "sent": 1200,
+    "committed": 1200,
+    "lat_p50_s": 0.013580560684204102,
+    "lat_p95_s": 17.151467084884644,
+    "lat_max_s": 19.582342386245728,
+    "delivery_attempt_failures": 362,
+    "throughput_tx_s": 20.0,
+    "system": "signed central log",
+    "rate_tx_s": 20,
+    "payload_bytes": 160,
+    "faulty": 1,
+    "outage_s": 20.0,
+    "chain_verifies": true
+  }
+]

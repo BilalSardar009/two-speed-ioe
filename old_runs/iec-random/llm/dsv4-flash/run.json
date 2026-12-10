@@ -1,0 +1,69 @@
+{
+  "model": "dsv4-flash",
+  "path": "/scratch/project_2022302/spd/hf/models--deepseek-ai--DeepSeek-V4-Flash-0731/snapshots/7872f01b1d1fe23eabc4c98b48bffcef5a386062",
+  "load_secs": 335.757257938385,
+  "throughput": {
+    "e1.jsonl@iec-ldo": {
+      "prompts": 24956,
+      "secs": 3436.3691046237946,
+      "gen_tokens": 1831975
+    },
+    "e2.jsonl@iec-ldo": {
+      "prompts": 600,
+      "secs": 113.82816672325134,
+      "gen_tokens": 69887
+    },
+    "e3.jsonl@iec-ldo": {
+      "prompts": 2700,
+      "secs": 379.778315782547,
+      "gen_tokens": 190916
+    },
+    "e1.jsonl@iec-random": {
+      "prompts": 5916,
+      "secs": 926.96994805336,
+      "gen_tokens": 438174
+    },
+    "e2.jsonl@iec-random": {
+      "prompts": 600,
+      "secs": 108.64910244941711,
+      "gen_tokens": 65004
+    },
+    "e3.jsonl@iec-random": {
+      "prompts": 1845,
+      "secs": 248.37207317352295,
+      "gen_tokens": 130222
+    },
+    "e1.jsonl@ldo": {
+      "prompts": 0,
+      "secs": 0.0006074905395507812,
+      "gen_tokens": 0
+    },
+    "e2.jsonl@ldo": {
+      "prompts": 0,
+      "secs": 0.0003838539123535156,
+      "gen_tokens": 0
+    },
+    "e3.jsonl@ldo": {
+      "prompts": 0,
+      "secs": 0.000377655029296875,
+      "gen_tokens": 0
+    },
+    "e1.jsonl@random": {
+      "prompts": 0,
+      "secs": 0.0005650520324707031,
+      "gen_tokens": 0
+    },
+    "e2.jsonl@random": {
+      "prompts": 0,
+      "secs": 0.0003662109375,
+      "gen_tokens": 0
+    },
+    "e3.jsonl@random": {
+      "prompts": 0,
+      "secs": 0.0003917217254638672,
+      "gen_tokens": 0
+    }
+  },
+  "role": "central-cloud model (large MoE, 4 GPUs)",
+  "gpus": 4
+}

@@ -1,0 +1,50 @@
+{
+  "setting": "iec-ldo",
+  "W": 60,
+  "Z": 11,
+  "k_values": [
+    2,
+    3
+  ],
+  "s_dist": 3,
+  "sweep_Z": [
+    11
+  ],
+  "seeds": [
+    0
+  ],
+  "benign_assign": "entity",
+  "dataset": "iec104",
+  "zones": [
+    "attacker1",
+    "attacker2",
+    "attacker3",
+    "iecserver1",
+    "iecserver2",
+    "iecserver3",
+    "iecserver4",
+    "iecserver5",
+    "iecserver6",
+    "iecserver7",
+    "qtester"
+  ],
+  "dist_def": "multi_zone",
+  "classes": [
+    "iec_command",
+    "iec_flood",
+    "mitm"
+  ],
+  "gamma": 0.5,
+  "m": 2,
+  "rule_override": {
+    "gamma": 0.5,
+    "m": 3,
+    "fpr": 0.0010277492291880781,
+    "recall": 0.3482045701849837
+  },
+  "per_flow_us": 1.2865965487038926,
+  "test_hours": 26.216666666666665,
+  "test_flows": 1801754,
+  "feature_bytes_per_flow": 366,
+  "n_features": 78
+}

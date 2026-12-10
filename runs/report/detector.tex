@@ -1,0 +1,12 @@
+\begin{tabular}{llrrrrrrrrrrrrrrrr}
+\toprule
+setting & test_days & accuracy & benign_flow_fpr & detected_mitm & detected_dnp3_command & gamma & m & us_per_flow & detected_dnp3_recon & detected_iec_command & detected_iec_flood & detected_ddos & detected_web & detected_infiltration & detected_dos & detected_bruteforce & detected_bot \\
+\midrule
+dnp3-ldo & 2020-05-18_DNP3_Initialize_Data_Attack,2020-05-18_DNP3_MITM_DoS,2020-05-18_DNP3_Replay_Attack,2020-05-19_DNP3_Stop_Application_Attack & 0.388 & 0.003 & 0.550 & 0.005 & 0.500 & 1 & 15.302 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+dnp3-random & 20% of blocks, all days & 0.969 & 0.014 & 1.000 & 0.949 & 0.990 & 1 & 9.477 & 1.000 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-ldo & 2020-06-05_c_rd_na_1,2020-06-05_c_rd_na_1_DoS,2020-06-06_c_rp_na_1,2020-06-06_c_rp_na_1_DoS & 0.736 & 0.000 & NaN & NaN & 0.500 & 1 & 12.946 & NaN & 1.000 & 1.000 & NaN & NaN & NaN & NaN & NaN & NaN \\
+iecp-random & 20% of blocks, all days & 0.789 & 0.000 & NaN & NaN & 0.500 & 1 & 11.664 & NaN & 1.000 & 1.000 & NaN & NaN & NaN & NaN & NaN & NaN \\
+ldo & 2018-02-21,2018-02-23,2018-03-01 & 0.532 & 0.225 & NaN & NaN & 0.950 & 5 & 1.280 & NaN & NaN & NaN & 0.003 & 0.680 & 0.142 & NaN & NaN & NaN \\
+random & 20% of blocks, all days & 0.981 & 0.008 & NaN & NaN & 0.700 & 30 & 1.270 & NaN & NaN & NaN & 1.000 & 0.961 & 0.158 & 1.000 & 1.000 & 0.999 \\
+\bottomrule
+\end{tabular}

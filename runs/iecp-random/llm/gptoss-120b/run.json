@@ -1,0 +1,29 @@
+{
+  "model": "gptoss-120b",
+  "path": "/scratch/project_2022302/spd/hf/models--openai--gpt-oss-120b/snapshots/b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+  "load_secs": 137.34151363372803,
+  "throughput": {
+    "e1c.jsonl@iecp-random": {
+      "prompts": 2709,
+      "secs": 214.397230386734,
+      "gen_tokens": 315223
+    },
+    "e1.jsonl@iecp-random": {
+      "prompts": 2709,
+      "secs": 81.23458814620972,
+      "gen_tokens": 323727
+    },
+    "e2.jsonl@iecp-random": {
+      "prompts": 600,
+      "secs": 25.88097381591797,
+      "gen_tokens": 163037
+    },
+    "e3.jsonl@iecp-random": {
+      "prompts": 1800,
+      "secs": 73.45211720466614,
+      "gen_tokens": 218518
+    }
+  },
+  "role": "regional model (120B MoE, 1 GPU)",
+  "gpus": 1
+}

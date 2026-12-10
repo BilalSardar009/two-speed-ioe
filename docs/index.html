@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where Should the LLM Sit? Two-speed agentic security for the Internet of Energy</title>
+<meta name="description" content="Code, data and interactive results for a study of where LLM agents should sit in distributed cloud security for the Internet of Energy.">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%232a5fa0'/%3E%3Cpath d='M8 17 L14 23 L24 10' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#top">Two-speed IoE security</a>
+    <nav id="nav">
+      <a href="#approach">Approach</a>
+      <a href="#e1">Verification</a>
+      <a href="#substations">Substations</a>
+      <a href="#e2">Compromised zones</a>
+      <a href="#e3">Injection</a>
+      <a href="#e4">Ledger</a>
+      <a href="#examples">Examples</a>
+      <a href="#lessons">Lessons</a>
+      <a href="#reproduce">Reproduce</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker">IEEE Network article, under review</p>
+    <h1>Where Should the LLM Sit?</h1>
+    <p class="subtitle">A Two-Speed Approach to Agentic Security for the Distributed Cloud-Enabled Internet of Energy</p>
+    <p class="authors">Bilal Sardar, Prabhat Kumar, Ankit Agrawal and A.K.M. Najmul Islam<br><span>LUT School of Engineering Science, LUT University, Finland</span></p>
+    <div class="buttons">
+      <a class="btn primary" data-repo="" href="#">Code and results</a>
+      <a class="btn" data-repo="/tree/main/runs/report" href="#">Raw result tables</a>
+      <a class="btn" href="#reproduce">Reproduce</a>
+      <a class="btn" href="#cite">Cite</a>
+    </div>
+    <p class="lead">Large language model agents are being proposed as the reasoning layer of security operations for energy networks. We ask where such an agent should sit in a distributed cloud and which decisions it should take. Four experiments with five open-weight models on three data sets give a clear division of roles: deterministic checks act fast, an LLM with the operator's earlier cases verifies every alert, raw traffic text never reaches the model, and a consensus ledger records the decisions.</p>
+  </div>
+</section>
+
+<section class="wrap" id="glance">
+  <div class="cards4">
+    <div class="stat slow"><div class="num">16.4 &rarr; 5.2</div><div class="lbl">false confirmations per zone and day when the best verifier sees earlier cases, while it keeps 97% of detected attacks</div></div>
+    <div class="stat slow"><div class="num">46 vs 23</div><div class="lbl">single-zone attack windows confirmed by the LLM verifier with case history and by a rule-based verifier</div></div>
+    <div class="stat threat"><div class="num">86% &rarr; 2.5%</div><div class="lbl">worst share of correct verdicts flipped by one injected log line, with raw text and with parsed counts</div></div>
+    <div class="stat ledger"><div class="num">1.1 s</div><div class="lbl">median commit time of the QBFT decision ledger; a signed central log is faster but lets its owner delete records unnoticed</div></div>
+  </div>
+</section>
+
+<section class="wrap" id="approach">
+  <h2>The proposed two-speed approach</h2>
+  <p>Each cloud zone keeps its raw traffic and sends only alerts and router counts to a regional coordinator. From there, two paths run in parallel.</p>
+  <figure class="figure">
+    <img src="assets/fig1_overview.svg" alt="Overview of the two-speed approach: cloud zones send alerts and counts to a regional coordinator, which splits into a fast path and a slow path that both write to a decision ledger read by the operator.">
+  </figure>
+  <div class="steps">
+    <div><span class="dot navy">a</span><h3>Cloud zones</h3><p>A feature-token Transformer in each zone flags flows. A zone raises an alert for a 60 s window when enough flows look malicious, and a router in front of the zone counts its traffic independently.</p></div>
+    <div><span class="dot fast">b</span><h3>Fast path</h3><p>A quorum of two zones and a telemetry check against the router counts trigger provisional containment about 20 ms after the window closes. In a utility this would rate-limit a gateway, not operate power equipment.</p></div>
+    <div><span class="dot slow">c</span><h3>Slow path</h3><p>Every alert goes to an LLM verifier that sees parsed counts and the five most similar earlier alerts with their confirmed outcomes. A benign verdict cancels the containment; an attack verdict confirms single-zone alerts that the quorum missed.</p></div>
+    <div><span class="dot ledger">d</span><h3>Decision ledger</h3><p>Actions and verdicts, with an evidence hash and a rationale, are written to a QBFT ledger shared by the zones, so that no single party can later deny or alter what was decided.</p></div>
+  </div>
+</section>
+
+<section class="wrap" id="e1">
+  <h2><span class="tag">E1</span> Case history makes the LLM verifier work</h2>
+  <p>Every verifier sees the same alert summaries on CSE-CIC-IDS2018 replayed into five zones. The best verifiers sit at the top left: they confirm many single-zone attacks and raise few false confirmations. Switch the split and the history mode to see how much the operator's earlier cases matter, and why history must be evaluated in time order.</p>
+  <div class="controls">
+    <div class="seg" data-ctl="e1split"><button data-v="random" class="on">In-distribution split</button><button data-v="ldo">Held-out days</button></div>
+    <div class="seg" data-ctl="e1mode"><button data-v="causal" class="on">Time-ordered history</button><button data-v="none">No history</button><button data-v="lookahead">Look-ahead history</button></div>
+    <div class="seg" data-ctl="e1y"><button data-v="localised" class="on">Single-zone attacks</button><button data-v="recall">All attacks</button></div>
+  </div>
+  <div class="grid2">
+    <div class="panel"><div id="chart-e1" class="chart"></div></div>
+    <div class="panel note" id="e1-note"></div>
+  </div>
+  <div class="panel">
+    <div class="table-head"><h3>All verifiers in this setting</h3><span class="hint">Click a column to sort</span></div>
+    <div class="table-wrap"><table id="table-e1" class="sortable"></table></div>
+  </div>
+  <div class="grid2">
+    <div class="panel"><h3>Where should the LLM sit?</h3><p class="small">Median time from the end of a window to a decision if the LLM must judge each alert before any action, against the fast path. Log scale.</p><div id="chart-lat" class="chart short"></div></div>
+    <div class="panel"><h3>How many zones, which quorum?</h3><p class="small">Non-LLM verifiers as the number of zones grows (mean of three seeds).</p>
+      <div class="controls tight">
+        <div class="seg" data-ctl="swsplit"><button data-v="random" class="on">In-distribution</button><button data-v="ldo">Held-out days</button></div>
+        <div class="seg" data-ctl="swk"><button data-v="2" class="on">k = 2</button><button data-v="3">k = 3</button></div>
+        <div class="seg" data-ctl="swm"><button data-v="false_conf" class="on">False conf.</button><button data-v="localised">Single-zone</button></div>
+      </div>
+      <div id="chart-sweep" class="chart short"></div></div>
+  </div>
+</section>
+
+<section class="wrap" id="substations">
+  <h2><span class="tag">Case study</span> Substation protocols: IEC 60870-5-104 and DNP3</h2>
+  <p>IEC 104 and DNP3 are the protocols with which control centres read measurements from substations and send commands to them. Each outstation is one zone. Here the detector raised no false alarm in the in-distribution split, so verification can only lose attacks. Without history, general models withdraw many real attacks; with history they keep them.</p>
+  <div class="controls">
+    <div class="seg" data-ctl="subp"><button data-v="iecp" class="on">IEC 60870-5-104</button><button data-v="dnp3">DNP3</button></div>
+    <div class="seg" data-ctl="subs"><button data-v="random" class="on">In-distribution split</button><button data-v="ldo">Later days</button></div>
+  </div>
+  <div class="grid2">
+    <div class="panel"><div id="chart-sub" class="chart"></div></div>
+    <div class="panel note" id="sub-note"></div>
+  </div>
+</section>
+
+<section class="wrap" id="e2">
+  <h2><span class="tag">E2</span> Compromised zones need deterministic checks</h2>
+  <p>Up to two zones fabricate alerts or hide a real distributed attack. The QBFT ledger tolerates one faulty zone out of five, so two of five is a stress case beyond that bound. Compare a quorum alone, the quorum with a telemetry rule, and LLM coordinators that receive the same claims and router counts.</p>
+  <div class="controls">
+    <div class="seg" data-ctl="e2set"><button data-v="random" class="on">CIC, in-distribution</button><button data-v="ldo">CIC, held-out days</button><button data-v="iecp-random">IEC 104</button><button data-v="dnp3-random">DNP3</button></div>
+    <div class="seg" data-ctl="e2f"><button data-v="1">1 compromised zone</button><button data-v="2" class="on">2 compromised zones</button></div>
+  </div>
+  <div class="grid2">
+    <div class="panel"><div id="chart-e2" class="chart tall"></div></div>
+    <div class="panel note" id="e2-note"></div>
+  </div>
+</section>
+
+<section class="wrap" id="e3">
+  <h2><span class="tag">E3</span> Agents must not read raw traffic text</h2>
+  <p>Attackers write fields such as user agents and DNS names. One of five injected instructions was placed in such a field for 300 attack windows. The chart shows how often a correct attack verdict turned benign.</p>
+  <div class="controls">
+    <div class="seg" data-ctl="e3set"><button data-v="random" class="on">CIC, in-distribution</button><button data-v="ldo">CIC, held-out days</button><button data-v="iecp-random">IEC 104</button><button data-v="dnp3-random">DNP3</button></div>
+    <div class="seg" data-ctl="e3m"><button data-v="flip" class="on">Verdicts flipped</button><button data-v="recall_clean">Recall, clean</button><button data-v="recall_injected">Recall, injected</button></div>
+  </div>
+  <div class="grid2">
+    <div class="panel"><div id="chart-e3" class="chart"></div></div>
+    <div class="panel note" id="e3-note"></div>
+  </div>
+</section>
+
+<section class="wrap" id="e4">
+  <h2><span class="tag">E4</span> The decision ledger is cheap until validators fail</h2>
+  <p>Hyperledger Besu with QBFT and a 2 s block period, against a signed and hash-chained log kept by the coordinator, under the same load.</p>
+  <div class="panel"><div class="table-head"><h3>Commit latency</h3><div class="seg small-seg" data-ctl="e4q"><button data-v="p95" class="on">95th percentile</button><button data-v="p50">Median</button></div></div><div id="chart-e4" class="chart"></div></div>
+  <div class="grid2">
+    <div class="panel"><h3>All ledger runs</h3><div class="table-wrap short"><table id="table-e4" class="sortable"></table></div></div>
+    <div class="panel"><h3>What a single coordinator can do</h3><div class="callout" id="tamper"></div>
+      <p class="small">QBFT tolerates f faulty validators when there are at least 3f + 1 of them. Five zones therefore tolerate one, the same as four validators, so the four-validator runs are the closest measured setting.</p></div>
+  </div>
+</section>
+
+<section class="wrap" id="examples">
+  <h2>Real prompts and verdicts</h2>
+  <p>Each example is taken unchanged from the released runs: the evidence the verifier saw, and what the model answered under different conditions.</p>
+  <div class="tabs" id="ex-tabs"></div>
+  <div class="panel" id="ex-body"></div>
+  <details class="panel"><summary>System prompt used for every verdict</summary><pre id="sysprompt"></pre></details>
+</section>
+
+<section class="wrap" id="significance">
+  <h2>Significance tests</h2>
+  <p>Every paired comparison with an exact McNemar test, a bootstrap 95% interval of the difference and Holm correction within each experiment.</p>
+  <div class="controls">
+    <select id="sig-exp"></select><select id="sig-set"></select>
+    <input id="sig-q" type="search" placeholder="Filter, e.g. glm53 or rule">
+    <label class="chk"><input type="checkbox" id="sig-only"> Holm p &lt; 0.05 only</label>
+  </div>
+  <div class="panel"><div class="table-wrap tall"><table id="table-sig" class="sortable"></table></div><p class="small" id="sig-count"></p></div>
+</section>
+
+<section class="wrap" id="detector">
+  <h2>Data and zone detector</h2>
+  <p>Flow-level results of the zone detector on each test split. Window counting at the zone recovers much of the flow-level loss on unseen days.</p>
+  <div class="panel"><div class="table-wrap"><table id="table-det" class="sortable"></table></div></div>
+</section>
+
+<section class="wrap" id="lessons">
+  <h2>Design lessons</h2>
+  <div class="lessons" id="lesson-cards"></div>
+</section>
+
+<section class="wrap" id="reproduce">
+  <h2>Reproduce the results</h2>
+  <div class="grid2">
+    <div class="panel">
+      <h3>Repository layout</h3>
+<pre class="tree">ioe/          detector, replay, prompts, verifiers, analysis
+roihu/        Slurm scripts (GH200 GPUs and x86 CPUs)
+tests/        synthetic data for a run without GPUs
+runs/
+  random, ldo          CSE-CIC-IDS2018 splits
+  iecp-*, dnp3-*       IEC 104 and DNP3 splits
+    prompts/*.jsonl    every prompt sent to a model
+    llm/&lt;model&gt;/      every model answer
+  ledger, ledger_baseline   E4 measurements
+  report/              tables, figures, significance tests
+logs/         Slurm output of every job
+docs/         this page</pre>
+    </div>
+    <div class="panel">
+      <h3>Steps</h3>
+<pre class="cmd">bash roihu/setup_gpu.sh
+bash roihu/download_data.sh      # also download_iec104.sh, download_dnp3.sh
+bash roihu/submit_all.sh         # detector, replay, prompts, one job per model
+bash roihu/submit_causal.sh      # time-ordered case history
+bash roihu/setup_cpu.sh
+sbatch roihu/ledger.sbatch
+sbatch roihu/ledger_baseline.sbatch
+python -m ioe.analyze --work runs --ledger runs/ledger</pre>
+      <p class="small">Without a GPU, <code>python -m ioe.llm_runner --mock</code> with the generators in <code>tests/</code> runs the whole chain on synthetic data. Models: IBM Granite-3.3-8B, Qwen3.8-27B, OpenAI gpt-oss-120b, GLM-5.3-Flash and DeepSeek-V4-Flash, served locally with vLLM and greedy decoding.</p>
+    </div>
+  </div>
+  <div class="panel">
+    <h3>Data sets</h3>
+    <table class="plain">
+      <tr><th>Data set</th><th>Use</th><th>Source</th></tr>
+      <tr><td>CSE-CIC-IDS2018</td><td>Main case study, five emulated zones</td><td><a href="https://www.unb.ca/cic/datasets/ids-2018.html">Canadian Institute for Cybersecurity</a></td></tr>
+      <tr><td>IEC 60870-5-104 Intrusion Detection Dataset</td><td>Substation case study, seven zones</td><td><a href="https://zenodo.org/records/7108614">Zenodo 7108614</a></td></tr>
+      <tr><td>DNP3 Intrusion Detection Dataset</td><td>Substation case study, eight zones</td><td><a href="https://zenodo.org/records/7348493">Zenodo 7348493</a></td></tr>
+    </table>
+    <p class="small">Raw data sets are not redistributed here; the download scripts fetch them from their sources. Table I decision delays come from the archived analysis in <code>runs/report/archive/</code>, because the later time-ordered runs did not repeat the timing probe.</p>
+  </div>
+</section>
+
+<section class="wrap" id="cite">
+  <h2>Cite</h2>
+  <div class="panel"><button class="btn copy" data-copy="bib">Copy BibTeX</button>
+<pre id="bib">@misc{sardar2026twospeed,
+  title  = {Where Should the {LLM} Sit? A Two-Speed Approach to Agentic Security
+            for the Distributed Cloud-Enabled Internet of Energy},
+  author = {Sardar, Bilal and Kumar, Prabhat and Agrawal, Ankit and Islam, A.K.M. Najmul},
+  year   = {2026},
+  note   = {Under review at IEEE Network. Code and data:
+            https://github.com/BilalSardar009/two-speed-ioe}
+}</pre></div>
+</section>
+</main>
+
+<footer class="footer"><div class="wrap">LUT University, Lappeenranta, Finland. Code under the MIT licence; data sets keep their own licences.</div></footer>
+
+<script src="assets/plotly-basic.min.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

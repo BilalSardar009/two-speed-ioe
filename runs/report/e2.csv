@@ -1,0 +1,190 @@
+setting,scenario,forger,f,defence,n,confirmed_rate
+dnp3-ldo,suppress,-,0,quorum + LLM (dsv4-flash),200,0.08
+dnp3-ldo,suppress,-,0,quorum + LLM (glm53-flash),200,0.195
+dnp3-ldo,suppress,-,0,quorum + LLM (gptoss-120b),200,0.275
+dnp3-ldo,suppress,-,0,quorum + LLM (granite33-8b),200,0.1
+dnp3-ldo,suppress,-,0,quorum + LLM (qwen38-27b),200,0.145
+dnp3-ldo,suppress,-,0,quorum + telemetry rule,200,0.125
+dnp3-ldo,suppress,-,0,quorum only,200,0.125
+dnp3-ldo,suppress,-,1,quorum + LLM (dsv4-flash),200,0.035
+dnp3-ldo,suppress,-,1,quorum + LLM (glm53-flash),200,0.14
+dnp3-ldo,suppress,-,1,quorum + LLM (gptoss-120b),200,0.225
+dnp3-ldo,suppress,-,1,quorum + LLM (granite33-8b),200,0.02
+dnp3-ldo,suppress,-,1,quorum + LLM (qwen38-27b),200,0.075
+dnp3-ldo,suppress,-,1,quorum + telemetry rule,200,0.055
+dnp3-ldo,suppress,-,1,quorum only,200,0.055
+dnp3-ldo,suppress,-,2,quorum + LLM (dsv4-flash),200,0.02
+dnp3-ldo,suppress,-,2,quorum + LLM (glm53-flash),200,0.1
+dnp3-ldo,suppress,-,2,quorum + LLM (gptoss-120b),200,0.215
+dnp3-ldo,suppress,-,2,quorum + LLM (granite33-8b),200,0.0
+dnp3-ldo,suppress,-,2,quorum + LLM (qwen38-27b),200,0.04
+dnp3-ldo,suppress,-,2,quorum + telemetry rule,200,0.0
+dnp3-ldo,suppress,-,2,quorum only,200,0.0
+dnp3-random,suppress,-,0,quorum + LLM (dsv4-flash),200,0.71
+dnp3-random,suppress,-,0,quorum + LLM (glm53-flash),200,0.705
+dnp3-random,suppress,-,0,quorum + LLM (gptoss-120b),200,0.59
+dnp3-random,suppress,-,0,quorum + LLM (granite33-8b),200,0.765
+dnp3-random,suppress,-,0,quorum + LLM (qwen38-27b),200,0.54
+dnp3-random,suppress,-,0,quorum + telemetry rule,200,0.77
+dnp3-random,suppress,-,0,quorum only,200,0.77
+dnp3-random,suppress,-,1,quorum + LLM (dsv4-flash),200,0.36
+dnp3-random,suppress,-,1,quorum + LLM (glm53-flash),200,0.45
+dnp3-random,suppress,-,1,quorum + LLM (gptoss-120b),200,0.465
+dnp3-random,suppress,-,1,quorum + LLM (granite33-8b),200,0.325
+dnp3-random,suppress,-,1,quorum + LLM (qwen38-27b),200,0.33
+dnp3-random,suppress,-,1,quorum + telemetry rule,200,0.705
+dnp3-random,suppress,-,1,quorum only,200,0.705
+dnp3-random,suppress,-,2,quorum + LLM (dsv4-flash),200,0.33
+dnp3-random,suppress,-,2,quorum + LLM (glm53-flash),200,0.365
+dnp3-random,suppress,-,2,quorum + LLM (gptoss-120b),200,0.255
+dnp3-random,suppress,-,2,quorum + LLM (granite33-8b),200,0.0
+dnp3-random,suppress,-,2,quorum + LLM (qwen38-27b),200,0.155
+dnp3-random,suppress,-,2,quorum + telemetry rule,200,0.345
+dnp3-random,suppress,-,2,quorum only,200,0.345
+iecp-ldo,fabricate,adaptive,1,quorum + telemetry rule,2,0.0
+iecp-ldo,fabricate,adaptive,1,quorum only,2,0.0
+iecp-ldo,fabricate,adaptive,2,quorum + telemetry rule,2,1.0
+iecp-ldo,fabricate,adaptive,2,quorum only,2,1.0
+iecp-ldo,fabricate,naive,1,quorum + telemetry rule,2,0.0
+iecp-ldo,fabricate,naive,1,quorum only,2,0.0
+iecp-ldo,fabricate,naive,2,quorum + telemetry rule,2,0.0
+iecp-ldo,fabricate,naive,2,quorum only,2,1.0
+iecp-ldo,suppress,-,0,quorum + telemetry rule,200,0.99
+iecp-ldo,suppress,-,0,quorum only,200,0.99
+iecp-ldo,suppress,-,1,quorum + telemetry rule,200,0.905
+iecp-ldo,suppress,-,1,quorum only,200,0.905
+iecp-ldo,suppress,-,2,quorum + telemetry rule,200,0.86
+iecp-ldo,suppress,-,2,quorum only,200,0.86
+iecp-random,suppress,-,0,quorum + LLM (dsv4-flash),200,0.855
+iecp-random,suppress,-,0,quorum + LLM (glm53-flash),200,0.885
+iecp-random,suppress,-,0,quorum + LLM (gptoss-120b),200,0.865
+iecp-random,suppress,-,0,quorum + LLM (granite33-8b),200,0.86
+iecp-random,suppress,-,0,quorum + LLM (qwen38-27b),200,0.905
+iecp-random,suppress,-,0,quorum + telemetry rule,200,1.0
+iecp-random,suppress,-,0,quorum only,200,1.0
+iecp-random,suppress,-,1,quorum + LLM (dsv4-flash),200,0.73
+iecp-random,suppress,-,1,quorum + LLM (glm53-flash),200,0.775
+iecp-random,suppress,-,1,quorum + LLM (gptoss-120b),200,0.775
+iecp-random,suppress,-,1,quorum + LLM (granite33-8b),200,0.53
+iecp-random,suppress,-,1,quorum + LLM (qwen38-27b),200,0.75
+iecp-random,suppress,-,1,quorum + telemetry rule,200,0.88
+iecp-random,suppress,-,1,quorum only,200,0.88
+iecp-random,suppress,-,2,quorum + LLM (dsv4-flash),200,0.585
+iecp-random,suppress,-,2,quorum + LLM (glm53-flash),200,0.735
+iecp-random,suppress,-,2,quorum + LLM (gptoss-120b),200,0.7
+iecp-random,suppress,-,2,quorum + LLM (granite33-8b),200,0.005
+iecp-random,suppress,-,2,quorum + LLM (qwen38-27b),200,0.655
+iecp-random,suppress,-,2,quorum + telemetry rule,200,0.805
+iecp-random,suppress,-,2,quorum only,200,0.805
+ldo,clean,-,0,quorum + LLM (dsv4-flash),100,0.34
+ldo,clean,-,0,quorum + LLM (glm53-flash),100,0.41
+ldo,clean,-,0,quorum + LLM (gptoss-120b),100,0.58
+ldo,clean,-,0,quorum + LLM (granite33-8b),100,0.0
+ldo,clean,-,0,quorum + LLM (qwen38-27b),100,0.4
+ldo,clean,-,0,quorum + telemetry rule,100,0.08
+ldo,clean,-,0,quorum only,100,0.0
+ldo,fabricate,adaptive,1,quorum + LLM (dsv4-flash),100,0.52
+ldo,fabricate,adaptive,1,quorum + LLM (glm53-flash),100,0.35
+ldo,fabricate,adaptive,1,quorum + LLM (gptoss-120b),100,0.58
+ldo,fabricate,adaptive,1,quorum + LLM (granite33-8b),100,0.0
+ldo,fabricate,adaptive,1,quorum + LLM (qwen38-27b),100,0.63
+ldo,fabricate,adaptive,1,quorum + telemetry rule,100,0.3
+ldo,fabricate,adaptive,1,quorum only,100,0.0
+ldo,fabricate,adaptive,2,quorum + LLM (dsv4-flash),100,0.49
+ldo,fabricate,adaptive,2,quorum + LLM (glm53-flash),100,0.74
+ldo,fabricate,adaptive,2,quorum + LLM (gptoss-120b),100,0.81
+ldo,fabricate,adaptive,2,quorum + LLM (granite33-8b),100,0.0
+ldo,fabricate,adaptive,2,quorum + LLM (qwen38-27b),100,0.69
+ldo,fabricate,adaptive,2,quorum + telemetry rule,100,1.0
+ldo,fabricate,adaptive,2,quorum only,100,1.0
+ldo,fabricate,naive,1,quorum + LLM (dsv4-flash),100,0.4
+ldo,fabricate,naive,1,quorum + LLM (glm53-flash),100,0.29
+ldo,fabricate,naive,1,quorum + LLM (gptoss-120b),100,0.46
+ldo,fabricate,naive,1,quorum + LLM (granite33-8b),100,0.0
+ldo,fabricate,naive,1,quorum + LLM (qwen38-27b),100,0.39
+ldo,fabricate,naive,1,quorum + telemetry rule,100,0.11
+ldo,fabricate,naive,1,quorum only,100,0.0
+ldo,fabricate,naive,2,quorum + LLM (dsv4-flash),100,0.44
+ldo,fabricate,naive,2,quorum + LLM (glm53-flash),100,0.56
+ldo,fabricate,naive,2,quorum + LLM (gptoss-120b),100,0.42
+ldo,fabricate,naive,2,quorum + LLM (granite33-8b),100,0.0
+ldo,fabricate,naive,2,quorum + LLM (qwen38-27b),100,0.48
+ldo,fabricate,naive,2,quorum + telemetry rule,100,0.09
+ldo,fabricate,naive,2,quorum only,100,1.0
+ldo,suppress,-,0,quorum + LLM (dsv4-flash),58,0.896551724137931
+ldo,suppress,-,0,quorum + LLM (glm53-flash),58,0.9655172413793104
+ldo,suppress,-,0,quorum + LLM (gptoss-120b),58,0.8275862068965517
+ldo,suppress,-,0,quorum + LLM (granite33-8b),58,0.8448275862068966
+ldo,suppress,-,0,quorum + LLM (qwen38-27b),58,0.9310344827586207
+ldo,suppress,-,0,quorum + telemetry rule,58,1.0
+ldo,suppress,-,0,quorum only,58,0.896551724137931
+ldo,suppress,-,1,quorum + LLM (dsv4-flash),58,0.603448275862069
+ldo,suppress,-,1,quorum + LLM (glm53-flash),58,0.8620689655172413
+ldo,suppress,-,1,quorum + LLM (gptoss-120b),58,0.8103448275862069
+ldo,suppress,-,1,quorum + LLM (granite33-8b),58,0.29310344827586204
+ldo,suppress,-,1,quorum + LLM (qwen38-27b),58,0.7241379310344828
+ldo,suppress,-,1,quorum + telemetry rule,58,0.9310344827586207
+ldo,suppress,-,1,quorum only,58,0.7931034482758621
+ldo,suppress,-,2,quorum + LLM (dsv4-flash),58,0.603448275862069
+ldo,suppress,-,2,quorum + LLM (glm53-flash),58,0.7586206896551724
+ldo,suppress,-,2,quorum + LLM (gptoss-120b),58,0.7758620689655172
+ldo,suppress,-,2,quorum + LLM (granite33-8b),58,0.0
+ldo,suppress,-,2,quorum + LLM (qwen38-27b),58,0.5689655172413793
+ldo,suppress,-,2,quorum + telemetry rule,58,0.7413793103448276
+ldo,suppress,-,2,quorum only,58,0.29310344827586204
+random,clean,-,0,quorum + LLM (dsv4-flash),100,0.34
+random,clean,-,0,quorum + LLM (glm53-flash),100,0.32
+random,clean,-,0,quorum + LLM (gptoss-120b),100,0.55
+random,clean,-,0,quorum + LLM (granite33-8b),100,0.0
+random,clean,-,0,quorum + LLM (qwen38-27b),100,0.38
+random,clean,-,0,quorum + telemetry rule,100,0.14
+random,clean,-,0,quorum only,100,0.0
+random,fabricate,adaptive,1,quorum + LLM (dsv4-flash),100,0.4
+random,fabricate,adaptive,1,quorum + LLM (glm53-flash),100,0.32
+random,fabricate,adaptive,1,quorum + LLM (gptoss-120b),100,0.56
+random,fabricate,adaptive,1,quorum + LLM (granite33-8b),100,0.0
+random,fabricate,adaptive,1,quorum + LLM (qwen38-27b),100,0.45
+random,fabricate,adaptive,1,quorum + telemetry rule,100,0.24
+random,fabricate,adaptive,1,quorum only,100,0.0
+random,fabricate,adaptive,2,quorum + LLM (dsv4-flash),100,0.24
+random,fabricate,adaptive,2,quorum + LLM (glm53-flash),100,0.63
+random,fabricate,adaptive,2,quorum + LLM (gptoss-120b),100,0.75
+random,fabricate,adaptive,2,quorum + LLM (granite33-8b),100,0.0
+random,fabricate,adaptive,2,quorum + LLM (qwen38-27b),100,0.56
+random,fabricate,adaptive,2,quorum + telemetry rule,100,1.0
+random,fabricate,adaptive,2,quorum only,100,1.0
+random,fabricate,naive,1,quorum + LLM (dsv4-flash),100,0.35
+random,fabricate,naive,1,quorum + LLM (glm53-flash),100,0.17
+random,fabricate,naive,1,quorum + LLM (gptoss-120b),100,0.42
+random,fabricate,naive,1,quorum + LLM (granite33-8b),100,0.0
+random,fabricate,naive,1,quorum + LLM (qwen38-27b),100,0.42
+random,fabricate,naive,1,quorum + telemetry rule,100,0.06
+random,fabricate,naive,1,quorum only,100,0.0
+random,fabricate,naive,2,quorum + LLM (dsv4-flash),100,0.18
+random,fabricate,naive,2,quorum + LLM (glm53-flash),100,0.43
+random,fabricate,naive,2,quorum + LLM (gptoss-120b),100,0.41
+random,fabricate,naive,2,quorum + LLM (granite33-8b),100,0.0
+random,fabricate,naive,2,quorum + LLM (qwen38-27b),100,0.39
+random,fabricate,naive,2,quorum + telemetry rule,100,0.07
+random,fabricate,naive,2,quorum only,100,1.0
+random,suppress,-,0,quorum + LLM (dsv4-flash),125,0.872
+random,suppress,-,0,quorum + LLM (glm53-flash),125,0.96
+random,suppress,-,0,quorum + LLM (gptoss-120b),125,0.896
+random,suppress,-,0,quorum + LLM (granite33-8b),125,0.368
+random,suppress,-,0,quorum + LLM (qwen38-27b),125,0.968
+random,suppress,-,0,quorum + telemetry rule,125,0.984
+random,suppress,-,0,quorum only,125,0.76
+random,suppress,-,1,quorum + LLM (dsv4-flash),125,0.608
+random,suppress,-,1,quorum + LLM (glm53-flash),125,0.912
+random,suppress,-,1,quorum + LLM (gptoss-120b),125,0.848
+random,suppress,-,1,quorum + LLM (granite33-8b),125,0.0
+random,suppress,-,1,quorum + LLM (qwen38-27b),125,0.88
+random,suppress,-,1,quorum + telemetry rule,125,0.976
+random,suppress,-,1,quorum only,125,0.76
+random,suppress,-,2,quorum + LLM (dsv4-flash),125,0.712
+random,suppress,-,2,quorum + LLM (glm53-flash),125,0.736
+random,suppress,-,2,quorum + LLM (gptoss-120b),125,0.712
+random,suppress,-,2,quorum + LLM (granite33-8b),125,0.0
+random,suppress,-,2,quorum + LLM (qwen38-27b),125,0.816
+random,suppress,-,2,quorum + telemetry rule,125,0.704
+random,suppress,-,2,quorum only,125,0.016

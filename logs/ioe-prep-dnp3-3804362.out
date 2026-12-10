@@ -1,0 +1,130 @@
+NVIDIA GH200 120GB, 97871 MiB
+attack window = at least 1 attack flow(s)
+[15:41:43] DNP3 CSV -> parquet ...
+[15:41:43] convert 20200514_DNP3_Disable_Unsolicited_Messages_Attack ...
+  3,840 flows, zones 8, labels {'DISABLE_UNSOLICITED': 2880, 'NORMAL': 960}
+[15:41:44] convert 20200514_DNP3_Disable_Unsolicited_Messages_Attack done in 1.1s
+[15:41:44] convert 20200515_DNP3_Cold_Restart_Attack ...
+  3,840 flows, zones 8, labels {'COLD_RESTART': 2880, 'NORMAL': 960}
+[15:41:45] convert 20200515_DNP3_Cold_Restart_Attack done in 1.1s
+[15:41:45] convert 20200515_DNP3_Warm_Restart_Attack ...
+  3,840 flows, zones 8, labels {'WARM_RESTART': 2880, 'NORMAL': 960}
+[15:41:46] convert 20200515_DNP3_Warm_Restart_Attack done in 1.2s
+[15:41:46] convert 20200516_DNP3_Enumerate ...
+  3,399 flows, zones 3, labels {'NORMAL': 1714, 'DNP3_ENUMERATE': 1685}
+[15:41:47] convert 20200516_DNP3_Enumerate done in 0.5s
+[15:41:47] convert 20200516_DNP3_Ιnfo ...
+  3,344 flows, zones 3, labels {'NORMAL': 1673, 'DNP3_INFO': 1671}
+[15:41:47] convert 20200516_DNP3_Ιnfo done in 0.5s
+[15:41:47] convert 20200518_DNP3_Initialize_Data_Attack ...
+  720 flows, zones 3, labels {'INIT_DATA': 360, 'NORMAL': 360}
+[15:41:48] convert 20200518_DNP3_Initialize_Data_Attack done in 0.4s
+[15:41:48] convert 20200518_DNP3_MITM_DoS ...
+  20200518_MITM_DOS_UOWM_DNP3_Dataset_Slave_03.pcap_FlowLABELED.csv: duplicate Label columns, values [{'No Label': 172}, {'ARP_POISONING': 119, 'NORMAL': 53}]
+  361 flows, zones 2, labels {'ARP_POISONING': 239, 'NORMAL': 122}
+[15:41:48] convert 20200518_DNP3_MITM_DoS done in 0.4s
+[15:41:48] convert 20200518_DNP3_Replay_Attack ...
+  338 flows, zones 3, labels {'REPLAY': 338}
+[15:41:48] convert 20200518_DNP3_Replay_Attack done in 0.4s
+[15:41:48] convert 20200519_DNP3_Stop_Application_Attack ...
+  720 flows, zones 3, labels {'STOP_APP': 360, 'NORMAL': 360}
+[15:41:49] convert 20200519_DNP3_Stop_Application_Attack done in 0.4s
+[15:41:49] DNP3 CSV -> parquet done in 6.1s
+20,402 flows, 78 features; families {'dnp3_command': 9698, 'benign': 7109, 'dnp3_recon': 3356, 'mitm': 239}
+zones: ['Slave_01', 'Slave_02', 'Slave_03', 'Slave_04', 'Slave_05', 'Slave_06', 'Slave_07', 'Slave_08'] | captures: ['2020-05-14_DNP3_Disable_Unsolicited_Messages_Attack', '2020-05-15_DNP3_Cold_Restart_Attack', '2020-05-15_DNP3_Warm_Restart_Attack', '2020-05-16_DNP3_Enumerate', '2020-05-16_DNP3_Ιnfo', '2020-05-18_DNP3_Initialize_Data_Attack', '2020-05-18_DNP3_MITM_DoS', '2020-05-18_DNP3_Replay_Attack', '2020-05-19_DNP3_Stop_Application_Attack']
+[15:41:49] [dnp3-ldo] split + detector ...
+  epoch 0: val acc 0.6618 (1s)
+  epoch 1: val acc 0.8389 (0s)
+  epoch 2: val acc 0.8389 (0s)
+  epoch 3: val acc 0.8395 (0s)
+  epoch 4: val acc 0.8605 (0s)
+  epoch 5: val acc 0.9980 (0s)
+  ep 6 step 200/600 loss 0.0011
+  epoch 6: val acc 1.0000 (0s)
+  epoch 7: val acc 1.0000 (0s)
+  epoch 8: val acc 1.0000 (0s)
+  epoch 9: val acc 1.0000 (0s)
+  epoch 10: val acc 1.0000 (0s)
+  epoch 11: val acc 1.0000 (0s)
+  epoch 12: val acc 1.0000 (0s)
+  ep 13 step 400/600 loss 0.0001
+  epoch 13: val acc 1.0000 (0s)
+  epoch 14: val acc 1.0000 (0s)
+  epoch 15: val acc 1.0000 (0s)
+  epoch 16: val acc 1.0000 (0s)
+  epoch 17: val acc 1.0000 (0s)
+  epoch 18: val acc 1.0000 (0s)
+  ep 19 step 600/600 loss 0.0001
+  epoch 19: val acc 1.0000 (0s)
+[15:42:01] [dnp3-ldo] split + detector done in 11.9s
+[15:42:01] [dnp3-ldo] predict val+test flows ...
+[15:42:01] [dnp3-ldo] predict val+test flows done in 0.1s
+DETECTOR dnp3-ldo {"test_accuracy": 0.39504441327723233, "benign_flow_fpr": 0.0023752969121140144, "per_class_attack_detected": {"mitm": 0.5899581589958159, "dnp3_command": 0.004725897920604915}, "per_class_recall": {"benign": 0.997624703087886, "mitm": 0.0, "dnp3_command": 0.004725897920604915}}
+[15:42:01] [dnp3-ldo] calibrate on validation replay ...
+calibration {'gamma': 0.5, 'm': 1, 'fpr': 0.0, 'recall': 1.0} rule {'gamma': 0.5, 'm': 1, 'fpr': 0.0, 'recall': 1.0}
+[15:42:01] [dnp3-ldo] calibrate on validation replay done in 0.0s
+[15:42:01] [dnp3-ldo] memory of past alerts (validation replay) ...
+  memory: 705 alerts, truth {'dnp3_command': 480, 'dnp3_recon': 225}
+[15:42:02] [dnp3-ldo] memory of past alerts (validation replay) done in 1.1s
+[15:42:02] [dnp3-ldo] test replay Z=8 seed=0 ...
+  flow share per zone: [0.36, 0.363, 0.277, 0.0, 0.0, 0.0, 0.0, 0.0]
+  windows 1358, alerts 147, truth of alerts {'mitm': 142, 'dnp3_command': 5}
+[15:42:03] [dnp3-ldo] test replay Z=8 seed=0 done in 0.8s
+[15:42:03] [dnp3-ldo] E1 prompts ...
+  294 E1 prompts
+[15:42:03] [dnp3-ldo] E1 prompts done in 0.1s
+[15:42:03] [dnp3-ldo] E2 prompts ...
+  600 E2 prompts ({'suppress': 600})
+[15:42:04] [dnp3-ldo] E2 prompts done in 1.0s
+[15:42:04] [dnp3-ldo] E3 prompts ...
+  882 E3 prompts
+[15:42:04] [dnp3-ldo] E3 prompts done in 0.1s
+dnp3-ldo: 147 prompts; earlier cases available: full 5 for 100%, none for 0%
+[15:42:04] [dnp3-random] split + detector ...
+  epoch 0: val acc 0.6711 (0s)
+  epoch 1: val acc 0.7856 (0s)
+  epoch 2: val acc 0.7860 (0s)
+  epoch 3: val acc 0.8631 (0s)
+  epoch 4: val acc 0.7860 (0s)
+  epoch 5: val acc 0.9604 (0s)
+  epoch 6: val acc 0.9626 (0s)
+  ep 7 step 200/560 loss 0.0666
+  epoch 7: val acc 0.9626 (0s)
+  epoch 8: val acc 0.9613 (0s)
+  epoch 9: val acc 0.9661 (0s)
+  epoch 10: val acc 0.9630 (0s)
+  epoch 11: val acc 0.9643 (0s)
+  epoch 12: val acc 0.9626 (0s)
+  epoch 13: val acc 0.9657 (0s)
+  ep 14 step 400/560 loss 0.0598
+  epoch 14: val acc 0.9630 (0s)
+  epoch 15: val acc 0.9648 (0s)
+  epoch 16: val acc 0.9657 (0s)
+  epoch 17: val acc 0.9661 (0s)
+  epoch 18: val acc 0.9652 (0s)
+  epoch 19: val acc 0.9652 (0s)
+[15:42:12] [dnp3-random] split + detector done in 7.5s
+[15:42:12] [dnp3-random] predict val+test flows ...
+[15:42:12] [dnp3-random] predict val+test flows done in 0.1s
+DETECTOR dnp3-random {"test_accuracy": 0.9683528532270123, "benign_flow_fpr": 0.01739788199697428, "per_class_attack_detected": {"mitm": 1.0, "dnp3_command": 0.9510818438381938, "dnp3_recon": 1.0}, "per_class_recall": {"benign": 0.9826021180030258, "mitm": 1.0, "dnp3_command": 0.9510818438381938, "dnp3_recon": 1.0}}
+[15:42:12] [dnp3-random] calibrate on validation replay ...
+calibration {'gamma': 0.99, 'm': 1, 'fpr': 0.0, 'recall': 0.8473520249221184} rule {'gamma': 0.99, 'm': 1, 'fpr': 0.0, 'recall': 0.8473520249221184}
+[15:42:12] [dnp3-random] calibrate on validation replay done in 0.0s
+[15:42:12] [dnp3-random] memory of past alerts (validation replay) ...
+  memory: 544 alerts, truth {'dnp3_command': 420, 'dnp3_recon': 90, 'mitm': 34}
+[15:42:13] [dnp3-random] memory of past alerts (validation replay) done in 0.9s
+[15:42:13] [dnp3-random] test replay Z=8 seed=0 ...
+  flow share per zone: [0.204, 0.202, 0.196, 0.08, 0.08, 0.08, 0.08, 0.08]
+  windows 1134, alerts 964, truth of alerts {'dnp3_command': 693, 'dnp3_recon': 225, 'mitm': 46}
+[15:42:14] [dnp3-random] test replay Z=8 seed=0 done in 1.5s
+[15:42:14] [dnp3-random] E1 prompts ...
+  1928 E1 prompts
+[15:42:15] [dnp3-random] E1 prompts done in 0.6s
+[15:42:15] [dnp3-random] E2 prompts ...
+  600 E2 prompts ({'suppress': 600})
+[15:42:16] [dnp3-random] E2 prompts done in 0.9s
+[15:42:16] [dnp3-random] E3 prompts ...
+  1800 E3 prompts
+[15:42:16] [dnp3-random] E3 prompts done in 0.2s
+dnp3-random: 964 prompts; earlier cases available: full 5 for 100%, none for 0%
+PREP DONE in 0.6 min

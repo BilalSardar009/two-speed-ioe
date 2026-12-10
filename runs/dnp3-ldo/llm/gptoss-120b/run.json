@@ -1,0 +1,49 @@
+{
+  "model": "gptoss-120b",
+  "path": "/scratch/project_2022302/spd/hf/models--openai--gpt-oss-120b/snapshots/b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+  "load_secs": 104.19537329673767,
+  "throughput": {
+    "e1c.jsonl@dnp3-ldo": {
+      "prompts": 204,
+      "secs": 13.517358779907227,
+      "gen_tokens": 27928
+    },
+    "e1.jsonl@dnp3-ldo": {
+      "prompts": 204,
+      "secs": 6.6479456424713135,
+      "gen_tokens": 25226
+    },
+    "e2.jsonl@dnp3-ldo": {
+      "prompts": 600,
+      "secs": 16.659968376159668,
+      "gen_tokens": 104759
+    },
+    "e3.jsonl@dnp3-ldo": {
+      "prompts": 1221,
+      "secs": 33.77156662940979,
+      "gen_tokens": 147395
+    },
+    "e1c.jsonl@dnp3-random": {
+      "prompts": 993,
+      "secs": 81.93009996414185,
+      "gen_tokens": 96775
+    },
+    "e1.jsonl@dnp3-random": {
+      "prompts": 993,
+      "secs": 18.070972681045532,
+      "gen_tokens": 108857
+    },
+    "e2.jsonl@dnp3-random": {
+      "prompts": 600,
+      "secs": 22.33293390274048,
+      "gen_tokens": 136001
+    },
+    "e3.jsonl@dnp3-random": {
+      "prompts": 1800,
+      "secs": 58.43150472640991,
+      "gen_tokens": 209037
+    }
+  },
+  "role": "regional model (120B MoE, 1 GPU)",
+  "gpus": 1
+}

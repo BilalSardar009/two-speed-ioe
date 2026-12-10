@@ -1,0 +1,17 @@
+{
+  "validators": 4,
+  "faulty": 0,
+  "besu_version": "besu/v26.11.3/linux-x86_64/openjdk-java-25",
+  "block_period_cfg": 2,
+  "rate_tx_s": 5,
+  "payload_bytes": 160,
+  "sent": 301,
+  "send_errors": 0,
+  "committed": 301,
+  "throughput_tx_s": 5.016077952073445,
+  "lat_p50_s": 1.0898404121398926,
+  "lat_p95_s": 1.9122934341430664,
+  "lat_max_s": 2.1342058181762695,
+  "block_period_s": 2.0,
+  "tx_per_block_mean": 9.709677419354838
+}

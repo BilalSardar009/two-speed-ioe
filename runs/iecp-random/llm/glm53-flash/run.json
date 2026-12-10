@@ -1,0 +1,29 @@
+{
+  "model": "glm53-flash",
+  "path": "/scratch/project_2022302/spd/hf/models--zai-org--GLM-5.3-Flash/snapshots/46a050bec13002ad29ee795c16e61cf4fa3c4a9c",
+  "load_secs": 456.7568199634552,
+  "throughput": {
+    "e1c.jsonl@iecp-random": {
+      "prompts": 2709,
+      "secs": 1664.4798033237457,
+      "gen_tokens": 1952910
+    },
+    "e1.jsonl@iecp-random": {
+      "prompts": 2709,
+      "secs": 3079.14582324028,
+      "gen_tokens": 3982730
+    },
+    "e2.jsonl@iecp-random": {
+      "prompts": 600,
+      "secs": 1004.8610429763794,
+      "gen_tokens": 1293797
+    },
+    "e3.jsonl@iecp-random": {
+      "prompts": 1800,
+      "secs": 2023.1931948661804,
+      "gen_tokens": 2517348
+    }
+  },
+  "role": "central-cloud model (large MoE, 4 GPUs)",
+  "gpus": 4
+}

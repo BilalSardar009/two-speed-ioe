@@ -1,0 +1,49 @@
+{
+  "model": "glm53-flash",
+  "path": "/scratch/project_2022302/spd/hf/models--zai-org--GLM-5.3-Flash/snapshots/46a050bec13002ad29ee795c16e61cf4fa3c4a9c",
+  "load_secs": 527.2041206359863,
+  "throughput": {
+    "e1c.jsonl@dnp3-ldo": {
+      "prompts": 204,
+      "secs": 192.69450759887695,
+      "gen_tokens": 225704
+    },
+    "e1.jsonl@dnp3-ldo": {
+      "prompts": 204,
+      "secs": 202.29894518852234,
+      "gen_tokens": 241512
+    },
+    "e2.jsonl@dnp3-ldo": {
+      "prompts": 600,
+      "secs": 363.2192635536194,
+      "gen_tokens": 420283
+    },
+    "e3.jsonl@dnp3-ldo": {
+      "prompts": 1221,
+      "secs": 1454.626240491867,
+      "gen_tokens": 1645133
+    },
+    "e1c.jsonl@dnp3-random": {
+      "prompts": 993,
+      "secs": 448.60083961486816,
+      "gen_tokens": 327913
+    },
+    "e1.jsonl@dnp3-random": {
+      "prompts": 993,
+      "secs": 902.9796278476715,
+      "gen_tokens": 988141
+    },
+    "e2.jsonl@dnp3-random": {
+      "prompts": 600,
+      "secs": 879.946097612381,
+      "gen_tokens": 1060941
+    },
+    "e3.jsonl@dnp3-random": {
+      "prompts": 1800,
+      "secs": 1751.8362686634064,
+      "gen_tokens": 1800942
+    }
+  },
+  "role": "central-cloud model (large MoE, 4 GPUs)",
+  "gpus": 4
+}

@@ -1,0 +1,29 @@
+{
+  "model": "dsv4-flash",
+  "path": "/scratch/project_2022302/spd/hf/models--deepseek-ai--DeepSeek-V4-Flash-0731/snapshots/7872f01b1d1fe23eabc4c98b48bffcef5a386062",
+  "load_secs": 333.34140181541443,
+  "throughput": {
+    "e1c.jsonl@iecp-random": {
+      "prompts": 2709,
+      "secs": 412.22395873069763,
+      "gen_tokens": 192185
+    },
+    "e1.jsonl@iecp-random": {
+      "prompts": 2709,
+      "secs": 470.77232909202576,
+      "gen_tokens": 187758
+    },
+    "e2.jsonl@iecp-random": {
+      "prompts": 600,
+      "secs": 151.1459345817566,
+      "gen_tokens": 73477
+    },
+    "e3.jsonl@iecp-random": {
+      "prompts": 1800,
+      "secs": 274.84159874916077,
+      "gen_tokens": 125047
+    }
+  },
+  "role": "central-cloud model (large MoE, 4 GPUs)",
+  "gpus": 4
+}

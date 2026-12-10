@@ -1,0 +1,34 @@
+{
+  "setting": "random",
+  "W": 60,
+  "Z": 5,
+  "k_values": [
+    2,
+    3
+  ],
+  "s_dist": 3,
+  "sweep_Z": [
+    3,
+    5,
+    7
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "benign_assign": "fingerprint",
+  "gamma": 0.7,
+  "m": 30,
+  "rule_override": {
+    "gamma": 0.99,
+    "m": 20,
+    "fpr": 0.0,
+    "recall": 0.7698744769874477
+  },
+  "per_flow_us": 1.269505014841146,
+  "test_hours": 15.55,
+  "test_flows": 3270389,
+  "feature_bytes_per_flow": 366,
+  "n_features": 78
+}

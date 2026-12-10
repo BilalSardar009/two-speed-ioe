@@ -1,0 +1,49 @@
+{
+  "model": "granite33-8b",
+  "path": "/scratch/project_2022746/oracle/hf/hub/models--ibm-granite--granite-3.3-8b-instruct/snapshots/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b",
+  "load_secs": 40.031184911727905,
+  "throughput": {
+    "e1c.jsonl@dnp3-ldo": {
+      "prompts": 204,
+      "secs": 9.333058595657349,
+      "gen_tokens": 11842
+    },
+    "e1.jsonl@dnp3-ldo": {
+      "prompts": 204,
+      "secs": 1.1996283531188965,
+      "gen_tokens": 12079
+    },
+    "e2.jsonl@dnp3-ldo": {
+      "prompts": 600,
+      "secs": 4.799129486083984,
+      "gen_tokens": 40616
+    },
+    "e3.jsonl@dnp3-ldo": {
+      "prompts": 1221,
+      "secs": 14.675408601760864,
+      "gen_tokens": 72302
+    },
+    "e1c.jsonl@dnp3-random": {
+      "prompts": 993,
+      "secs": 48.3629264831543,
+      "gen_tokens": 55680
+    },
+    "e1.jsonl@dnp3-random": {
+      "prompts": 993,
+      "secs": 17.62982702255249,
+      "gen_tokens": 59846
+    },
+    "e2.jsonl@dnp3-random": {
+      "prompts": 600,
+      "secs": 10.164407014846802,
+      "gen_tokens": 49799
+    },
+    "e3.jsonl@dnp3-random": {
+      "prompts": 1800,
+      "secs": 25.692702293395996,
+      "gen_tokens": 105949
+    }
+  },
+  "role": "edge-size model (8B dense)",
+  "gpus": 1
+}

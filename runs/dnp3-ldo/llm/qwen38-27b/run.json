@@ -1,0 +1,49 @@
+{
+  "model": "qwen38-27b",
+  "path": "/scratch/project_2022302/spd/hf/models--Qwen--Qwen3.8-27B-FP8/snapshots/017b9c7af6b5689d5dd426a76e0bc077eb5ca20a",
+  "load_secs": 86.67411637306213,
+  "throughput": {
+    "e1c.jsonl@dnp3-ldo": {
+      "prompts": 204,
+      "secs": 31.68446159362793,
+      "gen_tokens": 16687
+    },
+    "e1.jsonl@dnp3-ldo": {
+      "prompts": 204,
+      "secs": 15.561526775360107,
+      "gen_tokens": 15845
+    },
+    "e2.jsonl@dnp3-ldo": {
+      "prompts": 600,
+      "secs": 34.88631772994995,
+      "gen_tokens": 44048
+    },
+    "e3.jsonl@dnp3-ldo": {
+      "prompts": 1221,
+      "secs": 107.51112461090088,
+      "gen_tokens": 91640
+    },
+    "e1c.jsonl@dnp3-random": {
+      "prompts": 993,
+      "secs": 144.1796772480011,
+      "gen_tokens": 72550
+    },
+    "e1.jsonl@dnp3-random": {
+      "prompts": 993,
+      "secs": 69.44520258903503,
+      "gen_tokens": 72619
+    },
+    "e2.jsonl@dnp3-random": {
+      "prompts": 600,
+      "secs": 51.55430293083191,
+      "gen_tokens": 56204
+    },
+    "e3.jsonl@dnp3-random": {
+      "prompts": 1800,
+      "secs": 153.99586391448975,
+      "gen_tokens": 132339
+    }
+  },
+  "role": "zone/regional model (27B dense)",
+  "gpus": 1
+}

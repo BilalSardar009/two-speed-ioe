@@ -1,7 +1,7 @@
-# Where Should the LLM Sit? Two-speed agentic security for the Internet of Energy
+# Two-Speed LLM-Assisted Security for Distributed Critical Infrastructure
 
 Code, prompts, model outputs, logs and results for the article
-"Where Should the LLM Sit? A Two-Speed Approach to Agentic Security for the Distributed Cloud-Enabled Internet of Energy"
+"Two-Speed LLM-Assisted Security for Distributed Critical Infrastructure"
 by Bilal Sardar, Prabhat Kumar, Ankit Agrawal and A.K.M. Najmul Islam (LUT University), under review at IEEE Network.
 
 **Interactive results:** https://bilalsardar009.github.io/two-speed-ioe/
@@ -86,19 +86,7 @@ To rebuild the project page data after a new analysis: `python docs/build/build_
 `runs/report/archive/summary_with_llm_latency.md`, produced by the same models on the same hardware and alerts. The
 runner now keeps earlier timing probes.
 
-## Citation
 
-See `CITATION.cff`, or:
-
-```
-@misc{sardar2026twospeed,
-  title  = {Where Should the {LLM} Sit? A Two-Speed Approach to Agentic Security for the
-            Distributed Cloud-Enabled Internet of Energy},
-  author = {Sardar, Bilal and Kumar, Prabhat and Agrawal, Ankit and Islam, A.K.M. Najmul},
-  year   = {2026},
-  note   = {Under review at IEEE Network}
-}
-```
 
 ## Licence
 
